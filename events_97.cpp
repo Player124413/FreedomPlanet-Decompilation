@@ -5,942 +5,7046 @@
 #include "objects.h"
 #include "bitarray.h"
 
-void Frames::loop_wrapper_sound_kick0_34(void * frame)
+void Frames::event_func_7993()
+{
+    // event 1763_32
+    {
+        if (!(group_main_engine_1)) goto event_1763_32_end;
+        if (!((((Active*)get_instance(discolight_2069_instances))->alterables->values.get(0)) >= (64))) goto event_1763_32_end;
+        if (!((((Active*)get_instance(playerothers_131_instances))->alterables->values.get(24)) == (0))) goto event_1763_32_end;
+        if (!((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(0)) == (4))) goto event_1763_32_end;
+        if (!((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(12)) == (0))) goto event_1763_32_end;
+        if (!((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(1)) == (0))) goto event_1763_32_end;
+        playerskinmilla_463_instances.clear_selection();
+        for (ObjectIterator it(playerskinmilla_463_instances); !it.end(); ++it) {
+            if (((Active*)(*it))->test_animation(40)) { it.deselect(); continue; }
+        }
+        if (!playerskinmilla_463_instances.has_selection()) goto event_1763_32_end;
+        if (!((((Active*)get_instance(playerskinsash_435_instances))->get_frame()) > (10))) goto event_1763_32_end;
+        ((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.set(12, 50);
+        ((Active*)get_instance(playerskinsash_435_instances))->set_direction(8);
+        ((Active*)get_instance(playerskinsash_435_instances))->force_animation(40);
+        playerskinspade_436_instances.clear_selection();
+        for (ObjectIterator it(playerskinspade_436_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_direction(8);
+            ((Active*)*it)->force_animation(40);
+        }
+        playerskincarol_462_instances.clear_selection();
+        for (ObjectIterator it(playerskincarol_462_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_direction(8);
+            ((Active*)*it)->force_animation(40);
+        }
+        playerskincarolbike_399_instances.clear_selection();
+        for (ObjectIterator it(playerskincarolbike_399_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_direction(8);
+            ((Active*)*it)->force_animation(40);
+        }
+        for (ObjectIterator it(playerskinmilla_463_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_direction(8);
+            ((Active*)*it)->force_animation(40);
+        }
+        ((Active*)get_instance(playerskinsashhair_434_instances))->set_direction(8);
+        ((Active*)get_instance(playerskinsashhair_434_instances))->force_animation(40);
+        playerskincaroltail_461_instances.clear_selection();
+        for (ObjectIterator it(playerskincaroltail_461_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_direction(8);
+            ((Active*)*it)->force_animation(40);
+        }
+    }
+    event_1763_32_end: ;
+}
+void Frames::event_func_7994()
+{
+    // event 1764_32
+    {
+        if (!(group_main_engine_1)) goto event_1764_32_end;
+        if (!((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(12)) == (50))) goto event_1764_32_end;
+        if (!((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(1)) != (0))) goto event_1764_32_end;
+        ((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.set(12, 0);
+        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(24, 0);
+    }
+    event_1764_32_end: ;
+}
+void Frames::event_func_7995()
+{
+    // event 1765_32
+    {
+        if (!(group_main_engine_1)) goto event_1765_32_end;
+        if (!((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(12)) == (50))) goto event_1765_32_end;
+        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(4)) == (1))) goto event_1765_32_end;
+        ((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.set(12, 0);
+        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(24, 0);
+    }
+    event_1765_32_end: ;
+}
+void Frames::event_func_7996()
+{
+    // event 1767_32
+    {
+        if (!(group_main_engine_1)) goto event_1767_32_end;
+        if (!((((Active*)get_instance(gimmicklanternbridge1_1851_instances))->alterables->values.get(4)) == (1))) goto event_1767_32_end;
+        ((Active*)get_instance(gimmicklanternbridge1_1851_instances))->alterables->values.set(4, 0);
+        ((Active*)get_instance(gimmicklanternbridge1_1851_instances))->set_direction(1);
+        ((Active*)get_instance(gimmicklanternbridge1_1851_instances))->alterables->values.set(2, -1);
+    }
+    event_1767_32_end: ;
+}
+void Frames::event_func_7997()
+{
+    // event 1768_32
+    {
+        if (!(group_main_engine_1)) goto event_1768_32_end;
+        if (!((((Active*)get_instance(gimmicklanternbridge1_1851_instances))->alterables->values.get(4)) == (2))) goto event_1768_32_end;
+        ((Active*)get_instance(gimmicklanternbridge1_1851_instances))->alterables->values.set(4, 0);
+        ((Active*)get_instance(gimmicklanternbridge1_1851_instances))->set_direction(0);
+        ((Active*)get_instance(gimmicklanternbridge1_1851_instances))->alterables->values.set(2, 1);
+        ((Active*)get_instance(gimmicklanternbridge1_1851_instances))->alterables->values.set(3, 1);
+    }
+    event_1768_32_end: ;
+}
+void Frames::event_func_7998()
+{
+    // event 1770_32
+    {
+        if (!(group_main_engine_1)) goto event_1770_32_end;
+        if (!((((Active*)get_instance(discolight_2069_instances))->alterables->values.get(0)) >= (64))) goto event_1770_32_end;
+        if (!((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(12)) == (50))) goto event_1770_32_end;
+        if (!((((ArrayObject*)get_instance(recorddata_34_instances))->get_value(2, 20)) == (0))) goto event_1770_32_end;
+        ((ArrayObject*)get_instance(recorddata_34_instances))->set_value(1, 2, 20);
+    }
+    event_1770_32_end: ;
+}
+void Frames::event_func_7999()
+{
+    // event 1975_32
+    {
+        if (!(group_pause_1)) goto event_1975_32_end;
+        if (!((((Active*)get_instance(inputsp1_21_instances))->alterables->values.get(15)) == (1))) goto event_1975_32_end;
+        if (!((((Active*)get_instance(guipause_470_instances))->alterables->values.get(0)) == (0))) goto event_1975_32_end;
+        if (!(((Active*)get_instance(player_406_instances))->alterables->flags.is_off(8))) goto event_1975_32_end;
+        if (!(((Active*)get_instance(player_406_instances))->alterables->flags.is_off(9))) goto event_1975_32_end;
+        ((Active*)get_instance(guipause_470_instances))->set_visible(true);
+        media.pause_samples();
+            group_main_engine_1 = false;
+    
+        ((Active*)get_instance(guipause_470_instances))->alterables->values.set(0, 5);
+        qualifier_20.clear_selection();
+        for (QualifierIterator it(qualifier_20); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        ((Active*)get_instance(playerskinsash_435_instances))->stop_animation();
+        ((Active*)get_instance(playerskinsashhair_434_instances))->stop_animation();
+        playerskinspade_436_instances.clear_selection();
+        for (ObjectIterator it(playerskinspade_436_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        shieldinstashield_376_instances.clear_selection();
+        for (ObjectIterator it(shieldinstashield_376_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        shieldwood_330_instances.clear_selection();
+        for (ObjectIterator it(shieldwood_330_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        shieldearth_331_instances.clear_selection();
+        for (ObjectIterator it(shieldearth_331_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        shieldflamefront_333_instances.clear_selection();
+        for (ObjectIterator it(shieldflamefront_333_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        shieldflameback_332_instances.clear_selection();
+        for (ObjectIterator it(shieldflameback_332_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        shieldmagnetic_334_instances.clear_selection();
+        for (ObjectIterator it(shieldmagnetic_334_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        shieldwater_335_instances.clear_selection();
+        for (ObjectIterator it(shieldwater_335_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        objectpetal_319_instances.clear_selection();
+        for (ObjectIterator it(objectpetal_319_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        objectkeystone_328_instances.clear_selection();
+        for (ObjectIterator it(objectkeystone_328_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        objectcodec_371_instances.clear_selection();
+        for (ObjectIterator it(objectcodec_371_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        for (ObjectIterator it(objectpetal_319_instances); !it.end(); ++it) {
+            ((Active*)*it)->get_movement()->stop(false);
+        }
+        objectcrystal_296_instances.clear_selection();
+        for (ObjectIterator it(objectcrystal_296_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+            ((Active*)*it)->get_movement()->stop(false);
+        }
+        effectsexplosion01_326_instances.clear_selection();
+        for (ObjectIterator it(effectsexplosion01_326_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        effectsexplosion02_428_instances.clear_selection();
+        for (ObjectIterator it(effectsexplosion02_428_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        effectsexplosion06_329_instances.clear_selection();
+        for (ObjectIterator it(effectsexplosion06_329_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        effectsdust_322_instances.clear_selection();
+        for (ObjectIterator it(effectsdust_322_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        effectshade_373_instances.clear_selection();
+        for (ObjectIterator it(effectshade_373_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        thunderspark_356_instances.clear_selection();
+        for (ObjectIterator it(thunderspark_356_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        effectswatersplash_433_instances.clear_selection();
+        for (ObjectIterator it(effectswatersplash_433_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        sparkle1_317_instances.clear_selection();
+        for (ObjectIterator it(sparkle1_317_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        sparkle2_350_instances.clear_selection();
+        for (ObjectIterator it(sparkle2_350_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        sparkle3_351_instances.clear_selection();
+        for (ObjectIterator it(sparkle3_351_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        sparkle4_352_instances.clear_selection();
+        for (ObjectIterator it(sparkle4_352_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        sparkle5_353_instances.clear_selection();
+        for (ObjectIterator it(sparkle5_353_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        ringsparkle_147_instances.clear_selection();
+        for (ObjectIterator it(ringsparkle_147_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        effectsdebris_336_instances.clear_selection();
+        for (ObjectIterator it(effectsdebris_336_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+            ((Active*)*it)->get_movement()->stop(false);
+        }
+        media.play_id(SOUND_UI_PAUSE_63, -1, 1);
+        effectsshield_323_instances.clear_selection();
+        for (ObjectIterator it(effectsshield_323_instances); !it.end(); ++it) {
+            ((Active*)*it)->get_movement()->stop(false);
+        }
+        effectsspringbeam_487_instances.clear_selection();
+        for (ObjectIterator it(effectsspringbeam_487_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        // icache destruction
+        leveltrolleyplatform2_1943_instances.clear_selection();
+        gimmickbreakoutplatform_3162_instances.clear_selection();
+        levelferriswheel3_1891_instances.clear_selection();
+        levelfloatingplatform2_1511_instances.clear_selection();
+        gimmickbowarrowplatform_3095_instances.clear_selection();
+        levelmovingplatform3_1001_instances.clear_selection();
+        levelhandcar_1539_instances.clear_selection();
+        playeractionvaluesa_404_instances.clear_selection();
+        levelmovingplatform01_1528_instances.clear_selection();
+        gimmickdragontunnel1_1969_instances.clear_selection();
+        levelcrankferris_3444_instances.clear_selection();
+        bosstbplatform_3003_instances.clear_selection();
+        playeractionvaluesb_405_instances.clear_selection();
+        gimmickdownhillplatform_3567_instances.clear_selection();
+        levelmovingplatform1_2090_instances.clear_selection();
+        levelfloatingplatform_1156_instances.clear_selection();
+        gimmickrisingswing_1529_instances.clear_selection();
+        shipplatform3_2220_instances.clear_selection();
+        leveltrolleyplatform_1942_instances.clear_selection();
+        levelpistonplatform1_2842_instances.clear_selection();
+        levelfloatingplatform_540_instances.clear_selection();
+        laddertop_374_instances.clear_selection();
+        levelferriswheel1_1889_instances.clear_selection();
+        bgplatform1_3443_instances.clear_selection();
+        levelfireplatform1_2771_instances.clear_selection();
+        escalatorleft_2076_instances.clear_selection();
+        gimmickswingplatform_785_instances.clear_selection();
+        planeplatform_2163_instances.clear_selection();
+        yellowspringup_451_instances.clear_selection();
+        gimmickrollingplatformcave_1621_instances.clear_selection();
+        minibossgolempiece2_1373_instances.clear_selection();
+        levellagoonplatform1_3092_instances.clear_selection();
+        gimmickcrankplatformtop2_2927_instances.clear_selection();
+        levelsbplatform1_2221_instances.clear_selection();
+        shipplatform1_2218_instances.clear_selection();
+        yellowspringupright_450_instances.clear_selection();
+        levelwaterplatform_2079_instances.clear_selection();
+        redspringupright_455_instances.clear_selection();
+        levelferriswheel4_1892_instances.clear_selection();
+        gimmickrollingplatform_1295_instances.clear_selection();
+        redspringupleft_456_instances.clear_selection();
+        gimmickflyingleafplatformmask_2587_instances.clear_selection();
+        levelglacierplatform2_3407_instances.clear_selection();
+        levelaxelplatform3_861_instances.clear_selection();
+        minibossgolempiece1_1374_instances.clear_selection();
+        airventplatform_2793_instances.clear_selection();
+        levelspinplatform_2843_instances.clear_selection();
+        escalatorright_2091_instances.clear_selection();
+        goldplatform3_1861_instances.clear_selection();
+        levelcreekplatform_2549_instances.clear_selection();
+        yellowspringupleft_449_instances.clear_selection();
+        shipplatform2_2219_instances.clear_selection();
+        active_3087_instances.clear_selection();
+        gimmickleafplatform2_2485_instances.clear_selection();
+        mastergroupsa_401_instances.clear_selection();
+        levelaxelplatform1_670_instances.clear_selection();
+        gimmickbridgelog_429_instances.clear_selection();
+        levelferriswheel2_1890_instances.clear_selection();
+        levelmovingplatform1_3980_instances.clear_selection();
+        levelfdpushplatform_3679_instances.clear_selection();
+        crystalplatform_2442_instances.clear_selection();
+        gimmickdragontunnelmask2_1905_instances.clear_selection();
+        aquabrickplatform_761_instances.clear_selection();
+        goldplatform1_1859_instances.clear_selection();
+        levelaxelplatform2_671_instances.clear_selection();
+        spinninglogmask_1126_instances.clear_selection();
+        fdlasertunnelplatform_3868_instances.clear_selection();
+        gimmickleafplatform1_2484_instances.clear_selection();
+        fdplatform_3682_instances.clear_selection();
+        levelmovingplatform2_987_instances.clear_selection();
+        levelfloatingplatform3_1536_instances.clear_selection();
+        gimmickcrankplatformtop1_2926_instances.clear_selection();
+        waterfalllog_1137_instances.clear_selection();
+        levellagoonplatform2_3105_instances.clear_selection();
+        levelrmplatform_1630_instances.clear_selection();
+        gimmickdragontunnelmask1_1904_instances.clear_selection();
+        minibossbonegolempiece5_1703_instances.clear_selection();
+        levelsbplatform3_2322_instances.clear_selection();
+        gimmickcollapsingplatformleftbrick02_684_instances.clear_selection();
+        levelglacierplatform1_3376_instances.clear_selection();
+        goldplatform2_1860_instances.clear_selection();
+        levelvalleyplatform1_986_instances.clear_selection();
+        carouselplatform_2140_instances.clear_selection();
+        for (QualifierIterator it(qualifier_8); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        // icache destruction
+        leveljccollapsingplatformpiece_2552_instances.clear_selection();
+        levelthcollapsingplatformpiece_3290_instances.clear_selection();
+        customtile18_3956_instances.clear_selection();
+        corkscrewdoor_3677_instances.clear_selection();
+        pushableblock4_2394_instances.clear_selection();
+        gimmickmovingpillar3_1533_instances.clear_selection();
+        customtile22_3960_instances.clear_selection();
+        sbloop6_2350_instances.clear_selection();
+        gimmickaxletunnel_1386_instances.clear_selection();
+        playerblocker_2881_instances.clear_selection();
+        layer0loop6_2094_instances.clear_selection();
+        hazardspikesup_575_instances.clear_selection();
+        gimmickconveyorbeltright3_2945_instances.clear_selection();
+        levelfireplatform2_2864_instances.clear_selection();
+        tbpipeloop3_2932_instances.clear_selection();
+        customtile21_3959_instances.clear_selection();
+        switchdoor_752_instances.clear_selection();
+        fdlooplayer15_3789_instances.clear_selection();
+        levellayer115_1209_instances.clear_selection();
+        collapsingsegment2_4055_instances.clear_selection();
+        gimmickelevator_2145_instances.clear_selection();
+        levelballtunnel2_2390_instances.clear_selection();
+        switchplatform_2225_instances.clear_selection();
+        customtile17_3955_instances.clear_selection();
+        levellayer03_1629_instances.clear_selection();
+        levellayer1loop2_1628_instances.clear_selection();
+        yellowspringdown_454_instances.clear_selection();
+        customtile19_3957_instances.clear_selection();
+        layer0loop3_1981_instances.clear_selection();
+        tbpipeloop8_2947_instances.clear_selection();
+        pushableblock1_548_instances.clear_selection();
+        bossgate_2003_instances.clear_selection();
+        fdlooplayer12_3776_instances.clear_selection();
+        levelthcollapsingplatform_3289_instances.clear_selection();
+        turningspring_2085_instances.clear_selection();
+        objectspiketrap_3975_instances.clear_selection();
+        spikeceiling_1692_instances.clear_selection();
+        bossdoor_3316_instances.clear_selection();
+        tbpipeloop2_2929_instances.clear_selection();
+        pllayer01_3083_instances.clear_selection();
+        gimmickconveyorbeltleft3_2951_instances.clear_selection();
+        levelelectriccrusher_3680_instances.clear_selection();
+        yellowspringleft_453_instances.clear_selection();
+        pllayer12_3089_instances.clear_selection();
+        breakablerock_1003_instances.clear_selection();
+        scrollingfloor_2146_instances.clear_selection();
+        gimmickcrusherplatform_2431_instances.clear_selection();
+        ramp1_1994_instances.clear_selection();
+        customtile25_3963_instances.clear_selection();
+        minibossbarrier_968_instances.clear_selection();
+        tbpipeloop4_2933_instances.clear_selection();
+        customtile14_3952_instances.clear_selection();
+        customtile4_3942_instances.clear_selection();
+        largecolumn2_1986_instances.clear_selection();
+        collapsingsegment1_4053_instances.clear_selection();
+        tbpipeloop7_2931_instances.clear_selection();
+        keyboard_2065_instances.clear_selection();
+        bosshatchdoor_3442_instances.clear_selection();
+        floorcandle2_4259_instances.clear_selection();
+        hazardspikesleft_577_instances.clear_selection();
+        breakableruins_1308_instances.clear_selection();
+        sbloop1_2334_instances.clear_selection();
+        treetrunk_1158_instances.clear_selection();
+        enemymagnetizercrate_2426_instances.clear_selection();
+        fdlooplayer14_3786_instances.clear_selection();
+        gimmickelevator2_1522_instances.clear_selection();
+        monitormetalshield_346_instances.clear_selection();
+        breakablefloor2_1885_instances.clear_selection();
+        pllayer11_3082_instances.clear_selection();
+        bgloop3_3457_instances.clear_selection();
+        levelcrystalspike_2373_instances.clear_selection();
+        pushableblock3_1518_instances.clear_selection();
+        switchdoor2_771_instances.clear_selection();
+        objectexplosiveblock_2833_instances.clear_selection();
+        layer1loop2_1868_instances.clear_selection();
+        gimmickteetertotter_1951_instances.clear_selection();
+        gimmickverticalhalfpipe1_1945_instances.clear_selection();
+        minibossbulldozerhitbox_1900_instances.clear_selection();
+        layer0loop4_2070_instances.clear_selection();
+        fdrotatingbarrier_3713_instances.clear_selection();
+        gimmickdrillplatform_1627_instances.clear_selection();
+        redspringdown_460_instances.clear_selection();
+        objectbiglift_3714_instances.clear_selection();
+        layer0block_1997_instances.clear_selection();
+        fdlooplayer13_3782_instances.clear_selection();
+        levelhideoutplatform1_3282_instances.clear_selection();
+        hazardspikesup2_4050_instances.clear_selection();
+        largecolumn_1985_instances.clear_selection();
+        sbloop7_2399_instances.clear_selection();
+        bossclawbase_1517_instances.clear_selection();
+        gimmickchainwalldown_2417_instances.clear_selection();
+        gimmickrotatingpipebase_821_instances.clear_selection();
+        customtile27_3965_instances.clear_selection();
+        gimmickchainwallmaskdown_2430_instances.clear_selection();
+        levellift_2772_instances.clear_selection();
+        switchcolumnfront1_1293_instances.clear_selection();
+        monitorearthshield_343_instances.clear_selection();
+        layer0loop5_2071_instances.clear_selection();
+        leveljccollapsingplatform_2569_instances.clear_selection();
+        sbloop3_2336_instances.clear_selection();
+        gimmicksnowspiremask_3372_instances.clear_selection();
+        active4_2398_instances.clear_selection();
+        levellayer1loop01_1358_instances.clear_selection();
+        levellayer115_365_instances.clear_selection();
+        enemybullfragmask_2544_instances.clear_selection();
+        monitor1up_427_instances.clear_selection();
+        customtile12_3950_instances.clear_selection();
+        customtile6_3944_instances.clear_selection();
+        rmalternatepath_1544_instances.clear_selection();
+        fdlooplayer05_3788_instances.clear_selection();
+        levelscrollingplatform2_2788_instances.clear_selection();
+        jcslidingplatform_2539_instances.clear_selection();
+        gimmicklanternbridge5_1855_instances.clear_selection();
+        ramp2_1980_instances.clear_selection();
+        levelballtunnel3_2391_instances.clear_selection();
+        levelicebarrier_2581_instances.clear_selection();
+        customtile11_3949_instances.clear_selection();
+        hazardspikesdown_576_instances.clear_selection();
+        levellayer016_1114_instances.clear_selection();
+        breakableplrock_3112_instances.clear_selection();
+        redspringleft_459_instances.clear_selection();
+        collapsingplatform_762_instances.clear_selection();
+        monitorrings_424_instances.clear_selection();
+        layer1loop3_1870_instances.clear_selection();
+        gimmickverticalhalfpipe4_1946_instances.clear_selection();
+        gimmickconveyorbeltleft2_2950_instances.clear_selection();
+        breakablerock2_1129_instances.clear_selection();
+        sbloop5_2348_instances.clear_selection();
+        gimmicklanternbridge7_1857_instances.clear_selection();
+        active_1520_instances.clear_selection();
+        levellayer02_1362_instances.clear_selection();
+        customtile3_3941_instances.clear_selection();
+        active3_2397_instances.clear_selection();
+        levellayer1loop03_1210_instances.clear_selection();
+        jcloop2_2572_instances.clear_selection();
+        levelscrollingplatform1_2787_instances.clear_selection();
+        pllayer02_3084_instances.clear_selection();
+        breakableaquabrick_760_instances.clear_selection();
+        tbpipeloop10_2974_instances.clear_selection();
+        sbloop2_2335_instances.clear_selection();
+        objectswitchblock1_3464_instances.clear_selection();
+        tbpipeloop5_2930_instances.clear_selection();
+        hazardfloortrap_2873_instances.clear_selection();
+        gimmickconveyorbeltleft_2949_instances.clear_selection();
+        levelballtunnel1_1157_instances.clear_selection();
+        rmalternatepath2_1503_instances.clear_selection();
+        gimmickverticalhalfpipe3_1947_instances.clear_selection();
+        lightstonedoor1_1709_instances.clear_selection();
+        monitorwatershield_344_instances.clear_selection();
+        gimmicklanternbridge1_1851_instances.clear_selection();
+        levellayer1loop02_1359_instances.clear_selection();
+        jcloop3_2573_instances.clear_selection();
+        bgloop1_3455_instances.clear_selection();
+        fdlooplayer11_3780_instances.clear_selection();
+        hazardspikesright2_4051_instances.clear_selection();
+        active_2395_instances.clear_selection();
+        levellayer116_366_instances.clear_selection();
+        bosscrystalspire_2418_instances.clear_selection();
+        airlock4_3594_instances.clear_selection();
+        customtile15_3953_instances.clear_selection();
+        monitorwoodshield_342_instances.clear_selection();
+        monitorbomb_580_instances.clear_selection();
+        gimmickmovingpillar1_1531_instances.clear_selection();
+        gimmickrelicflippanel_1364_instances.clear_selection();
+        customtile23_3961_instances.clear_selection();
+        redspringright_458_instances.clear_selection();
+        levellayer1loop03_825_instances.clear_selection();
+        levelsbmovingblock1_2435_instances.clear_selection();
+        minibosstrapdoor_2847_instances.clear_selection();
+        customtile1_3939_instances.clear_selection();
+        scrollingfloor2_3580_instances.clear_selection();
+        customtile20_3958_instances.clear_selection();
+        layer0loop2_1867_instances.clear_selection();
+        objecttransporter_3484_instances.clear_selection();
+        breakableaquabrick2_830_instances.clear_selection();
+        lockeddoorbarrier_2792_instances.clear_selection();
+        tbpipeloop6_2934_instances.clear_selection();
+        fdlooplayer01_3783_instances.clear_selection();
+        tbpipeloop11_2975_instances.clear_selection();
+        customtile26_3964_instances.clear_selection();
+        jcloop4_2571_instances.clear_selection();
+        gimmickconveyorbeltright_2943_instances.clear_selection();
+        spiraltunnelmask_1015_instances.clear_selection();
+        fdlooplayer02_3781_instances.clear_selection();
+        breakablefloor1_1884_instances.clear_selection();
+        slimefloor_856_instances.clear_selection();
+        gimmickrollingarchbase_1849_instances.clear_selection();
+        gimmickmovingpillar2_1532_instances.clear_selection();
+        gimmicklanternbridge6_1856_instances.clear_selection();
+        fdlooplayer04_3787_instances.clear_selection();
+        jellyspring_756_instances.clear_selection();
+        customtile16_3954_instances.clear_selection();
+        customtile24_3962_instances.clear_selection();
+        hazardspikesright_578_instances.clear_selection();
+        levelcrusher1_849_instances.clear_selection();
+        bosstunnel2_1201_instances.clear_selection();
+        jcloop1_2570_instances.clear_selection();
+        yellowspringright_452_instances.clear_selection();
+        breakablewall_1872_instances.clear_selection();
+        gimmicklanternbridge4_1854_instances.clear_selection();
+        customtile13_3951_instances.clear_selection();
+        gimmickchainwallup_2416_instances.clear_selection();
+        levellayer015_1385_instances.clear_selection();
+        objectvanishingblock_3159_instances.clear_selection();
+        levelcrusher2_850_instances.clear_selection();
+        sbloop4_2349_instances.clear_selection();
+        levelcrusher1_789_instances.clear_selection();
+        gimmickrotatingpipe_818_instances.clear_selection();
+        levellayer001_1361_instances.clear_selection();
+        redspringup_457_instances.clear_selection();
+        pressuredoor3_3613_instances.clear_selection();
+        airlock1_3593_instances.clear_selection();
+        monitorfireshield_345_instances.clear_selection();
+        pushableblock2_1136_instances.clear_selection();
+        slimeraft_860_instances.clear_selection();
+        customtile5_3943_instances.clear_selection();
+        customtile7_3945_instances.clear_selection();
+        objectteleblockmask_3371_instances.clear_selection();
+        active2_2396_instances.clear_selection();
+        levellayer0loop04_1115_instances.clear_selection();
+        tbpipeloop1_2928_instances.clear_selection();
+        objectswitchblock2_3465_instances.clear_selection();
+        monitorinvincibility_425_instances.clear_selection();
+        lockedlabdoorbarrier_3681_instances.clear_selection();
+        gimmicklanternbridge3_1853_instances.clear_selection();
+        gimmicklanternbridge8_1858_instances.clear_selection();
+        layer1loop_1869_instances.clear_selection();
+        objectspinningbeam_824_instances.clear_selection();
+        levelminetrackswitch_1537_instances.clear_selection();
+        fdlooplayer03_3779_instances.clear_selection();
+        digspothole_1310_instances.clear_selection();
+        lightstonedoor2_1710_instances.clear_selection();
+        bgloop2_3456_instances.clear_selection();
+        gimmickrelicpanel_1302_instances.clear_selection();
+        layer0loop_1866_instances.clear_selection();
+        gimmickchainwallmaskup_2432_instances.clear_selection();
+        tbpipeloop9_2948_instances.clear_selection();
+        levellayer101_1356_instances.clear_selection();
+        monitorcrystals_341_instances.clear_selection();
+        gimmickverticalhalfpipe6_1948_instances.clear_selection();
+        customtile10_3948_instances.clear_selection();
+        levellayer002_1384_instances.clear_selection();
+        customtile2_3940_instances.clear_selection();
+        gimmickverticalhalfpipe5_1950_instances.clear_selection();
+        gimmickverticalhalfpipe2_1949_instances.clear_selection();
+        gimmicklanternbridge2_1852_instances.clear_selection();
+        monitorcrate_426_instances.clear_selection();
+        gimmickconveyorbeltright2_2944_instances.clear_selection();
+        gimmickmovingfloor2_1378_instances.clear_selection();
+        monitorkeystone_579_instances.clear_selection();
+        gimmickmovingfloor1_1377_instances.clear_selection();
+        levellayer117_1611_instances.clear_selection();
+        gimmickwaterturbine_2976_instances.clear_selection();
+        gimmickmovingfloor3_1379_instances.clear_selection();
+        for (QualifierIterator it(qualifier_7); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        // icache destruction
+        generaledge03_4037_instances.clear_selection();
+        generaledge02_4036_instances.clear_selection();
+        generaledge01_4035_instances.clear_selection();
+        generaledge04_4038_instances.clear_selection();
+        generaledge05_4039_instances.clear_selection();
+        for (QualifierIterator it(qualifier_9); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        ((Active*)get_instance(crystal_473_instances))->set_visible(true);
+        effectsdust01_349_instances.clear_selection();
+        for (ObjectIterator it(effectsdust01_349_instances); !it.end(); ++it) {
+            ((Active*)*it)->get_movement()->stop(false);
+            ((Active*)*it)->stop_animation();
+        }
+        playerskincarol_462_instances.clear_selection();
+        for (ObjectIterator it(playerskincarol_462_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        playerskincaroltail_461_instances.clear_selection();
+        for (ObjectIterator it(playerskincaroltail_461_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        playerskincarolbike_399_instances.clear_selection();
+        for (ObjectIterator it(playerskincarolbike_399_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        playerskinmilla_463_instances.clear_selection();
+        for (ObjectIterator it(playerskinmilla_463_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        playerskinmillatail_398_instances.clear_selection();
+        for (ObjectIterator it(playerskinmillatail_398_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        playerskintorque_467_instances.clear_selection();
+        for (ObjectIterator it(playerskintorque_467_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        playerskintorquearm_466_instances.clear_selection();
+        for (ObjectIterator it(playerskintorquearm_466_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        effectscrystalbit_340_instances.clear_selection();
+        for (ObjectIterator it(effectscrystalbit_340_instances); !it.end(); ++it) {
+            ((Active*)*it)->get_movement()->stop(false);
+            ((Active*)*it)->get_movement()->start();
+        }
+        ((Active*)get_instance(playerreflect_464_instances))->stop_animation();
+        playerprojectile_337_instances.clear_selection();
+        for (ObjectIterator it(playerprojectile_337_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        gimmickhangingmovingbar_2088_instances.clear_selection();
+        for (ObjectIterator it(gimmickhangingmovingbar_2088_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        for (ObjectIterator it(enemyballoon_2072_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        gimmickairballoon_2097_instances.clear_selection();
+        for (ObjectIterator it(gimmickairballoon_2097_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        effectswaterhit_672_instances.clear_selection();
+        for (ObjectIterator it(effectswaterhit_672_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        generalwater_431_instances.clear_selection();
+        for (ObjectIterator it(generalwater_431_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        ((Active*)get_instance(bubblenumbers_446_instances))->stop_animation();
+        objectjumppad_547_instances.clear_selection();
+        for (ObjectIterator it(objectjumppad_547_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        objectparasol_2084_instances.clear_selection();
+        for (ObjectIterator it(objectparasol_2084_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        objectcodecid_320_instances.clear_selection();
+        for (ObjectIterator it(objectcodecid_320_instances); !it.end(); ++it) {
+            ((Counter*)*it)->get_movement()->stop(false);
+        }
+        objectextralife_321_instances.clear_selection();
+        for (ObjectIterator it(objectextralife_321_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+            ((Active*)*it)->get_movement()->stop(false);
+        }
+        monitorbroken_347_instances.clear_selection();
+        for (ObjectIterator it(monitorbroken_347_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        effectsheart_324_instances.clear_selection();
+        for (ObjectIterator it(effectsheart_324_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        effectswhiteburst_5_instances.clear_selection();
+        for (ObjectIterator it(effectswhiteburst_5_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        ((Active*)get_instance(guienergy_132_instances))->stop_animation();
+        effectflareburst_1912_instances.clear_selection();
+        for (ObjectIterator it(effectflareburst_1912_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        for (ObjectIterator it(enemyduster_2083_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        enemypellet_881_instances.clear_selection();
+        for (ObjectIterator it(enemypellet_881_instances); !it.end(); ++it) {
+            ((Active*)*it)->get_movement()->stop(false);
+            ((Active*)*it)->stop_animation();
+        }
+        objectdiscoball_2080_instances.clear_selection();
+        for (ObjectIterator it(objectdiscoball_2080_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        objectdiscoball2_2081_instances.clear_selection();
+        for (ObjectIterator it(objectdiscoball2_2081_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        gachaponwheel_1967_instances.clear_selection();
+        for (ObjectIterator it(gachaponwheel_1967_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        gachaponfront_1983_instances.clear_selection();
+        for (ObjectIterator it(gachaponfront_1983_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        enemyflare_1911_instances.clear_selection();
+        for (ObjectIterator it(enemyflare_1911_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        paperlantern_544_instances.clear_selection();
+        for (ObjectIterator it(paperlantern_544_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+        arrowlight_2021_instances.clear_selection();
+        for (ObjectIterator it(arrowlight_2021_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+        }
+    }
+    event_1975_32_end: ;
+}
+void Frames::event_func_8000()
+{
+    // event 1976_32
+    bool or_result_1976_32 = false;
+    bool or_temp_result_1976_32_0 = false;
+    {
+        if (!(group_pause_1)) goto or_event_1976_32_0_end;
+        if (!((((Active*)get_instance(inputsp1_21_instances))->alterables->values.get(15)) == (1))) goto or_event_1976_32_0_end;
+        if (!((((Active*)get_instance(guipause_470_instances))->alterables->values.get(0)) == (3))) goto or_event_1976_32_0_end;
+        or_result_1976_32 = true;
+        or_temp_result_1976_32_0 = true;
+    }
+    or_event_1976_32_0_end: ;
+    // event 1976_32
+    bool or_temp_result_1976_32_1 = false;
+    {
+        if (!(group_pause_1)) goto or_event_1976_32_1_end;
+        if (!((((Active*)get_instance(inputsp1_21_instances))->alterables->values.get(12)) == (1))) goto or_event_1976_32_1_end;
+        if (!((((Active*)get_instance(guipause_470_instances))->alterables->values.get(0)) == (3))) goto or_event_1976_32_1_end;
+        if (!((((Active*)get_instance(crystal_473_instances))->alterables->values.get(0)) == (0))) goto or_event_1976_32_1_end;
+        or_result_1976_32 = true;
+        or_temp_result_1976_32_1 = true;
+        or_event_1976_32_1_end: ;
+        if (!or_result_1976_32) goto or_final_or_event_1976_32_1_end;
+        ((Active*)get_instance(guipause_470_instances))->set_visible(false);
+        media.resume_samples();
+        ((Active*)get_instance(guipause_470_instances))->alterables->values.set(0, 2);
+        if (!group_main_engine_1) {
+            group_main_engine_1 = true;
+        }
+        qualifier_20.clear_selection();
+        for (QualifierIterator it(qualifier_20); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        ((Active*)get_instance(playerskinsash_435_instances))->start_animation();
+        ((Active*)get_instance(playerskinsashhair_434_instances))->start_animation();
+        playerskinspade_436_instances.clear_selection();
+        for (ObjectIterator it(playerskinspade_436_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        shieldinstashield_376_instances.clear_selection();
+        for (ObjectIterator it(shieldinstashield_376_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        shieldwood_330_instances.clear_selection();
+        for (ObjectIterator it(shieldwood_330_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        shieldflamefront_333_instances.clear_selection();
+        for (ObjectIterator it(shieldflamefront_333_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        shieldflameback_332_instances.clear_selection();
+        for (ObjectIterator it(shieldflameback_332_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        shieldmagnetic_334_instances.clear_selection();
+        for (ObjectIterator it(shieldmagnetic_334_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        shieldwater_335_instances.clear_selection();
+        for (ObjectIterator it(shieldwater_335_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        shieldearth_331_instances.clear_selection();
+        for (ObjectIterator it(shieldearth_331_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        objectpetal_319_instances.clear_selection();
+        for (ObjectIterator it(objectpetal_319_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        objectkeystone_328_instances.clear_selection();
+        for (ObjectIterator it(objectkeystone_328_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        objectcodec_371_instances.clear_selection();
+        for (ObjectIterator it(objectcodec_371_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        for (ObjectIterator it(objectpetal_319_instances); !it.end(); ++it) {
+            ((Active*)*it)->get_movement()->start();
+        }
+        objectcrystal_296_instances.clear_selection();
+        for (ObjectIterator it(objectcrystal_296_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+            ((Active*)*it)->get_movement()->start();
+        }
+        effectsexplosion01_326_instances.clear_selection();
+        for (ObjectIterator it(effectsexplosion01_326_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        effectsexplosion02_428_instances.clear_selection();
+        for (ObjectIterator it(effectsexplosion02_428_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        effectsexplosion06_329_instances.clear_selection();
+        for (ObjectIterator it(effectsexplosion06_329_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        effectsdust_322_instances.clear_selection();
+        for (ObjectIterator it(effectsdust_322_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        effectshade_373_instances.clear_selection();
+        for (ObjectIterator it(effectshade_373_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        thunderspark_356_instances.clear_selection();
+        for (ObjectIterator it(thunderspark_356_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        effectswatersplash_433_instances.clear_selection();
+        for (ObjectIterator it(effectswatersplash_433_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        sparkle1_317_instances.clear_selection();
+        for (ObjectIterator it(sparkle1_317_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        sparkle2_350_instances.clear_selection();
+        for (ObjectIterator it(sparkle2_350_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        sparkle3_351_instances.clear_selection();
+        for (ObjectIterator it(sparkle3_351_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        sparkle4_352_instances.clear_selection();
+        for (ObjectIterator it(sparkle4_352_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        sparkle5_353_instances.clear_selection();
+        for (ObjectIterator it(sparkle5_353_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        ringsparkle_147_instances.clear_selection();
+        for (ObjectIterator it(ringsparkle_147_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        effectsdebris_336_instances.clear_selection();
+        for (ObjectIterator it(effectsdebris_336_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+            ((Active*)*it)->get_movement()->start();
+        }
+        effectsshield_323_instances.clear_selection();
+        for (ObjectIterator it(effectsshield_323_instances); !it.end(); ++it) {
+            ((Active*)*it)->get_movement()->start();
+        }
+        effectsspringbeam_487_instances.clear_selection();
+        for (ObjectIterator it(effectsspringbeam_487_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        // icache destruction
+        leveljccollapsingplatformpiece_2552_instances.clear_selection();
+        levelthcollapsingplatformpiece_3290_instances.clear_selection();
+        customtile18_3956_instances.clear_selection();
+        corkscrewdoor_3677_instances.clear_selection();
+        pushableblock4_2394_instances.clear_selection();
+        gimmickmovingpillar3_1533_instances.clear_selection();
+        customtile22_3960_instances.clear_selection();
+        sbloop6_2350_instances.clear_selection();
+        playeractionvaluesb_405_instances.clear_selection();
+        playerblocker_2881_instances.clear_selection();
+        layer0loop6_2094_instances.clear_selection();
+        hazardspikesup_575_instances.clear_selection();
+        gimmickconveyorbeltright3_2945_instances.clear_selection();
+        levelfireplatform2_2864_instances.clear_selection();
+        tbpipeloop3_2932_instances.clear_selection();
+        customtile21_3959_instances.clear_selection();
+        switchdoor_752_instances.clear_selection();
+        fdlooplayer15_3789_instances.clear_selection();
+        levellayer115_1209_instances.clear_selection();
+        collapsingsegment2_4055_instances.clear_selection();
+        gimmickelevator_2145_instances.clear_selection();
+        levelballtunnel2_2390_instances.clear_selection();
+        switchplatform_2225_instances.clear_selection();
+        customtile17_3955_instances.clear_selection();
+        levellayer03_1629_instances.clear_selection();
+        levellayer1loop2_1628_instances.clear_selection();
+        yellowspringdown_454_instances.clear_selection();
+        customtile19_3957_instances.clear_selection();
+        layer0loop3_1981_instances.clear_selection();
+        tbpipeloop8_2947_instances.clear_selection();
+        pushableblock1_548_instances.clear_selection();
+        bossgate_2003_instances.clear_selection();
+        fdlooplayer12_3776_instances.clear_selection();
+        levelthcollapsingplatform_3289_instances.clear_selection();
+        turningspring_2085_instances.clear_selection();
+        levellayer1loop03_1210_instances.clear_selection();
+        spikeceiling_1692_instances.clear_selection();
+        bossdoor_3316_instances.clear_selection();
+        tbpipeloop2_2929_instances.clear_selection();
+        pllayer01_3083_instances.clear_selection();
+        gimmickconveyorbeltleft3_2951_instances.clear_selection();
+        levelelectriccrusher_3680_instances.clear_selection();
+        yellowspringleft_453_instances.clear_selection();
+        pllayer12_3089_instances.clear_selection();
+        breakablerock_1003_instances.clear_selection();
+        scrollingfloor_2146_instances.clear_selection();
+        gimmickcrusherplatform_2431_instances.clear_selection();
+        ramp1_1994_instances.clear_selection();
+        customtile25_3963_instances.clear_selection();
+        minibossbarrier_968_instances.clear_selection();
+        tbpipeloop4_2933_instances.clear_selection();
+        customtile14_3952_instances.clear_selection();
+        customtile4_3942_instances.clear_selection();
+        largecolumn2_1986_instances.clear_selection();
+        gimmickaxletunnel_1386_instances.clear_selection();
+        tbpipeloop7_2931_instances.clear_selection();
+        keyboard_2065_instances.clear_selection();
+        bosshatchdoor_3442_instances.clear_selection();
+        floorcandle2_4259_instances.clear_selection();
+        hazardspikesleft_577_instances.clear_selection();
+        breakableruins_1308_instances.clear_selection();
+        sbloop1_2334_instances.clear_selection();
+        treetrunk_1158_instances.clear_selection();
+        enemymagnetizercrate_2426_instances.clear_selection();
+        fdlooplayer14_3786_instances.clear_selection();
+        gimmickelevator2_1522_instances.clear_selection();
+        monitormetalshield_346_instances.clear_selection();
+        breakablefloor2_1885_instances.clear_selection();
+        pllayer11_3082_instances.clear_selection();
+        bgloop3_3457_instances.clear_selection();
+        levelcrystalspike_2373_instances.clear_selection();
+        pushableblock3_1518_instances.clear_selection();
+        switchdoor2_771_instances.clear_selection();
+        objectexplosiveblock_2833_instances.clear_selection();
+        layer1loop2_1868_instances.clear_selection();
+        gimmickteetertotter_1951_instances.clear_selection();
+        gimmickverticalhalfpipe1_1945_instances.clear_selection();
+        minibossbulldozerhitbox_1900_instances.clear_selection();
+        layer0loop4_2070_instances.clear_selection();
+        fdrotatingbarrier_3713_instances.clear_selection();
+        gimmickdrillplatform_1627_instances.clear_selection();
+        redspringdown_460_instances.clear_selection();
+        objectbiglift_3714_instances.clear_selection();
+        layer0block_1997_instances.clear_selection();
+        fdlooplayer13_3782_instances.clear_selection();
+        levelhideoutplatform1_3282_instances.clear_selection();
+        hazardspikesup2_4050_instances.clear_selection();
+        largecolumn_1985_instances.clear_selection();
+        sbloop7_2399_instances.clear_selection();
+        bossclawbase_1517_instances.clear_selection();
+        gimmickchainwalldown_2417_instances.clear_selection();
+        gimmickrotatingpipebase_821_instances.clear_selection();
+        customtile27_3965_instances.clear_selection();
+        gimmickchainwallmaskdown_2430_instances.clear_selection();
+        levellift_2772_instances.clear_selection();
+        switchcolumnfront1_1293_instances.clear_selection();
+        monitorearthshield_343_instances.clear_selection();
+        layer0loop5_2071_instances.clear_selection();
+        leveljccollapsingplatform_2569_instances.clear_selection();
+        sbloop3_2336_instances.clear_selection();
+        gimmicksnowspiremask_3372_instances.clear_selection();
+        active4_2398_instances.clear_selection();
+        levellayer1loop01_1358_instances.clear_selection();
+        levellayer115_365_instances.clear_selection();
+        enemybullfragmask_2544_instances.clear_selection();
+        monitor1up_427_instances.clear_selection();
+        customtile12_3950_instances.clear_selection();
+        customtile6_3944_instances.clear_selection();
+        rmalternatepath_1544_instances.clear_selection();
+        fdlooplayer05_3788_instances.clear_selection();
+        objectspiketrap_3975_instances.clear_selection();
+        levelscrollingplatform2_2788_instances.clear_selection();
+        jcslidingplatform_2539_instances.clear_selection();
+        gimmicklanternbridge5_1855_instances.clear_selection();
+        ramp2_1980_instances.clear_selection();
+        levelballtunnel3_2391_instances.clear_selection();
+        levelicebarrier_2581_instances.clear_selection();
+        customtile11_3949_instances.clear_selection();
+        hazardspikesdown_576_instances.clear_selection();
+        levellayer016_1114_instances.clear_selection();
+        breakableplrock_3112_instances.clear_selection();
+        redspringleft_459_instances.clear_selection();
+        collapsingplatform_762_instances.clear_selection();
+        monitorrings_424_instances.clear_selection();
+        layer1loop3_1870_instances.clear_selection();
+        gimmickverticalhalfpipe4_1946_instances.clear_selection();
+        gimmickconveyorbeltleft2_2950_instances.clear_selection();
+        breakablerock2_1129_instances.clear_selection();
+        sbloop5_2348_instances.clear_selection();
+        gimmicklanternbridge7_1857_instances.clear_selection();
+        active_1520_instances.clear_selection();
+        levellayer02_1362_instances.clear_selection();
+        customtile3_3941_instances.clear_selection();
+        active3_2397_instances.clear_selection();
+        playeractionvaluesa_404_instances.clear_selection();
+        jcloop2_2572_instances.clear_selection();
+        levelscrollingplatform1_2787_instances.clear_selection();
+        pllayer02_3084_instances.clear_selection();
+        breakableaquabrick_760_instances.clear_selection();
+        tbpipeloop10_2974_instances.clear_selection();
+        sbloop2_2335_instances.clear_selection();
+        objectswitchblock1_3464_instances.clear_selection();
+        tbpipeloop5_2930_instances.clear_selection();
+        hazardfloortrap_2873_instances.clear_selection();
+        gimmickconveyorbeltleft_2949_instances.clear_selection();
+        levelballtunnel1_1157_instances.clear_selection();
+        rmalternatepath2_1503_instances.clear_selection();
+        gimmickverticalhalfpipe3_1947_instances.clear_selection();
+        lightstonedoor1_1709_instances.clear_selection();
+        monitorwatershield_344_instances.clear_selection();
+        gimmicklanternbridge1_1851_instances.clear_selection();
+        levellayer1loop02_1359_instances.clear_selection();
+        jcloop3_2573_instances.clear_selection();
+        bgloop1_3455_instances.clear_selection();
+        fdlooplayer11_3780_instances.clear_selection();
+        hazardspikesright2_4051_instances.clear_selection();
+        active_2395_instances.clear_selection();
+        levellayer116_366_instances.clear_selection();
+        bosscrystalspire_2418_instances.clear_selection();
+        airlock4_3594_instances.clear_selection();
+        customtile15_3953_instances.clear_selection();
+        monitorwoodshield_342_instances.clear_selection();
+        monitorbomb_580_instances.clear_selection();
+        gimmickmovingpillar1_1531_instances.clear_selection();
+        gimmickrelicflippanel_1364_instances.clear_selection();
+        customtile23_3961_instances.clear_selection();
+        redspringright_458_instances.clear_selection();
+        levellayer1loop03_825_instances.clear_selection();
+        levelsbmovingblock1_2435_instances.clear_selection();
+        minibosstrapdoor_2847_instances.clear_selection();
+        customtile1_3939_instances.clear_selection();
+        scrollingfloor2_3580_instances.clear_selection();
+        mastergroupsa_401_instances.clear_selection();
+        layer0loop2_1867_instances.clear_selection();
+        objecttransporter_3484_instances.clear_selection();
+        breakableaquabrick2_830_instances.clear_selection();
+        lockeddoorbarrier_2792_instances.clear_selection();
+        tbpipeloop6_2934_instances.clear_selection();
+        fdlooplayer01_3783_instances.clear_selection();
+        tbpipeloop11_2975_instances.clear_selection();
+        customtile26_3964_instances.clear_selection();
+        jcloop4_2571_instances.clear_selection();
+        gimmickconveyorbeltright_2943_instances.clear_selection();
+        spiraltunnelmask_1015_instances.clear_selection();
+        fdlooplayer02_3781_instances.clear_selection();
+        breakablefloor1_1884_instances.clear_selection();
+        slimefloor_856_instances.clear_selection();
+        gimmickrollingarchbase_1849_instances.clear_selection();
+        gimmickmovingpillar2_1532_instances.clear_selection();
+        gimmicklanternbridge6_1856_instances.clear_selection();
+        fdlooplayer04_3787_instances.clear_selection();
+        jellyspring_756_instances.clear_selection();
+        customtile16_3954_instances.clear_selection();
+        customtile24_3962_instances.clear_selection();
+        hazardspikesright_578_instances.clear_selection();
+        levelcrusher1_849_instances.clear_selection();
+        bosstunnel2_1201_instances.clear_selection();
+        jcloop1_2570_instances.clear_selection();
+        yellowspringright_452_instances.clear_selection();
+        collapsingsegment1_4053_instances.clear_selection();
+        breakablewall_1872_instances.clear_selection();
+        gimmicklanternbridge4_1854_instances.clear_selection();
+        customtile13_3951_instances.clear_selection();
+        gimmickchainwallup_2416_instances.clear_selection();
+        levellayer015_1385_instances.clear_selection();
+        objectvanishingblock_3159_instances.clear_selection();
+        levelcrusher2_850_instances.clear_selection();
+        sbloop4_2349_instances.clear_selection();
+        levelcrusher1_789_instances.clear_selection();
+        gimmickrotatingpipe_818_instances.clear_selection();
+        levellayer001_1361_instances.clear_selection();
+        redspringup_457_instances.clear_selection();
+        pressuredoor3_3613_instances.clear_selection();
+        airlock1_3593_instances.clear_selection();
+        monitorfireshield_345_instances.clear_selection();
+        pushableblock2_1136_instances.clear_selection();
+        slimeraft_860_instances.clear_selection();
+        customtile5_3943_instances.clear_selection();
+        customtile7_3945_instances.clear_selection();
+        objectteleblockmask_3371_instances.clear_selection();
+        active2_2396_instances.clear_selection();
+        levellayer0loop04_1115_instances.clear_selection();
+        tbpipeloop1_2928_instances.clear_selection();
+        objectswitchblock2_3465_instances.clear_selection();
+        monitorinvincibility_425_instances.clear_selection();
+        lockedlabdoorbarrier_3681_instances.clear_selection();
+        gimmicklanternbridge3_1853_instances.clear_selection();
+        gimmicklanternbridge8_1858_instances.clear_selection();
+        layer1loop_1869_instances.clear_selection();
+        objectspinningbeam_824_instances.clear_selection();
+        levelminetrackswitch_1537_instances.clear_selection();
+        fdlooplayer03_3779_instances.clear_selection();
+        digspothole_1310_instances.clear_selection();
+        lightstonedoor2_1710_instances.clear_selection();
+        bgloop2_3456_instances.clear_selection();
+        gimmickrelicpanel_1302_instances.clear_selection();
+        layer0loop_1866_instances.clear_selection();
+        gimmickchainwallmaskup_2432_instances.clear_selection();
+        tbpipeloop9_2948_instances.clear_selection();
+        levellayer101_1356_instances.clear_selection();
+        monitorcrystals_341_instances.clear_selection();
+        gimmickverticalhalfpipe6_1948_instances.clear_selection();
+        customtile10_3948_instances.clear_selection();
+        levellayer002_1384_instances.clear_selection();
+        customtile2_3940_instances.clear_selection();
+        gimmickverticalhalfpipe5_1950_instances.clear_selection();
+        gimmickverticalhalfpipe2_1949_instances.clear_selection();
+        gimmicklanternbridge2_1852_instances.clear_selection();
+        customtile20_3958_instances.clear_selection();
+        monitorcrate_426_instances.clear_selection();
+        gimmickconveyorbeltright2_2944_instances.clear_selection();
+        gimmickmovingfloor2_1378_instances.clear_selection();
+        monitorkeystone_579_instances.clear_selection();
+        gimmickmovingfloor1_1377_instances.clear_selection();
+        levellayer117_1611_instances.clear_selection();
+        gimmickwaterturbine_2976_instances.clear_selection();
+        gimmickmovingfloor3_1379_instances.clear_selection();
+        for (QualifierIterator it(qualifier_7); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        // icache destruction
+        leveltrolleyplatform2_1943_instances.clear_selection();
+        gimmickbreakoutplatform_3162_instances.clear_selection();
+        levelferriswheel3_1891_instances.clear_selection();
+        levelfloatingplatform2_1511_instances.clear_selection();
+        gimmickbowarrowplatform_3095_instances.clear_selection();
+        levelmovingplatform3_1001_instances.clear_selection();
+        levelhandcar_1539_instances.clear_selection();
+        gimmickdragontunnelmask1_1904_instances.clear_selection();
+        levelmovingplatform01_1528_instances.clear_selection();
+        gimmickdragontunnel1_1969_instances.clear_selection();
+        levelcrankferris_3444_instances.clear_selection();
+        bosstbplatform_3003_instances.clear_selection();
+        gimmickdownhillplatform_3567_instances.clear_selection();
+        levelmovingplatform1_2090_instances.clear_selection();
+        levelfloatingplatform_1156_instances.clear_selection();
+        gimmickrisingswing_1529_instances.clear_selection();
+        shipplatform3_2220_instances.clear_selection();
+        leveltrolleyplatform_1942_instances.clear_selection();
+        levelpistonplatform1_2842_instances.clear_selection();
+        gimmickrollingplatform_1295_instances.clear_selection();
+        laddertop_374_instances.clear_selection();
+        levelferriswheel1_1889_instances.clear_selection();
+        bgplatform1_3443_instances.clear_selection();
+        levelfireplatform1_2771_instances.clear_selection();
+        escalatorleft_2076_instances.clear_selection();
+        gimmickswingplatform_785_instances.clear_selection();
+        planeplatform_2163_instances.clear_selection();
+        yellowspringup_451_instances.clear_selection();
+        gimmickrollingplatformcave_1621_instances.clear_selection();
+        minibossgolempiece2_1373_instances.clear_selection();
+        levellagoonplatform1_3092_instances.clear_selection();
+        gimmickcrankplatformtop2_2927_instances.clear_selection();
+        levelsbplatform1_2221_instances.clear_selection();
+        shipplatform1_2218_instances.clear_selection();
+        yellowspringupright_450_instances.clear_selection();
+        levelwaterplatform_2079_instances.clear_selection();
+        redspringupright_455_instances.clear_selection();
+        levelferriswheel4_1892_instances.clear_selection();
+        levelfloatingplatform_540_instances.clear_selection();
+        redspringupleft_456_instances.clear_selection();
+        gimmickflyingleafplatformmask_2587_instances.clear_selection();
+        levelglacierplatform2_3407_instances.clear_selection();
+        levelaxelplatform3_861_instances.clear_selection();
+        minibossgolempiece1_1374_instances.clear_selection();
+        airventplatform_2793_instances.clear_selection();
+        levelspinplatform_2843_instances.clear_selection();
+        escalatorright_2091_instances.clear_selection();
+        goldplatform3_1861_instances.clear_selection();
+        levelcreekplatform_2549_instances.clear_selection();
+        yellowspringupleft_449_instances.clear_selection();
+        shipplatform2_2219_instances.clear_selection();
+        active_3087_instances.clear_selection();
+        gimmickleafplatform2_2485_instances.clear_selection();
+        levellagoonplatform2_3105_instances.clear_selection();
+        levelaxelplatform1_670_instances.clear_selection();
+        gimmickbridgelog_429_instances.clear_selection();
+        levelferriswheel2_1890_instances.clear_selection();
+        levelmovingplatform1_3980_instances.clear_selection();
+        levelfdpushplatform_3679_instances.clear_selection();
+        crystalplatform_2442_instances.clear_selection();
+        gimmickdragontunnelmask2_1905_instances.clear_selection();
+        aquabrickplatform_761_instances.clear_selection();
+        goldplatform1_1859_instances.clear_selection();
+        levelaxelplatform2_671_instances.clear_selection();
+        spinninglogmask_1126_instances.clear_selection();
+        fdlasertunnelplatform_3868_instances.clear_selection();
+        fdplatform_3682_instances.clear_selection();
+        levelmovingplatform2_987_instances.clear_selection();
+        levelfloatingplatform3_1536_instances.clear_selection();
+        gimmickcrankplatformtop1_2926_instances.clear_selection();
+        waterfalllog_1137_instances.clear_selection();
+        levelrmplatform_1630_instances.clear_selection();
+        gimmickleafplatform1_2484_instances.clear_selection();
+        minibossbonegolempiece5_1703_instances.clear_selection();
+        levelsbplatform3_2322_instances.clear_selection();
+        gimmickcollapsingplatformleftbrick02_684_instances.clear_selection();
+        levelglacierplatform1_3376_instances.clear_selection();
+        goldplatform2_1860_instances.clear_selection();
+        levelvalleyplatform1_986_instances.clear_selection();
+        carouselplatform_2140_instances.clear_selection();
+        for (QualifierIterator it(qualifier_8); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        // icache destruction
+        generaledge03_4037_instances.clear_selection();
+        generaledge02_4036_instances.clear_selection();
+        generaledge01_4035_instances.clear_selection();
+        generaledge04_4038_instances.clear_selection();
+        generaledge05_4039_instances.clear_selection();
+        for (QualifierIterator it(qualifier_9); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        ((Active*)get_instance(crystal_473_instances))->set_visible(false);
+        effectsdust01_349_instances.clear_selection();
+        for (ObjectIterator it(effectsdust01_349_instances); !it.end(); ++it) {
+            ((Active*)*it)->get_movement()->start();
+            ((Active*)*it)->start_animation();
+        }
+        playerskincarol_462_instances.clear_selection();
+        for (ObjectIterator it(playerskincarol_462_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        playerskincaroltail_461_instances.clear_selection();
+        for (ObjectIterator it(playerskincaroltail_461_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        playerskincarolbike_399_instances.clear_selection();
+        for (ObjectIterator it(playerskincarolbike_399_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        playerskinmilla_463_instances.clear_selection();
+        for (ObjectIterator it(playerskinmilla_463_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        playerskinmillatail_398_instances.clear_selection();
+        for (ObjectIterator it(playerskinmillatail_398_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        playerskintorque_467_instances.clear_selection();
+        for (ObjectIterator it(playerskintorque_467_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        playerskintorquearm_466_instances.clear_selection();
+        for (ObjectIterator it(playerskintorquearm_466_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        effectscrystalbit_340_instances.clear_selection();
+        for (ObjectIterator it(effectscrystalbit_340_instances); !it.end(); ++it) {
+            ((Active*)*it)->stop_animation();
+            ((Active*)*it)->start_animation();
+        }
+        ((Active*)get_instance(playerreflect_464_instances))->start_animation();
+        playerprojectile_337_instances.clear_selection();
+        for (ObjectIterator it(playerprojectile_337_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        gimmickhangingmovingbar_2088_instances.clear_selection();
+        for (ObjectIterator it(gimmickhangingmovingbar_2088_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        for (ObjectIterator it(enemyballoon_2072_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        gimmickairballoon_2097_instances.clear_selection();
+        for (ObjectIterator it(gimmickairballoon_2097_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        effectswaterhit_672_instances.clear_selection();
+        for (ObjectIterator it(effectswaterhit_672_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        generalwater_431_instances.clear_selection();
+        for (ObjectIterator it(generalwater_431_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        ((Active*)get_instance(bubblenumbers_446_instances))->start_animation();
+        objectjumppad_547_instances.clear_selection();
+        for (ObjectIterator it(objectjumppad_547_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        objectparasol_2084_instances.clear_selection();
+        for (ObjectIterator it(objectparasol_2084_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        objectcodecid_320_instances.clear_selection();
+        for (ObjectIterator it(objectcodecid_320_instances); !it.end(); ++it) {
+            ((Counter*)*it)->get_movement()->start();
+        }
+        objectextralife_321_instances.clear_selection();
+        for (ObjectIterator it(objectextralife_321_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+            ((Active*)*it)->get_movement()->start();
+        }
+        monitorbroken_347_instances.clear_selection();
+        for (ObjectIterator it(monitorbroken_347_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        effectswhiteburst_5_instances.clear_selection();
+        for (ObjectIterator it(effectswhiteburst_5_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        effectsheart_324_instances.clear_selection();
+        for (ObjectIterator it(effectsheart_324_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        ((Active*)get_instance(guienergy_132_instances))->start_animation();
+        effectflareburst_1912_instances.clear_selection();
+        for (ObjectIterator it(effectflareburst_1912_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        for (ObjectIterator it(enemyduster_2083_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        enemypellet_881_instances.clear_selection();
+        for (ObjectIterator it(enemypellet_881_instances); !it.end(); ++it) {
+            ((Active*)*it)->get_movement()->start();
+            ((Active*)*it)->start_animation();
+        }
+        objectdiscoball_2080_instances.clear_selection();
+        for (ObjectIterator it(objectdiscoball_2080_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        objectdiscoball2_2081_instances.clear_selection();
+        for (ObjectIterator it(objectdiscoball2_2081_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        gachaponfront_1983_instances.clear_selection();
+        for (ObjectIterator it(gachaponfront_1983_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        gachaponwheel_1967_instances.clear_selection();
+        for (ObjectIterator it(gachaponwheel_1967_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        enemyflare_1911_instances.clear_selection();
+        for (ObjectIterator it(enemyflare_1911_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        paperlantern_544_instances.clear_selection();
+        for (ObjectIterator it(paperlantern_544_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+        arrowlight_2021_instances.clear_selection();
+        for (ObjectIterator it(arrowlight_2021_instances); !it.end(); ++it) {
+            ((Active*)*it)->start_animation();
+        }
+    }
+    or_final_or_event_1976_32_1_end: ;
+}
+void Frames::handle_frame_33_events()
+{
+    test_collisions_32();
+    event_func_1769();
+    event_func_1802();
+    event_func_1819();
+    event_func_1856();
+    event_func_1947();
+    event_func_1948();
+    event_func_1949();
+    event_func_1957();
+    event_func_1987();
+    event_func_1988();
+    event_func_1989();
+    event_func_2081();
+    event_func_2254();
+    event_func_2294();
+    event_func_2395();
+    event_func_2399();
+    event_func_7015();
+    event_func_7018();
+    if (next_frame != -1) return;
+    if (!group_main_engine_1) goto group_main_engine_1_end;
+    event_func_7798();
+    event_func_7799();
+    event_func_7800();
+    event_func_7801();
+    event_func_7802();
+    event_func_7803();
+    event_func_7804();
+    event_func_7805();
+    event_func_7806();
+    event_func_7807();
+    event_func_1471();
+    if (!group_main_engine_global_methods_player_1) goto group_main_engine_global_methods_player_1_end;
+    event_func_1472();
+    event_func_1473();
+    event_func_1474();
+    event_func_1475();
+    event_func_1476();
+    event_func_1477();
+    event_func_1478();
+    event_func_1479();
+    event_func_1480();
+    event_func_1481();
+    event_func_1482();
+    event_func_1483();
+    event_func_1484();
+    event_func_1485();
+    event_func_1486();
+    event_func_1487();
+    event_func_1488();
+    event_func_1489();
+    event_func_1490();
+    event_func_2864();
+    event_func_2865();
+    event_func_2866();
+    event_func_1494();
+    event_func_1495();
+    event_func_1496();
+    event_func_1497();
+    event_func_1498();
+    event_func_1499();
+    event_func_1500();
+    event_func_1501();
+    event_func_1502();
+    event_func_1503();
+    event_func_1504();
+    event_func_1505();
+    event_func_1506();
+    if (!group_main_engine_global_methods_player_player_movement_1) goto group_main_engine_global_methods_player_player_movement_1_end;
+    if (!group_main_engine_global_methods_player_player_movement_initial_movement_1) goto group_main_engine_global_methods_player_player_movement_initial_movement_1_end;
+    event_func_1507();
+    group_main_engine_global_methods_player_player_movement_initial_movement_1_end: ;
+    event_func_1508();
+    event_func_1509();
+    event_func_1510();
+    event_func_1511();
+    event_func_1512();
+    event_func_1513();
+    event_func_1514();
+    event_func_1515();
+    event_func_1516();
+    event_func_1517();
+    event_func_1518();
+    event_func_1519();
+    event_func_1520();
+    event_func_1521();
+    event_func_1522();
+    event_func_1523();
+    event_func_1524();
+    event_func_1525();
+    event_func_1526();
+    event_func_1527();
+    event_func_1528();
+    event_func_1529();
+    event_func_1530();
+    event_func_1531();
+    event_func_1532();
+    event_func_1533();
+    event_func_1534();
+    event_func_1535();
+    event_func_1536();
+    event_func_1537();
+    event_func_1538();
+    event_func_1539();
+    event_func_1540();
+    event_func_1541();
+    event_func_1542();
+    event_func_1543();
+    event_func_1544();
+    event_func_1545();
+    group_main_engine_global_methods_player_player_movement_1_end: ;
+    event_func_7808();
+    event_func_1547();
+    event_func_1548();
+    event_func_1549();
+    event_func_1550();
+    event_func_5670();
+    event_func_5671();
+    event_func_1551();
+    event_func_1552();
+    if (!group_main_engine_global_methods_player_player_control_control_1) goto group_main_engine_global_methods_player_player_control_control_1_end;
+    event_func_1553();
+    event_func_1554();
+    event_func_1555();
+    event_func_1556();
+    event_func_1557();
+    event_func_1558();
+    event_func_1559();
+    event_func_1560();
+    event_func_1561();
+    event_func_1562();
+    event_func_1563();
+    event_func_1564();
+    event_func_1565();
+    event_func_1566();
+    event_func_1567();
+    event_func_1568();
+    event_func_1569();
+    event_func_1570();
+    event_func_1571();
+    event_func_1572();
+    event_func_1573();
+    event_func_1574();
+    event_func_1575();
+    event_func_1576();
+    event_func_1577();
+    event_func_1578();
+    event_func_1579();
+    event_func_1580();
+    event_func_1581();
+    event_func_1582();
+    event_func_1583();
+    event_func_1584();
+    event_func_1585();
+    event_func_1586();
+    event_func_1587();
+    group_main_engine_global_methods_player_player_control_control_1_end: ;
+    event_func_1588();
+    event_func_1589();
+    event_func_1590();
+    event_func_1591();
+    event_func_2875();
+    event_func_1593();
+    event_func_1594();
+    event_func_1595();
+    event_func_1596();
+    event_func_1597();
+    event_func_1598();
+    event_func_1599();
+    event_func_1600();
+    event_func_1601();
+    event_func_1602();
+    event_func_1603();
+    event_func_1604();
+    event_func_1605();
+    event_func_1606();
+    event_func_1607();
+    event_func_1608();
+    event_func_1609();
+    event_func_1610();
+    event_func_1611();
+    if (!group_main_engine_global_methods_player_player_control_actions_charge_attack_1) goto group_main_engine_global_methods_player_player_control_actions_charge_attack_1_end;
+    event_func_1612();
+    event_func_1613();
+    event_func_1614();
+    event_func_1615();
+    event_func_1616();
+    group_main_engine_global_methods_player_player_control_actions_charge_attack_1_end: ;
+    event_func_1617();
+    event_func_1618();
+    event_func_1619();
+    event_func_1620();
+    event_func_1621();
+    event_func_1622();
+    event_func_1623();
+    event_func_1624();
+    event_func_1625();
+    event_func_1626();
+    event_func_1627();
+    event_func_1628();
+    event_func_1629();
+    event_func_1630();
+    event_func_1631();
+    event_func_1632();
+    event_func_1633();
+    event_func_1634();
+    event_func_1635();
+    event_func_1636();
+    event_func_1637();
+    event_func_1638();
+    event_func_1639();
+    event_func_1640();
+    event_func_1641();
+    event_func_1642();
+    event_func_1643();
+    event_func_1644();
+    event_func_1645();
+    event_func_1646();
+    event_func_1647();
+    event_func_1648();
+    event_func_1649();
+    event_func_1650();
+    event_func_1651();
+    event_func_1652();
+    event_func_1653();
+    event_func_1654();
+    event_func_1655();
+    event_func_1656();
+    event_func_1657();
+    if (!group_main_engine_global_methods_player_player_control_actions_common_actions_1) goto group_main_engine_global_methods_player_player_control_actions_common_actions_1_end;
+    if (!group_main_engine_global_methods_player_player_control_actions_common_actions_actions_00_common_1) goto group_main_engine_global_methods_player_player_control_actions_common_actions_actions_00_common_1_end;
+    event_func_1658();
+    event_func_1659();
+    event_func_1660();
+    event_func_1661();
+    event_func_1662();
+    event_func_1663();
+    event_func_1664();
+    event_func_1665();
+    event_func_1666();
+    event_func_1667();
+    event_func_1668();
+    event_func_1669();
+    event_func_1670();
+    event_func_1671();
+    event_func_1672();
+    event_func_1673();
+    event_func_1674();
+    event_func_1675();
+    event_func_1676();
+    event_func_1677();
+    event_func_1678();
+    event_func_1679();
+    event_func_1680();
+    event_func_1681();
+    event_func_1682();
+    event_func_1683();
+    event_func_1684();
+    event_func_1685();
+    event_func_1686();
+    event_func_1687();
+    event_func_1688();
+    event_func_1689();
+    event_func_1690();
+    event_func_1691();
+    event_func_1692();
+    event_func_1693();
+    event_func_1694();
+    event_func_1695();
+    event_func_1696();
+    event_func_1697();
+    event_func_1698();
+    event_func_1699();
+    event_func_1700();
+    event_func_1701();
+    event_func_1702();
+    event_func_1703();
+    event_func_1704();
+    event_func_1705();
+    event_func_1706();
+    event_func_1707();
+    event_func_1708();
+    event_func_1709();
+    event_func_1710();
+    event_func_1711();
+    event_func_1712();
+    event_func_1713();
+    event_func_1714();
+    event_func_1715();
+    event_func_1716();
+    event_func_1717();
+    event_func_1718();
+    event_func_1719();
+    event_func_1720();
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_00_common_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_common_actions_actions_01_jump_1) goto group_main_engine_global_methods_player_player_control_actions_common_actions_actions_01_jump_1_end;
+    event_func_1721();
+    event_func_1722();
+    event_func_1723();
+    event_func_1724();
+    event_func_1725();
+    event_func_1726();
+    event_func_1727();
+    event_func_1728();
+    event_func_1729();
+    event_func_1730();
+    event_func_1731();
+    event_func_1732();
+    event_func_1733();
+    event_func_1734();
+    event_func_1735();
+    event_func_1736();
+    event_func_1737();
+    event_func_1738();
+    event_func_1739();
+    event_func_1740();
+    event_func_1741();
+    event_func_1742();
+    event_func_1743();
+    event_func_1744();
+    event_func_1745();
+    event_func_1746();
+    event_func_1747();
+    event_func_1748();
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_01_jump_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_common_actions_actions_02_stand_up_1) goto group_main_engine_global_methods_player_player_control_actions_common_actions_actions_02_stand_up_1_end;
+    event_func_1749();
+    event_func_1750();
+    event_func_1751();
+    event_func_1752();
+    event_func_1753();
+    event_func_1754();
+    event_func_1755();
+    event_func_1756();
+    event_func_1757();
+    event_func_1758();
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_02_stand_up_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_common_actions_actions_03_crouch_down_1) goto group_main_engine_global_methods_player_player_control_actions_common_actions_actions_03_crouch_down_1_end;
+    event_func_1759();
+    event_func_1760();
+    event_func_1761();
+    event_func_1762();
+    event_func_1763();
+    event_func_1764();
+    event_func_1765();
+    event_func_1766();
+    event_func_1767();
+    event_func_1768();
+    event_func_1770();
+    event_func_1771();
+    event_func_1772();
+    event_func_1773();
+    event_func_1774();
+    event_func_1775();
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_03_crouch_down_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_common_actions_actions_04_skidding_1) goto group_main_engine_global_methods_player_player_control_actions_common_actions_actions_04_skidding_1_end;
+    event_func_1776();
+    event_func_1777();
+    event_func_1778();
+    event_func_1779();
+    event_func_1780();
+    event_func_1781();
+    event_func_1782();
+    event_func_1783();
+    event_func_1784();
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_04_skidding_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_common_actions_actions_06_rolling_1) goto group_main_engine_global_methods_player_player_control_actions_common_actions_actions_06_rolling_1_end;
+    event_func_1785();
+    event_func_1786();
+    event_func_1787();
+    event_func_1788();
+    event_func_1789();
+    event_func_1790();
+    event_func_1791();
+    event_func_1792();
+    event_func_1793();
+    event_func_1794();
+    event_func_1795();
+    event_func_1796();
+    event_func_1797();
+    event_func_1798();
+    event_func_1799();
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_06_rolling_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_common_actions_actions_08_hurt_1) goto group_main_engine_global_methods_player_player_control_actions_common_actions_actions_08_hurt_1_end;
+    event_func_1800();
+    event_func_1801();
+    event_func_1803();
+    event_func_1804();
+    event_func_1805();
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_08_hurt_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_common_actions_actions_11_pushing_1) goto group_main_engine_global_methods_player_player_control_actions_common_actions_actions_11_pushing_1_end;
+    event_func_1806();
+    event_func_1807();
+    event_func_1808();
+    event_func_1809();
+    event_func_1810();
+    event_func_1811();
+    event_func_1812();
+    event_func_1813();
+    event_func_1814();
+    event_func_1815();
+    event_func_1816();
+    event_func_1817();
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_11_pushing_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_common_actions_actions_12_stunned_1) goto group_main_engine_global_methods_player_player_control_actions_common_actions_actions_12_stunned_1_end;
+    event_func_1818();
+    event_func_1820();
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_12_stunned_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_common_actions_actions_25_pull_up_from_ladder_1) goto group_main_engine_global_methods_player_player_control_actions_common_actions_actions_25_pull_up_from_ladder_1_end;
+    event_func_1821();
+    event_func_1822();
+    event_func_1823();
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_25_pull_up_from_ladder_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_common_actions_actions_38_wall_running_1) goto group_main_engine_global_methods_player_player_control_actions_common_actions_actions_38_wall_running_1_end;
+    event_func_1824();
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_38_wall_running_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_common_actions_actions_39_sitting_1) goto group_main_engine_global_methods_player_player_control_actions_common_actions_actions_39_sitting_1_end;
+    event_func_1825();
+    event_func_6915();
+    event_func_6916();
+    event_func_6917();
+    event_func_2908();
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_39_sitting_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_common_actions_actions_40_springs_1) goto group_main_engine_global_methods_player_player_control_actions_common_actions_actions_40_springs_1_end;
+    event_func_1827();
+    event_func_1828();
+    event_func_1829();
+    event_func_1830();
+    event_func_1831();
+    event_func_1832();
+    event_func_1833();
+    event_func_1834();
+    event_func_1835();
+    event_func_1836();
+    event_func_1837();
+    event_func_1838();
+    event_func_1839();
+    event_func_1840();
+    event_func_1841();
+    event_func_1842();
+    event_func_1843();
+    event_func_1844();
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_40_springs_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_common_actions_actions_41_hanging_1) goto group_main_engine_global_methods_player_player_control_actions_common_actions_actions_41_hanging_1_end;
+    event_func_1845();
+    event_func_1846();
+    event_func_1847();
+    event_func_1848();
+    event_func_3858();
+    event_func_3859();
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_41_hanging_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_common_actions_actions_43_forced_ball_mode_1) goto group_main_engine_global_methods_player_player_control_actions_common_actions_actions_43_forced_ball_mode_1_end;
+    event_func_1851();
+    event_func_1852();
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_43_forced_ball_mode_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_common_actions_actions_45_halfpipe_1) goto group_main_engine_global_methods_player_player_control_actions_common_actions_actions_45_halfpipe_1_end;
+    event_func_1853();
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_45_halfpipe_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_common_actions_actions_46_ladder_1) goto group_main_engine_global_methods_player_player_control_actions_common_actions_actions_46_ladder_1_end;
+    event_func_1854();
+    event_func_1855();
+    event_func_1857();
+    event_func_1858();
+    event_func_1859();
+    event_func_1860();
+    event_func_1861();
+    event_func_1862();
+    event_func_1863();
+    event_func_1864();
+    event_func_1865();
+    event_func_1866();
+    event_func_1867();
+    event_func_1868();
+    event_func_3860();
+    event_func_3861();
+    event_func_1871();
+    event_func_3862();
+    event_func_3863();
+    event_func_3864();
+    event_func_1875();
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_46_ladder_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_common_actions_actions_50_cutscene_poses_1) goto group_main_engine_global_methods_player_player_control_actions_common_actions_actions_50_cutscene_poses_1_end;
+    event_func_1876();
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_50_cutscene_poses_1_end: ;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_death_actions_actions_09_die_1) goto group_main_engine_global_methods_player_player_control_actions_death_actions_actions_09_die_1_end;
+    event_func_1877();
+    event_func_3865();
+    event_func_1879();
+    event_func_1880();
+    event_func_1881();
+    event_func_1881();
+    event_func_1881();
+    event_func_1881();
+    event_func_1882();
+    event_func_1883();
+    event_func_1884();
+    event_func_7809();
+    event_func_1886();
+    event_func_1887();
+    event_func_1888();
+    event_func_1889();
+    event_func_1890();
+    event_func_1891();
+    event_func_1892();
+    event_func_1893();
+    event_func_1894();
+    event_func_1895();
+    event_func_1896();
+    event_func_1897();
+    group_main_engine_global_methods_player_player_control_actions_death_actions_actions_09_die_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_death_actions_actions_10_drown_1) goto group_main_engine_global_methods_player_player_control_actions_death_actions_actions_10_drown_1_end;
+    event_func_1898();
+    event_func_2917();
+    event_func_1900();
+    event_func_7810();
+    event_func_1902();
+    event_func_1903();
+    event_func_1904();
+    event_func_1905();
+    event_func_1906();
+    event_func_1907();
+    event_func_1908();
+    event_func_1909();
+    event_func_1910();
+    event_func_1911();
+    event_func_1912();
+    event_func_1913();
+    event_func_1914();
+    group_main_engine_global_methods_player_player_control_actions_death_actions_actions_10_drown_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_lilac_actions_1) goto group_main_engine_global_methods_player_player_control_actions_lilac_actions_1_end;
+    if (!group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_05_dragon_boost_1) goto group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_05_dragon_boost_1_end;
+    event_func_1915();
+    event_func_1916();
+    event_func_1917();
+    event_func_1918();
+    event_func_1919();
+    event_func_1920();
+    event_func_1921();
+    event_func_1922();
+    event_func_1923();
+    event_func_1924();
+    event_func_1925();
+    event_func_1926();
+    event_func_1927();
+    event_func_1928();
+    event_func_1929();
+    event_func_1930();
+    event_func_1931();
+    event_func_1932();
+    event_func_1933();
+    event_func_1934();
+    event_func_1935();
+    group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_05_dragon_boost_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_19_dive_kick_1) goto group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_19_dive_kick_1_end;
+    event_func_1936();
+    event_func_1937();
+    event_func_1938();
+    event_func_1939();
+    group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_19_dive_kick_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_20_hair_whip_1) goto group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_20_hair_whip_1_end;
+    event_func_1940();
+    event_func_1941();
+    event_func_1942();
+    event_func_1943();
+    event_func_1944();
+    event_func_1945();
+    event_func_1946();
+    event_func_1950();
+    event_func_1951();
+    group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_20_hair_whip_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_21_rising_slash_1) goto group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_21_rising_slash_1_end;
+    event_func_1952();
+    event_func_1953();
+    event_func_1954();
+    event_func_1955();
+    event_func_1956();
+    event_func_1958();
+    event_func_1959();
+    group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_21_rising_slash_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_26_dragon_cyclone_1) goto group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_26_dragon_cyclone_1_end;
+    event_func_1960();
+    event_func_1961();
+    event_func_1962();
+    event_func_1963();
+    event_func_1964();
+    event_func_1965();
+    event_func_1966();
+    event_func_1967();
+    event_func_1968();
+    event_func_1969();
+    event_func_1970();
+    event_func_1971();
+    group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_26_dragon_cyclone_1_end: ;
+    event_func_1972();
+    group_main_engine_global_methods_player_player_control_actions_lilac_actions_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_spade_actions_1) goto group_main_engine_global_methods_player_player_control_actions_spade_actions_1_end;
+    if (!group_main_engine_global_methods_player_player_control_actions_spade_actions_power_cards_1) goto group_main_engine_global_methods_player_player_control_actions_spade_actions_power_cards_1_end;
+    event_func_1973();
+    event_func_1974();
+    event_func_1975();
+    event_func_1976();
+    event_func_1977();
+    event_func_1978();
+    event_func_1979();
+    group_main_engine_global_methods_player_player_control_actions_spade_actions_power_cards_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_spade_actions_actions_20_card_throw_1) goto group_main_engine_global_methods_player_player_control_actions_spade_actions_actions_20_card_throw_1_end;
+    event_func_1980();
+    event_func_1981();
+    event_func_1982();
+    event_func_1983();
+    event_func_1984();
+    event_func_1985();
+    event_func_1986();
+    event_func_1990();
+    event_func_1991();
+    group_main_engine_global_methods_player_player_control_actions_spade_actions_actions_20_card_throw_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_spade_actions_actions_21_flash_jump_1) goto group_main_engine_global_methods_player_player_control_actions_spade_actions_actions_21_flash_jump_1_end;
+    event_func_1992();
+    event_func_1993();
+    event_func_1994();
+    event_func_1995();
+    event_func_1996();
+    event_func_1997();
+    event_func_1998();
+    event_func_1999();
+    event_func_2000();
+    event_func_2001();
+    event_func_2002();
+    event_func_2003();
+    event_func_2004();
+    event_func_2005();
+    event_func_2006();
+    event_func_2007();
+    event_func_2008();
+    event_func_2009();
+    event_func_2010();
+    event_func_2011();
+    group_main_engine_global_methods_player_player_control_actions_spade_actions_actions_21_flash_jump_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_spade_actions_actions_42_dual_crash_1) goto group_main_engine_global_methods_player_player_control_actions_spade_actions_actions_42_dual_crash_1_end;
+    event_func_2012();
+    event_func_2013();
+    event_func_2014();
+    event_func_2015();
+    event_func_2016();
+    event_func_2017();
+    event_func_2018();
+    event_func_2019();
+    event_func_2020();
+    event_func_2021();
+    event_func_2022();
+    group_main_engine_global_methods_player_player_control_actions_spade_actions_actions_42_dual_crash_1_end: ;
+    group_main_engine_global_methods_player_player_control_actions_spade_actions_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_carol_actions_1) goto group_main_engine_global_methods_player_player_control_actions_carol_actions_1_end;
+    event_func_2023();
+    event_func_2024();
+    event_func_2025();
+    event_func_2026();
+    event_func_2027();
+    event_func_2028();
+    event_func_2029();
+    event_func_2030();
+    event_func_2031();
+    event_func_2032();
+    event_func_7811();
+    event_func_2034();
+    if (!group_main_engine_global_methods_player_player_control_actions_carol_actions_carol_s_bike_driving_1) goto group_main_engine_global_methods_player_player_control_actions_carol_actions_carol_s_bike_driving_1_end;
+    event_func_2035();
+    event_func_2036();
+    event_func_2037();
+    event_func_2038();
+    event_func_2039();
+    event_func_2040();
+    event_func_2041();
+    event_func_2042();
+    event_func_2043();
+    event_func_2044();
+    event_func_2045();
+    event_func_2046();
+    event_func_2047();
+    event_func_2048();
+    event_func_2049();
+    event_func_2050();
+    event_func_2051();
+    group_main_engine_global_methods_player_player_control_actions_carol_actions_carol_s_bike_driving_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_20_punch_combo_1) goto group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_20_punch_combo_1_end;
+    event_func_2052();
+    event_func_2053();
+    event_func_2054();
+    event_func_2055();
+    event_func_2056();
+    event_func_2057();
+    event_func_2058();
+    event_func_2059();
+    event_func_2060();
+    event_func_2061();
+    event_func_2062();
+    event_func_2063();
+    group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_20_punch_combo_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_44_kick_combo_1) goto group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_44_kick_combo_1_end;
+    event_func_2064();
+    event_func_2065();
+    event_func_2066();
+    event_func_2067();
+    event_func_2068();
+    event_func_2069();
+    event_func_2070();
+    event_func_2071();
+    event_func_2072();
+    event_func_2073();
+    event_func_2074();
+    event_func_2075();
+    group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_44_kick_combo_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_28_wild_slash_unused_1) goto group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_28_wild_slash_unused_1_end;
+    event_func_2076();
+    event_func_2077();
+    event_func_2078();
+    event_func_2079();
+    event_func_2080();
+    group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_28_wild_slash_unused_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_32_air_boost_1) goto group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_32_air_boost_1_end;
+    event_func_2082();
+    event_func_2083();
+    event_func_2084();
+    event_func_2085();
+    event_func_2086();
+    event_func_2087();
+    event_func_2088();
+    event_func_2089();
+    event_func_2090();
+    group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_32_air_boost_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_47_wall_cling_1) goto group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_47_wall_cling_1_end;
+    event_func_2091();
+    event_func_2092();
+    event_func_2093();
+    event_func_2094();
+    event_func_2095();
+    event_func_2096();
+    event_func_2097();
+    event_func_2098();
+    event_func_2097();
+    event_func_2099();
+    event_func_2100();
+    event_func_2101();
+    group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_47_wall_cling_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_48_jump_pads_1) goto group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_48_jump_pads_1_end;
+    event_func_2102();
+    event_func_2103();
+    event_func_6192();
+    event_func_4779();
+    event_func_2104();
+    event_func_2105();
+    event_func_2106();
+    event_func_2107();
+    event_func_2108();
+    event_func_2109();
+    event_func_2110();
+    event_func_4780();
+    event_func_2111();
+    event_func_6193();
+    event_func_2112();
+    event_func_2113();
+    event_func_4782();
+    event_func_2114();
+    group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_48_jump_pads_1_end: ;
+    group_main_engine_global_methods_player_player_control_actions_carol_actions_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_milla_actions_milla_s_abilities_1) goto group_main_engine_global_methods_player_player_control_actions_milla_actions_milla_s_abilities_1_end;
+    event_func_2115();
+    event_func_2116();
+    event_func_2117();
+    event_func_2118();
+    event_func_2119();
+    event_func_2120();
+    event_func_2965();
+    event_func_2121();
+    event_func_2966();
+    event_func_2967();
+    event_func_2124();
+    event_func_2125();
+    event_func_2126();
+    event_func_2127();
+    event_func_2128();
+    event_func_2129();
+    event_func_2130();
+    event_func_2131();
+    event_func_2132();
+    event_func_2133();
+    event_func_2134();
+    event_func_2135();
+    event_func_2136();
+    event_func_2137();
+    event_func_2138();
+    event_func_2139();
+    event_func_2140();
+    event_func_2141();
+    event_func_2142();
+    event_func_2143();
+    event_func_2144();
+    event_func_2145();
+    event_func_2146();
+    event_func_2147();
+    event_func_2968();
+    event_func_2149();
+    event_func_2150();
+    event_func_2151();
+    event_func_2152();
+    event_func_2153();
+    event_func_2154();
+    event_func_2155();
+    event_func_2156();
+    event_func_2157();
+    event_func_2158();
+    group_main_engine_global_methods_player_player_control_actions_milla_actions_milla_s_abilities_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_20_summon_block_1) goto group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_20_summon_block_1_end;
+    event_func_2159();
+    event_func_2160();
+    event_func_2161();
+    event_func_2162();
+    event_func_2163();
+    event_func_2969();
+    group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_20_summon_block_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_22_float_1) goto group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_22_float_1_end;
+    event_func_2164();
+    event_func_2165();
+    event_func_2166();
+    event_func_2167();
+    event_func_2168();
+    event_func_2169();
+    event_func_2170();
+    group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_22_float_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_27_digging_pick_up_1) goto group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_27_digging_pick_up_1_end;
+    event_func_2171();
+    event_func_2172();
+    event_func_2173();
+    event_func_2174();
+    event_func_2973();
+    event_func_2175();
+    event_func_2176();
+    event_func_2177();
+    event_func_2178();
+    event_func_2179();
+    event_func_2180();
+    event_func_2181();
+    event_func_2182();
+    event_func_2183();
+    event_func_2184();
+    event_func_2185();
+    group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_27_digging_pick_up_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_30_carry_object_1) goto group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_30_carry_object_1_end;
+    event_func_2186();
+    event_func_2187();
+    event_func_2188();
+    event_func_2189();
+    event_func_2190();
+    event_func_2191();
+    event_func_2192();
+    event_func_2193();
+    group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_30_carry_object_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_31_reflection_shield_1) goto group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_31_reflection_shield_1_end;
+    event_func_2194();
+    event_func_2195();
+    event_func_2196();
+    event_func_2197();
+    event_func_2198();
+    event_func_2199();
+    event_func_2200();
+    event_func_2201();
+    event_func_2202();
+    event_func_2203();
+    event_func_2204();
+    event_func_2205();
+    event_func_2206();
+    event_func_2207();
+    event_func_2208();
+    group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_31_reflection_shield_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_torque_actions_1) goto group_main_engine_global_methods_player_player_control_actions_torque_actions_1_end;
+    event_func_2209();
+    if (!group_main_engine_global_methods_player_player_control_actions_torque_actions_torque_weapon_system_1) goto group_main_engine_global_methods_player_player_control_actions_torque_actions_torque_weapon_system_1_end;
+    event_func_2210();
+    if (!group_main_engine_global_methods_player_player_control_actions_torque_actions_torque_weapon_system_weapon_update_1) goto group_main_engine_global_methods_player_player_control_actions_torque_actions_torque_weapon_system_weapon_update_1_end;
+    event_func_2211();
+    event_func_2212();
+    event_func_2213();
+    event_func_2214();
+    event_func_2215();
+    event_func_2216();
+    event_func_2217();
+    event_func_2218();
+    event_func_2219();
+    event_func_2220();
+    event_func_2221();
+    event_func_2974();
+    group_main_engine_global_methods_player_player_control_actions_torque_actions_torque_weapon_system_weapon_update_1_end: ;
+    event_func_2975();
+    event_func_2224();
+    event_func_2225();
+    event_func_2226();
+    event_func_2227();
+    event_func_2228();
+    event_func_2229();
+    event_func_2230();
+    event_func_2231();
+    event_func_2232();
+    event_func_2233();
+    event_func_2234();
+    event_func_2235();
+    event_func_2236();
+    event_func_2237();
+    event_func_2238();
+    event_func_2239();
+    event_func_2240();
+    event_func_2241();
+    event_func_2242();
+    event_func_2243();
+    event_func_2244();
+    event_func_2245();
+    event_func_2246();
+    event_func_2247();
+    event_func_2248();
+    event_func_2249();
+    event_func_2250();
+    event_func_2251();
+    event_func_2252();
+    group_main_engine_global_methods_player_player_control_actions_torque_actions_torque_weapon_system_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_actions_torque_actions_actions_37_torque_s_form_switch_1) goto group_main_engine_global_methods_player_player_control_actions_torque_actions_actions_37_torque_s_form_switch_1_end;
+    event_func_2253();
+    event_func_2255();
+    group_main_engine_global_methods_player_player_control_actions_torque_actions_actions_37_torque_s_form_switch_1_end: ;
+    group_main_engine_global_methods_player_player_control_actions_torque_actions_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_invincibility_and_speed_sneakers_1) goto group_main_engine_global_methods_player_player_control_invincibility_and_speed_sneakers_1_end;
+    event_func_2256();
+    event_func_2257();
+    event_func_2258();
+    event_func_2259();
+    event_func_2260();
+    event_func_2261();
+    group_main_engine_global_methods_player_player_control_invincibility_and_speed_sneakers_1_end: ;
+    if (!group_main_engine_global_methods_player_player_control_check_for_being_hurt_1) goto group_main_engine_global_methods_player_player_control_check_for_being_hurt_1_end;
+    event_func_2262();
+    event_func_2263();
+    event_func_2264();
+    event_func_2265();
+    event_func_2266();
+    event_func_2267();
+    event_func_2268();
+    event_func_2269();
+    event_func_2270();
+    event_func_1366();
+    event_func_1367();
+    event_func_2271();
+    event_func_2272();
+    group_main_engine_global_methods_player_player_control_check_for_being_hurt_1_end: ;
+    event_func_2273();
+    event_func_1251();
+    event_func_2274();
+    event_func_2275();
+    event_func_2276();
+    event_func_2277();
+    event_func_2278();
+    event_func_2279();
+    event_func_2280();
+    event_func_2281();
+    event_func_2282();
+    event_func_2283();
+    event_func_2284();
+    event_func_2285();
+    event_func_2286();
+    event_func_2287();
+    event_func_2288();
+    event_func_2289();
+    event_func_2290();
+    event_func_2291();
+    event_func_2292();
+    event_func_2293();
+    event_func_2295();
+    event_func_2296();
+    event_func_2297();
+    event_func_2298();
+    event_func_2299();
+    event_func_2300();
+    event_func_2301();
+    event_func_2302();
+    event_func_2303();
+    event_func_2304();
+    event_func_2305();
+    event_func_2306();
+    event_func_2307();
+    event_func_2308();
+    event_func_2309();
+    event_func_2310();
+    event_func_2311();
+    event_func_2312();
+    event_func_2313();
+    event_func_2314();
+    event_func_2315();
+    event_func_2316();
+    event_func_2317();
+    event_func_2318();
+    event_func_2319();
+    event_func_2320();
+    event_func_2321();
+    event_func_2322();
+    event_func_2323();
+    event_func_2324();
+    event_func_2325();
+    event_func_2326();
+    event_func_2327();
+    event_func_2328();
+    event_func_2329();
+    event_func_2330();
+    event_func_2331();
+    event_func_2332();
+    event_func_2333();
+    event_func_2334();
+    event_func_2335();
+    event_func_2336();
+    event_func_2337();
+    event_func_2338();
+    event_func_2339();
+    event_func_2340();
+    event_func_2341();
+    event_func_2342();
+    event_func_2343();
+    event_func_2344();
+    event_func_2345();
+    event_func_2346();
+    event_func_2347();
+    event_func_2348();
+    event_func_2349();
+    event_func_2350();
+    event_func_2351();
+    event_func_2352();
+    event_func_2353();
+    event_func_2354();
+    event_func_2355();
+    event_func_2356();
+    event_func_2357();
+    event_func_2358();
+    event_func_2359();
+    event_func_2360();
+    event_func_2361();
+    event_func_2362();
+    event_func_2363();
+    event_func_2364();
+    event_func_2365();
+    event_func_2366();
+    event_func_2367();
+    event_func_2368();
+    event_func_2369();
+    event_func_2370();
+    event_func_2371();
+    event_func_2372();
+    group_main_engine_global_methods_player_1_end: ;
+    event_func_2373();
+    event_func_2374();
+    event_func_2375();
+    event_func_2376();
+    event_func_2377();
+    event_func_2378();
+    event_func_2379();
+    event_func_2380();
+    event_func_2381();
+    event_func_2382();
+    event_func_2383();
+    event_func_2384();
+    event_func_2385();
+    event_func_2386();
+    event_func_2387();
+    event_func_2388();
+    event_func_2389();
+    event_func_2390();
+    event_func_2391();
+    event_func_2392();
+    event_func_2393();
+    event_func_2394();
+    event_func_2396();
+    event_func_2397();
+    event_func_2398();
+    event_func_2400();
+    event_func_2401();
+    event_func_2402();
+    event_func_2403();
+    event_func_2404();
+    event_func_2405();
+    event_func_2406();
+    event_func_2407();
+    event_func_2408();
+    event_func_2409();
+    event_func_2410();
+    event_func_2411();
+    event_func_2412();
+    event_func_2413();
+    event_func_2414();
+    event_func_2415();
+    event_func_2416();
+    event_func_2417();
+    event_func_2418();
+    event_func_2419();
+    event_func_2420();
+    event_func_2421();
+    event_func_2422();
+    event_func_2423();
+    event_func_2424();
+    event_func_2425();
+    event_func_2426();
+    event_func_2427();
+    event_func_2428();
+    event_func_2429();
+    event_func_2430();
+    event_func_2431();
+    event_func_2432();
+    event_func_2433();
+    event_func_2434();
+    event_func_2435();
+    event_func_2436();
+    event_func_2437();
+    event_func_2427();
+    event_func_2438();
+    event_func_2429();
+    event_func_2439();
+    event_func_2440();
+    event_func_2441();
+    event_func_2442();
+    event_func_2443();
+    event_func_2444();
+    event_func_2445();
+    event_func_2446();
+    event_func_2447();
+    event_func_2448();
+    event_func_3050();
+    event_func_3051();
+    event_func_3052();
+    event_func_3053();
+    event_func_3054();
+    event_func_3055();
+    event_func_3056();
+    event_func_3057();
+    event_func_3058();
+    if (!group_main_engine_global_methods_common_objects_collectables_tao_stone_1) goto group_main_engine_global_methods_common_objects_collectables_tao_stone_1_end;
+    event_func_3059();
+    event_func_3060();
+    event_func_3061();
+    event_func_3062();
+    event_func_3063();
+    event_func_3064();
+    event_func_3065();
+    event_func_2449();
+    group_main_engine_global_methods_common_objects_collectables_tao_stone_1_end: ;
+    event_func_3066();
+    event_func_2451();
+    event_func_2452();
+    event_func_2453();
+    event_func_2454();
+    event_func_2454();
+    event_func_2455();
+    event_func_2456();
+    event_func_2457();
+    event_func_2458();
+    event_func_2459();
+    event_func_2460();
+    event_func_2461();
+    event_func_2462();
+    event_func_2463();
+    event_func_2464();
+    event_func_2465();
+    event_func_2466();
+    event_func_2467();
+    event_func_2468();
+    event_func_2469();
+    event_func_2470();
+    event_func_2471();
+    event_func_2472();
+    event_func_2473();
+    event_func_2474();
+    event_func_2475();
+    event_func_2476();
+    event_func_2477();
+    event_func_2478();
+    event_func_2479();
+    event_func_2480();
+    event_func_2481();
+    event_func_2482();
+    event_func_2483();
+    event_func_2484();
+    event_func_2485();
+    event_func_2486();
+    event_func_2487();
+    event_func_2488();
+    event_func_2489();
+    event_func_2490();
+    event_func_2491();
+    event_func_2492();
+    event_func_2493();
+    event_func_2494();
+    event_func_2495();
+    event_func_2496();
+    event_func_2497();
+    event_func_2498();
+    event_func_2499();
+    event_func_2500();
+    event_func_2501();
+    event_func_2502();
+    event_func_2503();
+    event_func_2504();
+    event_func_2505();
+    event_func_2506();
+    event_func_2507();
+    event_func_2508();
+    event_func_2509();
+    event_func_2509();
+    event_func_2510();
+    event_func_2511();
+    event_func_2512();
+    event_func_2513();
+    event_func_2514();
+    event_func_3067();
+    event_func_3866();
+    event_func_3068();
+    event_func_3069();
+    event_func_3070();
+    event_func_3071();
+    event_func_3072();
+    event_func_3073();
+    event_func_2515();
+    event_func_2516();
+    event_func_2517();
+    event_func_2518();
+    event_func_2519();
+    event_func_2520();
+    event_func_2521();
+    event_func_2522();
+    event_func_2523();
+    event_func_2524();
+    if (!group_main_engine_global_methods_common_objects_shields_1_wood_shield_1) goto group_main_engine_global_methods_common_objects_shields_1_wood_shield_1_end;
+    event_func_2525();
+    event_func_2526();
+    event_func_2527();
+    event_func_2528();
+    event_func_2529();
+    event_func_2530();
+    event_func_2531();
+    event_func_2532();
+    event_func_2533();
+    group_main_engine_global_methods_common_objects_shields_1_wood_shield_1_end: ;
+    if (!group_main_engine_global_methods_common_objects_shields_2_flame_shield_1) goto group_main_engine_global_methods_common_objects_shields_2_flame_shield_1_end;
+    event_func_2534();
+    event_func_2535();
+    event_func_2536();
+    event_func_2537();
+    group_main_engine_global_methods_common_objects_shields_2_flame_shield_1_end: ;
+    if (!group_main_engine_global_methods_common_objects_shields_3_magnetic_shield_1) goto group_main_engine_global_methods_common_objects_shields_3_magnetic_shield_1_end;
+    event_func_2538();
+    event_func_2539();
+    group_main_engine_global_methods_common_objects_shields_3_magnetic_shield_1_end: ;
+    if (!group_main_engine_global_methods_common_objects_shields_4_water_shield_1) goto group_main_engine_global_methods_common_objects_shields_4_water_shield_1_end;
+    event_func_2540();
+    event_func_2541();
+    event_func_2542();
+    event_func_2543();
+    event_func_2544();
+    event_func_2545();
+    event_func_2546();
+    group_main_engine_global_methods_common_objects_shields_4_water_shield_1_end: ;
+    if (!group_main_engine_global_methods_common_objects_shields_5_earth_shield_1) goto group_main_engine_global_methods_common_objects_shields_5_earth_shield_1_end;
+    event_func_2547();
+    event_func_2548();
+    event_func_2549();
+    event_func_2550();
+    event_func_2551();
+    group_main_engine_global_methods_common_objects_shields_5_earth_shield_1_end: ;
+    event_func_3081();
+    event_func_3082();
+    event_func_3083();
+    event_func_3084();
+    event_func_3867();
+    event_func_3868();
+    event_func_2554();
+    event_func_3869();
+    event_func_3870();
+    event_func_2557();
+    event_func_2558();
+    event_func_2559();
+    event_func_2560();
+    event_func_2561();
+    event_func_2562();
+    event_func_2563();
+    event_func_2564();
+    event_func_2565();
+    event_func_2566();
+    event_func_2567();
+    event_func_2568();
+    event_func_2569();
+    event_func_2570();
+    event_func_2571();
+    event_func_2572();
+    event_func_2573();
+    event_func_2574();
+    event_func_2575();
+    event_func_2576();
+    event_func_2577();
+    event_func_2578();
+    event_func_2579();
+    event_func_2580();
+    event_func_2581();
+    event_func_2582();
+    event_func_2583();
+    event_func_2584();
+    event_func_2585();
+    event_func_2586();
+    event_func_2587();
+    event_func_2588();
+    event_func_2589();
+    event_func_2590();
+    event_func_2591();
+    event_func_2592();
+    event_func_2593();
+    event_func_2594();
+    event_func_2595();
+    event_func_2596();
+    event_func_2597();
+    event_func_2598();
+    event_func_2599();
+    event_func_2600();
+    event_func_2601();
+    event_func_2602();
+    event_func_2603();
+    event_func_2604();
+    event_func_2605();
+    event_func_2606();
+    event_func_2607();
+    event_func_2608();
+    event_func_2609();
+    event_func_2610();
+    event_func_2611();
+    event_func_2612();
+    event_func_2613();
+    event_func_2614();
+    event_func_3092();
+    event_func_3093();
+    event_func_3094();
+    event_func_4783();
+    event_func_4784();
+    event_func_3097();
+    event_func_4785();
+    event_func_4786();
+    event_func_4787();
+    event_func_4788();
+    event_func_4789();
+    event_func_4790();
+    event_func_7812();
+    event_func_3105();
+    event_func_3106();
+    event_func_3107();
+    event_func_3108();
+    event_func_3109();
+    event_func_3110();
+    event_func_3111();
+    event_func_3112();
+    event_func_3871();
+    event_func_3114();
+    event_func_3872();
+    event_func_3873();
+    if (!group_main_engine_level_specific_methods_gimmicks_and_special_objects_dimensionwarped_basic_hanging_bar_s2_sky_fortress_zone_1) goto group_main_engine_level_specific_methods_gimmicks_and_special_objects_dimensionwarped_basic_hanging_bar_s2_sky_fortress_zone_1_end;
+    event_func_3874();
+    event_func_3875();
+    event_func_3876();
+    group_main_engine_level_specific_methods_gimmicks_and_special_objects_dimensionwarped_basic_hanging_bar_s2_sky_fortress_zone_1_end: ;
+    event_func_7813();
+    event_func_7814();
+    event_func_7815();
+    event_func_7816();
+    event_func_7817();
+    event_func_7818();
+    event_func_7819();
+    event_func_7820();
+    event_func_7821();
+    event_func_7822();
+    event_func_7823();
+    event_func_7824();
+    event_func_7825();
+    event_func_7826();
+    event_func_7827();
+    event_func_7828();
+    event_func_7829();
+    event_func_7830();
+    event_func_7831();
+    event_func_7832();
+    event_func_7833();
+    event_func_7834();
+    event_func_7835();
+    event_func_7836();
+    event_func_7837();
+    event_func_7838();
+    event_func_7839();
+    event_func_7840();
+    event_func_7841();
+    event_func_4290();
+    event_func_5473();
+    event_func_7842();
+    event_func_7843();
+    event_func_7844();
+    event_func_7845();
+    event_func_7846();
+    event_func_7262();
+    event_func_7847();
+    event_func_6932();
+    event_func_7848();
+    event_func_7849();
+    event_func_7850();
+    event_func_7851();
+    event_func_7001();
+    event_func_7002();
+    event_func_7003();
+    event_func_7004();
+    event_func_7852();
+    event_func_7853();
+    event_func_7854();
+    event_func_7855();
+    event_func_7856();
+    event_func_7857();
+    event_func_7858();
+    event_func_7859();
+    event_func_7860();
+    event_func_7861();
+    event_func_7862();
+    event_func_7863();
+    event_func_7864();
+    event_func_7865();
+    event_func_7866();
+    event_func_7867();
+    event_func_7868();
+    event_func_5659();
+    event_func_7869();
+    event_func_5661();
+    event_func_7363();
+    event_func_7379();
+    event_func_7380();
+    event_func_7381();
+    event_func_7382();
+    event_func_7383();
+    event_func_7384();
+    event_func_7385();
+    event_func_7386();
+    event_func_7387();
+    event_func_7388();
+    event_func_7389();
+    event_func_7390();
+    event_func_7391();
+    event_func_7392();
+    event_func_7393();
+    event_func_7394();
+    event_func_7395();
+    event_func_7396();
+    event_func_7397();
+    event_func_7398();
+    event_func_7399();
+    event_func_7400();
+    event_func_7870();
+    event_func_7871();
+    event_func_7872();
+    event_func_7873();
+    event_func_7874();
+    event_func_7875();
+    event_func_7876();
+    event_func_7877();
+    event_func_7878();
+    event_func_7879();
+    event_func_7880();
+    event_func_7881();
+    event_func_7882();
+    event_func_7883();
+    event_func_7884();
+    event_func_7885();
+    event_func_7886();
+    event_func_7887();
+    event_func_7888();
+    event_func_7889();
+    event_func_7890();
+    event_func_7891();
+    event_func_7892();
+    event_func_7893();
+    event_func_7894();
+    event_func_7895();
+    event_func_7896();
+    event_func_7897();
+    event_func_7898();
+    event_func_7899();
+    event_func_7900();
+    event_func_3125();
+    event_func_3126();
+    event_func_3127();
+    event_func_3128();
+    event_func_3129();
+    event_func_7901();
+    event_func_7902();
+    event_func_7903();
+    event_func_7904();
+    event_func_7905();
+    event_func_7906();
+    event_func_7907();
+    event_func_7908();
+    event_func_7014();
+    event_func_7016();
+    event_func_7017();
+    event_func_7019();
+    event_func_7909();
+    event_func_7910();
+    event_func_7911();
+    event_func_7912();
+    event_func_7913();
+    event_func_7914();
+    event_func_7915();
+    event_func_7916();
+    event_func_7917();
+    event_func_7918();
+    event_func_7919();
+    event_func_7920();
+    event_func_7032();
+    event_func_7033();
+    event_func_7921();
+    event_func_7035();
+    event_func_7922();
+    event_func_7923();
+    event_func_7924();
+    event_func_7925();
+    event_func_7926();
+    event_func_7927();
+    event_func_7928();
+    event_func_7929();
+    event_func_7930();
+    event_func_7931();
+    event_func_7932();
+    event_func_7933();
+    event_func_7934();
+    event_func_7935();
+    event_func_7936();
+    event_func_7937();
+    event_func_7938();
+    event_func_7939();
+    event_func_7940();
+    event_func_7941();
+    event_func_7942();
+    event_func_7943();
+    event_func_7944();
+    event_func_7945();
+    event_func_7946();
+    event_func_7947();
+    event_func_7948();
+    event_func_7948();
+    event_func_7949();
+    event_func_7950();
+    event_func_7951();
+    event_func_7952();
+    event_func_7953();
+    event_func_7954();
+    event_func_7955();
+    event_func_7956();
+    event_func_7957();
+    event_func_7958();
+    event_func_7959();
+    event_func_7960();
+    event_func_7961();
+    event_func_7962();
+    event_func_7265();
+    event_func_7266();
+    event_func_7267();
+    event_func_7268();
+    event_func_7269();
+    event_func_7270();
+    event_func_7271();
+    event_func_7272();
+    event_func_7963();
+    event_func_7274();
+    event_func_7275();
+    event_func_7276();
+    event_func_7277();
+    event_func_7278();
+    event_func_7279();
+    event_func_7280();
+    event_func_7281();
+    event_func_7282();
+    event_func_7283();
+    event_func_7284();
+    event_func_7285();
+    event_func_7286();
+    event_func_7287();
+    event_func_7288();
+    event_func_7289();
+    event_func_7290();
+    event_func_7291();
+    event_func_7292();
+    event_func_7293();
+    event_func_7294();
+    event_func_7295();
+    event_func_7296();
+    event_func_7297();
+    event_func_7298();
+    event_func_7299();
+    event_func_7300();
+    event_func_7964();
+    event_func_7302();
+    event_func_7965();
+    event_func_7966();
+    event_func_7967();
+    event_func_7968();
+    event_func_7969();
+    event_func_7970();
+    event_func_7971();
+    event_func_7972();
+    event_func_7973();
+    event_func_7974();
+    event_func_7975();
+    event_func_7976();
+    event_func_7977();
+    event_func_7978();
+    event_func_7979();
+    event_func_7980();
+    event_func_5970();
+    event_func_3132();
+    event_func_3133();
+    event_func_3421();
+    event_func_4004();
+    event_func_3135();
+    event_func_7981();
+    event_func_2620();
+    if (!group_main_engine_level_specific_methods_cutscenes_from_previous_frame_1) goto group_main_engine_level_specific_methods_cutscenes_from_previous_frame_1_end;
+    event_func_4311();
+    event_func_4890();
+    group_main_engine_level_specific_methods_cutscenes_from_previous_frame_1_end: ;
+    event_func_7982();
+    event_func_7983();
+    event_func_7984();
+    event_func_7985();
+    event_func_7986();
+    event_func_7987();
+    event_func_7988();
+    event_func_7989();
+    event_func_7990();
+    event_func_7991();
+    event_func_7992();
+    event_func_7993();
+    event_func_7994();
+    event_func_7995();
+    event_func_7996();
+    event_func_7997();
+    event_func_7998();
+    event_func_2650();
+    event_func_2651();
+    event_func_2652();
+    event_func_2653();
+    event_func_2654();
+    event_func_2655();
+    event_func_2656();
+    event_func_2657();
+    event_func_2658();
+    event_func_2659();
+    event_func_2660();
+    event_func_2661();
+    event_func_2662();
+    event_func_2663();
+    event_func_2664();
+    event_func_2665();
+    event_func_2666();
+    event_func_2667();
+    event_func_2668();
+    event_func_2669();
+    event_func_2670();
+    event_func_2671();
+    event_func_2672();
+    event_func_2673();
+    event_func_2674();
+    event_func_2675();
+    event_func_2676();
+    event_func_2677();
+    event_func_2678();
+    event_func_2679();
+    event_func_2680();
+    event_func_2681();
+    event_func_2682();
+    event_func_2683();
+    event_func_2684();
+    event_func_2685();
+    event_func_2686();
+    event_func_2687();
+    event_func_2688();
+    event_func_2689();
+    event_func_2690();
+    event_func_2691();
+    event_func_2692();
+    event_func_2693();
+    event_func_2694();
+    event_func_2695();
+    event_func_2696();
+    event_func_2697();
+    event_func_2698();
+    event_func_2699();
+    event_func_2700();
+    event_func_2701();
+    event_func_2702();
+    event_func_2703();
+    event_func_2704();
+    event_func_2705();
+    event_func_2736();
+    event_func_2737();
+    event_func_2738();
+    event_func_2739();
+    event_func_2740();
+    event_func_2741();
+    event_func_2742();
+    event_func_2743();
+    event_func_2744();
+    event_func_4047();
+    event_func_4048();
+    event_func_2746();
+    event_func_2747();
+    event_func_2748();
+    event_func_2749();
+    event_func_2751();
+    event_func_2752();
+    event_func_2753();
+    event_func_2754();
+    event_func_2755();
+    if (!group_main_engine_interface_and_post_processing_methods_ccs_classic_camera_system_1) goto group_main_engine_interface_and_post_processing_methods_ccs_classic_camera_system_1_end;
+    event_func_2706();
+    event_func_2707();
+    event_func_2708();
+    event_func_2709();
+    event_func_2710();
+    event_func_2711();
+    event_func_2712();
+    event_func_2713();
+    event_func_2714();
+    event_func_2715();
+    event_func_2716();
+    event_func_2717();
+    event_func_2718();
+    event_func_2719();
+    event_func_2720();
+    event_func_2721();
+    event_func_2722();
+    event_func_2723();
+    event_func_2724();
+    event_func_2725();
+    event_func_2726();
+    event_func_2727();
+    event_func_2728();
+    event_func_2729();
+    event_func_2730();
+    event_func_2731();
+    event_func_2732();
+    event_func_2733();
+    event_func_2734();
+    event_func_2735();
+    group_main_engine_interface_and_post_processing_methods_ccs_classic_camera_system_1_end: ;
+    if (!group_main_engine_interface_and_post_processing_methods_timer_1) goto group_main_engine_interface_and_post_processing_methods_timer_1_end;
+    event_func_4093();
+    group_main_engine_interface_and_post_processing_methods_timer_1_end: ;
+    if (!group_main_engine_interface_and_post_processing_methods_titlecard_1) goto group_main_engine_interface_and_post_processing_methods_titlecard_1_end;
+    event_func_4096();
+    event_func_4097();
+    event_func_4098();
+    event_func_4099();
+    event_func_4100();
+    event_func_4101();
+    event_func_4102();
+    group_main_engine_interface_and_post_processing_methods_titlecard_1_end: ;
+    event_func_2765();
+    event_func_2766();
+    event_func_2767();
+    event_func_2768();
+    event_func_2769();
+    event_func_2770();
+    event_func_2771();
+    event_func_2772();
+    event_func_3381();
+    event_func_3382();
+    event_func_3383();
+    group_main_engine_1_end: ;
+    if (!group_pause_1) goto group_pause_1_end;
+    event_func_7999();
+    event_func_8000();
+    event_func_2775();
+    event_func_4105();
+    event_func_4106();
+    event_func_4107();
+    event_func_4108();
+    event_func_4109();
+    event_func_4110();
+    event_func_4111();
+    event_func_4112();
+    event_func_4113();
+    event_func_4114();
+    event_func_4115();
+    group_pause_1_end: ;
+    event_func_145();
+    event_func_146();
+    event_func_147();
+    event_func_148();
+    event_func_149();
+    event_func_150();
+    if (!group_pc_controls_input_management_record_input_1) goto group_pc_controls_input_management_record_input_1_end;
+    event_func_151();
+    if (!group_pc_controls_input_management_record_input_record_input_keyboard_mouse_1) goto group_pc_controls_input_management_record_input_record_input_keyboard_mouse_1_end;
+    group_pc_controls_input_management_record_input_record_input_keyboard_mouse_1_end: ;
+    if (!group_pc_controls_input_management_record_input_record_input_controller_1) goto group_pc_controls_input_management_record_input_record_input_controller_1_end;
+    group_pc_controls_input_management_record_input_record_input_controller_1_end: ;
+    event_func_152();
+    group_pc_controls_input_management_record_input_1_end: ;
+    event_func_153();
+    event_func_154();
+    event_func_155();
+    event_func_156();
+    event_func_157();
+    event_func_158();
+    event_func_159();
+    event_func_160();
+    event_func_161();
+    event_func_162();
+    event_func_163();
+    event_func_164();
+    event_func_165();
+    event_func_166();
+    event_func_167();
+    event_func_168();
+    event_func_169();
+    event_func_170();
+    event_func_171();
+    event_func_172();
+    event_func_173();
+    event_func_174();
+    event_func_175();
+    event_func_176();
+    event_func_177();
+    event_func_178();
+    event_func_179();
+    event_func_180();
+    event_func_181();
+    event_func_182();
+    event_func_183();
+    event_func_184();
+    event_func_185();
+    event_func_186();
+    event_func_187();
+    event_func_188();
+    event_func_189();
+    event_func_190();
+    event_func_191();
+    event_func_192();
+    event_func_193();
+    event_func_194();
+    event_func_195();
+    event_func_196();
+    event_func_197();
+    event_func_198();
+    event_func_199();
+    event_func_200();
+    event_func_201();
+    if (!group_mac_controls_1) goto group_mac_controls_1_end;
+    event_func_202();
+    event_func_203();
+    event_func_204();
+    event_func_205();
+    event_func_206();
+    event_func_207();
+    event_func_208();
+    event_func_209();
+    event_func_210();
+    event_func_211();
+    event_func_212();
+    event_func_213();
+    event_func_214();
+    event_func_215();
+    event_func_216();
+    event_func_217();
+    event_func_218();
+    event_func_219();
+    event_func_220();
+    event_func_221();
+    group_mac_controls_1_end: ;
+    event_func_972();
+    event_func_973();
+    event_func_974();
+    event_func_975();
+    event_func_976();
+    event_func_222();
+    if (!group_sound_events_lilac_1) goto group_sound_events_lilac_1_end;
+    group_sound_events_lilac_1_end: ;
+    if (!group_sound_events_spade_1) goto group_sound_events_spade_1_end;
+    group_sound_events_spade_1_end: ;
+    if (!group_sound_events_carol_1) goto group_sound_events_carol_1_end;
+    group_sound_events_carol_1_end: ;
+    if (!group_sound_events_milla_1) goto group_sound_events_milla_1_end;
+    group_sound_events_milla_1_end: ;
+    if (!group_sound_events_torque_1) goto group_sound_events_torque_1_end;
+    group_sound_events_torque_1_end: ;
+    if (!group_debug_mode_1) goto group_debug_mode_1_end;
+    event_func_223();
+    event_func_3396();
+    if (!group_debug_mode_debugging_1) goto group_debug_mode_debugging_1_end;
+    event_func_3397();
+    event_func_667();
+    event_func_668();
+    event_func_669();
+    event_func_670();
+    event_func_225();
+    event_func_977();
+    event_func_978();
+    event_func_979();
+    event_func_671();
+    event_func_3398();
+    group_debug_mode_debugging_1_end: ;
+    group_debug_mode_1_end: ;
+    event_func_226();
+    event_func_227();
+    event_func_228();
+    event_func_229();
+    event_func_2784();
+    event_func_2750();
+}
+void Frames::handle_frame_33_pre_events()
+{
+    event_func_2781();
+}
+void Frames::event_func_8001()
+{
+    // event 13_32
+    {
+        if (!(group_main_engine_1)) goto event_13_32_end;
+        ((Active*)get_instance(masterlevel_37_instances))->alterables->values.set(0, 1);
+        ((Active*)get_instance(masterlevel_37_instances))->alterables->values.set(1, 2000);
+        ((Active*)get_instance(masterlevel_37_instances))->alterables->values.set(24, 0);
+        objectcodec_371_instances.clear_selection();
+        spread_value(objectcodec_371_instances, 0, 37);
+        ((Active*)get_instance(masterlevel_37_instances))->alterables->values.set(16, 15);
+        objectkeystone_328_instances.clear_selection();
+        for (ObjectIterator it(objectkeystone_328_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_direction(1);
+        }
+    }
+    event_13_32_end: ;
+}
+void Frames::event_func_8002()
+{
+    // event 30_32
+    {
+        if (!(group_main_engine_1)) goto event_30_32_end;
+        ((SystemBox*)get_instance(levelparallaxpiece0m_2006_instances))->alterables->values.set(3, 0.99);
+        ((SystemBox*)get_instance(levelparallaxpiece0m_2006_instances))->alterables->values.set(4, 0.94);
+        ((SystemBox*)get_instance(levelparallaxpiece1_2_instances))->alterables->values.set(3, 0.72);
+        ((SystemBox*)get_instance(levelparallaxpiece1_2_instances))->alterables->values.set(4, 0.72);
+        ((SystemBox*)get_instance(levelparallaxpiece2_484_instances))->alterables->values.set(3, 0.6);
+        ((SystemBox*)get_instance(levelparallaxpiece2_484_instances))->alterables->values.set(4, 0.7);
+    }
+    event_30_32_end: ;
+}
+void Frames::event_func_8003()
+{
+    // event 1450_32
+    {
+        if (!(group_main_engine_1)) goto event_1450_32_end;
+        gimmickhangingmovingbar_2088_instances.clear_selection();
+        for (ObjectIterator it(gimmickhangingmovingbar_2088_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(0, ((Active*)*it)->get_x());
+            ((Active*)*it)->alterables->values.set(5, ((Active*)*it)->get_x());
+        }
+    }
+    event_1450_32_end: ;
+}
+void Frames::event_func_8004()
+{
+    // event 1496_32
+    {
+        if (!(group_main_engine_1)) goto event_1496_32_end;
+        enemyballoon_2072_instances.clear_selection();
+        for (ObjectIterator it(enemyballoon_2072_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(3, ((Active*)*it)->get_x());
+            ((Active*)*it)->alterables->values.set(4, ((Active*)*it)->get_y());
+            ((Active*)*it)->alterables->flags.enable(16);
+        }
+    }
+    event_1496_32_end: ;
+}
+void Frames::event_func_8005()
+{
+    // event 1508_32
+    {
+        if (!(group_main_engine_1)) goto event_1508_32_end;
+        platformstilt1_2017_instances.clear_selection();
+        for (ObjectIterator it(platformstilt1_2017_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(1, ((Active*)*it)->get_x());
+        }
+        platformstilt2_2018_instances.clear_selection();
+        for (ObjectIterator it(platformstilt2_2018_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(1, ((Active*)*it)->get_x());
+        }
+    }
+    event_1508_32_end: ;
+}
+void Frames::event_func_8006()
+{
+    // event 1569_32
+    {
+        if (!(group_main_engine_1)) goto event_1569_32_end;
+        keyboard_2065_instances.clear_selection();
+        spread_value(keyboard_2065_instances, 0, 0);
+        for (ObjectIterator it(keyboard_2065_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(0, ((Active*)*it)->alterables->values.get(0)%MathHelper()%8);
+        }
+    }
+    event_1569_32_end: ;
+}
+void Frames::event_func_8007()
+{
+    // event 1631_32
+    {
+        if (!(group_main_engine_1)) goto event_1631_32_end;
+        enemyroller_2068_instances.clear_selection();
+        for (ObjectIterator it(enemyroller_2068_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(3, ((Active*)*it)->get_x());
+            ((Active*)*it)->alterables->values.set(4, ((Active*)*it)->get_y());
+            ((Active*)*it)->alterables->values.set(7, ((Active*)*it)->get_y());
+        }
+        spread_value(enemyroller_2068_instances, 10, 0);
+        for (ObjectIterator it(enemyroller_2068_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(10, (((Active*)*it)->alterables->values.get(10)%MathHelper()%3)*10-10);
+        }
+    }
+    event_1631_32_end: ;
+}
+void Frames::event_func_8008()
+{
+    // event 1657_32
+    {
+        if (!(group_main_engine_1)) goto event_1657_32_end;
+        enemyduster_2083_instances.clear_selection();
+        for (ObjectIterator it(enemyduster_2083_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(4, ((Active*)*it)->get_x());
+            ((Active*)*it)->alterables->flags.enable(16);
+        }
+    }
+    event_1657_32_end: ;
+}
+void Frames::event_func_8009()
+{
+    // event 1719_32
+    {
+        if (!(group_main_engine_1)) goto event_1719_32_end;
+        enemyghettoshell_2096_instances.clear_selection();
+        for (ObjectIterator it(enemyghettoshell_2096_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(4, ((Active*)*it)->get_x());
+            ((Active*)*it)->alterables->flags.enable(16);
+        }
+    }
+    event_1719_32_end: ;
+}
+void Frames::event_func_8010()
+{
+    // event 1742_32
+    {
+        if (!(group_main_engine_1)) goto event_1742_32_end;
+        if (!((global_values->get(4)) >= (-1))) goto event_1742_32_end;
+        functionmusic_243_instances.clear_selection();
+        for (ObjectIterator it(functionmusic_243_instances); !it.end(); ++it) {
+            ((ArrayObject*)*it)->set_string(str_play_music_78+global_strings->get(5)+str__76);
+            ((ArrayObject*)*it)->data.x_pos++;
+        }
+    }
+    event_1742_32_end: ;
+}
+void Frames::event_func_8011()
+{
+    // event 1752_32
+    {
+        if (!(group_main_engine_1)) goto event_1752_32_end;
+        ((Active*)get_instance(discolight_2069_instances))->set_x_scale(global_values->get(16));
+        ((Active*)get_instance(discolight_2069_instances))->set_y_scale(global_values->get(17));
+        ((Active*)get_instance(discolight_2069_instances))->move_back();
+    }
+    event_1752_32_end: ;
+}
+void Frames::on_frame_33_start_events()
+{
+    event_func_5634();
+    event_func_4271();
+    event_func_8001();
+    event_func_2790();
+    event_func_2791();
+    event_func_2792();
+    event_func_2793();
+    event_func_2794();
+    event_func_2795();
+    event_func_2796();
+    event_func_2797();
+    event_func_2798();
+    event_func_2799();
+    event_func_2800();
+    event_func_2801();
+    event_func_2802();
+    event_func_2803();
+    event_func_3402();
+    event_func_8002();
+    event_func_3404();
+    event_func_4121();
+    event_func_4122();
+    event_func_2804();
+    event_func_2805();
+    event_func_2806();
+    event_func_2807();
+    event_func_2808();
+    event_func_2809();
+    event_func_2810();
+    event_func_2811();
+    event_func_2812();
+    event_func_2813();
+    event_func_2814();
+    event_func_3406();
+    event_func_2816();
+    event_func_3407();
+    event_func_3408();
+    event_func_4123();
+    event_func_4124();
+    event_func_8003();
+    event_func_7207();
+    event_func_8004();
+    event_func_8005();
+    event_func_6144();
+    event_func_8006();
+    event_func_8007();
+    event_func_8008();
+    event_func_7327();
+    event_func_7328();
+    event_func_8009();
+    event_func_2817();
+    event_func_8010();
+    event_func_8011();
+    event_func_7212();
+    event_func_2820();
+    event_func_2821();
+    event_func_2822();
+    event_func_7329();
+    event_func_4283();
+    event_func_4284();
+    event_func_2825();
+    event_func_238();
+    event_func_239();
+    event_func_240();
+    event_func_241();
+}
+void Frames::on_frame_33_init()
+{
+    index = 32;
+    width = 11624;
+    height = 1280;
+    virtual_width = 11624;
+    virtual_height = 1280;
+    background_color = Color(0, 0, 0);
+    timer_base = 0;
+    reset_image_cache();
+    load_frame_33_images();
+    flush_image_cache();
+    layers.resize(8);
+    layers[0].init(0, 1.0, 1.0, true, false, false);
+    layers[1].init(1, 0.800000011921, 0.800000011921, true, false, false);
+    layers[2].init(2, 1.0, 1.0, true, false, false);
+    layers[3].init(3, 1.0, 1.0, true, false, false);
+    layers[4].init(4, 1.0, 1.0, true, false, false);
+    layers[5].init(5, 1.0, 1.0, true, false, false);
+    layers[6].init(6, 0.0, 0.0, true, false, false);
+    layers[7].init(7, 1.0, 1.0, true, false, false);
+    #ifdef CHOWDREN_HAS_MRT
+    #endif
+    #ifdef CHOWDREN_IS_3DS
+    #endif
+    static ObjectList* qualifier_8_instances[] = {&laddertop_374_instances, &mastergroupsa_401_instances, &playeractionvaluesa_404_instances, &playeractionvaluesb_405_instances, &yellowspringupleft_449_instances, &yellowspringupright_450_instances, &yellowspringup_451_instances, &redspringupright_455_instances, &redspringupleft_456_instances, &levelferriswheel1_1889_instances, &levelferriswheel2_1890_instances, &levelferriswheel3_1891_instances, &levelferriswheel4_1892_instances, &escalatorleft_2076_instances, &levelwaterplatform_2079_instances, &levelmovingplatform1_2090_instances, &escalatorright_2091_instances, &levelmovingplatform2_987_instances, NULL};
+    qualifier_8.set(18, &qualifier_8_instances[0]);
+    static ObjectList* qualifier_9_instances[] = {&monitorcrystals_341_instances, &monitorwoodshield_342_instances, &monitorearthshield_343_instances, &monitorwatershield_344_instances, &monitorfireshield_345_instances, &monitormetalshield_346_instances, &laddertop_374_instances, &mastergroupsa_401_instances, &playeractionvaluesa_404_instances, &playeractionvaluesb_405_instances, &monitorrings_424_instances, &monitorinvincibility_425_instances, &monitorcrate_426_instances, &monitor1up_427_instances, &yellowspringupleft_449_instances, &yellowspringupright_450_instances, &yellowspringup_451_instances, &yellowspringright_452_instances, &yellowspringleft_453_instances, &yellowspringdown_454_instances, &redspringupright_455_instances, &redspringupleft_456_instances, &redspringup_457_instances, &redspringright_458_instances, &redspringleft_459_instances, &redspringdown_460_instances, &monitorkeystone_579_instances, &monitorbomb_580_instances, &hazardspikesleft_577_instances, &hazardspikesdown_576_instances, &hazardspikesright_578_instances, &levelferriswheel1_1889_instances, &levelferriswheel2_1890_instances, &levelferriswheel3_1891_instances, &levelferriswheel4_1892_instances, &hazardspikesup_575_instances, &escalatorleft_2076_instances, &levelwaterplatform_2079_instances, &turningspring_2085_instances, &levelmovingplatform1_2090_instances, &escalatorright_2091_instances, &levelmovingplatform2_987_instances, NULL};
+    qualifier_9.set(42, &qualifier_9_instances[0]);
+    static ObjectList* qualifier_20_instances[] = {&lamppostfront_1902_instances, &enemycoilhead_1906_instances, &enemyflarecannon_1944_instances, &enemysuperturretus_1952_instances, &enemyroller_2068_instances, &enemyballoon_2072_instances, &objectwastebin_2073_instances, &enemyduster_2083_instances, &enemyghettoshell_2096_instances, NULL};
+    qualifier_20.set(9, &qualifier_20_instances[0]);
+    static ObjectList* qualifier_0_instances[] = {&levelparallaxpiece0m_2006_instances, &levelparallaxpiece1_2_instances, &levelparallaxpiece2_484_instances, NULL};
+    qualifier_0.set(3, &qualifier_0_instances[0]);
+    static ObjectList* qualifier_6_instances[] = {&sparkle1_317_instances, &sparkle2_350_instances, &sparkle3_351_instances, &sparkle4_352_instances, &sparkle5_353_instances, NULL};
+    qualifier_6.set(5, &qualifier_6_instances[0]);
+    static ObjectList* qualifier_7_instances[] = {&monitorcrystals_341_instances, &monitorwoodshield_342_instances, &monitorearthshield_343_instances, &monitorwatershield_344_instances, &monitorfireshield_345_instances, &monitormetalshield_346_instances, &mastergroupsa_401_instances, &playeractionvaluesa_404_instances, &playeractionvaluesb_405_instances, &monitorrings_424_instances, &monitorinvincibility_425_instances, &monitorcrate_426_instances, &monitor1up_427_instances, &yellowspringright_452_instances, &yellowspringleft_453_instances, &yellowspringdown_454_instances, &redspringup_457_instances, &redspringright_458_instances, &redspringleft_459_instances, &redspringdown_460_instances, &monitorkeystone_579_instances, &monitorbomb_580_instances, &hazardspikesleft_577_instances, &hazardspikesdown_576_instances, &hazardspikesright_578_instances, &gimmicklanternbridge1_1851_instances, &gimmicklanternbridge2_1852_instances, &gimmicklanternbridge3_1853_instances, &gimmicklanternbridge4_1854_instances, &gimmicklanternbridge5_1855_instances, &gimmicklanternbridge6_1856_instances, &gimmicklanternbridge7_1857_instances, &gimmicklanternbridge8_1858_instances, &layer0loop2_1867_instances, &layer1loop2_1868_instances, &hazardspikesup_575_instances, &gimmickteetertotter_1951_instances, &layer0loop3_1981_instances, &keyboard_2065_instances, &layer0loop4_2070_instances, &layer0loop5_2071_instances, &turningspring_2085_instances, &layer0loop6_2094_instances, NULL};
+    qualifier_7.set(43, &qualifier_7_instances[0]);
+    static ObjectList* qualifier_4_instances[] = {&objectcrystal_296_instances, &objectpetal_319_instances, &objectextralife_321_instances, &effectsexplosion01_326_instances, &objectkeystone_328_instances, &effectsexplosion06_329_instances, &effectsdebris_336_instances, &effectsspadeimage_338_instances, &monitorcrystals_341_instances, &monitorwoodshield_342_instances, &monitorearthshield_343_instances, &monitorwatershield_344_instances, &monitorfireshield_345_instances, &monitormetalshield_346_instances, &objectcodec_371_instances, &effectshade_373_instances, &playerskinmillatail_398_instances, &playerskincarolbike_399_instances, &monitorrings_424_instances, &monitorinvincibility_425_instances, &monitorcrate_426_instances, &monitor1up_427_instances, &playerskinsashhair_434_instances, &playerskinsash_435_instances, &playerskinspade_436_instances, &playerskincaroltail_461_instances, &playerskincarol_462_instances, &playerskinmilla_463_instances, &playerskintorquearm_466_instances, &playerskintorque_467_instances, &guiicon_469_instances, &objectfuel_545_instances, &monitorkeystone_579_instances, &monitorbomb_580_instances, &enemysuperturretus_1952_instances, NULL};
+    qualifier_4.set(35, &qualifier_4_instances[0]);
+    static ObjectList* qualifier_21_instances[] = {&shieldwood_330_instances, &shieldearth_331_instances, &shieldflameback_332_instances, &shieldflamefront_333_instances, &shieldmagnetic_334_instances, &shieldwater_335_instances, NULL};
+    qualifier_21.set(6, &qualifier_21_instances[0]);
+    static ObjectList* qualifier_18_instances[] = {&mastergroupsb_402_instances, &generalanglechanger75_403_instances, NULL};
+    qualifier_18.set(2, &qualifier_18_instances[0]);
+    static ObjectList* qualifier_19_instances[] = {&monitorcrystals_341_instances, &monitorwoodshield_342_instances, &monitorearthshield_343_instances, &monitorwatershield_344_instances, &monitorfireshield_345_instances, &monitormetalshield_346_instances, &monitorrings_424_instances, &monitorinvincibility_425_instances, &monitorcrate_426_instances, &monitor1up_427_instances, &monitorkeystone_579_instances, &monitorbomb_580_instances, NULL};
+    qualifier_19.set(12, &qualifier_19_instances[0]);
+    static ObjectList* qualifier_23_instances[] = {&gimmickhangingidleswitch_1381_instances, &gimmickhangingmovingsensor_2087_instances, &gimmickhangingidleballoon_2098_instances, NULL};
+    qualifier_23.set(3, &qualifier_23_instances[0]);
+    static ObjectList* qualifier_22_instances[] = {&objectchair_539_instances, &restroommen_2066_instances, &restroomwomen_2067_instances, NULL};
+    qualifier_22.set(3, &qualifier_22_instances[0]);
+    static ObjectList* qualifier_14_instances[] = {&mastergroupsb_402_instances, NULL};
+    qualifier_14.set(1, &qualifier_14_instances[0]);
+    static ObjectList* qualifier_15_instances[] = {&laddertop_374_instances, &mastergroupsb_402_instances, NULL};
+    qualifier_15.set(2, &qualifier_15_instances[0]);
+    static ObjectList* qualifier_16_instances[] = {&mastergroupsb_402_instances, NULL};
+    qualifier_16.set(1, &qualifier_16_instances[0]);
+    static ObjectList* qualifier_17_instances[] = {&mastergroupsb_402_instances, NULL};
+    qualifier_17.set(1, &qualifier_17_instances[0]);
+    static ObjectList* qualifier_10_instances[] = {&mastergroupsa_401_instances, &playeractionvaluesa_404_instances, &playeractionvaluesb_405_instances, &gimmicklanternbridge1_1851_instances, &gimmicklanternbridge2_1852_instances, &layer0loop2_1867_instances, &layer0loop3_1981_instances, &layer0loop4_2070_instances, &layer0loop5_2071_instances, &layer0loop6_2094_instances, NULL};
+    qualifier_10.set(10, &qualifier_10_instances[0]);
+    static ObjectList* qualifier_11_instances[] = {&mastergroupsa_401_instances, &playeractionvaluesa_404_instances, &playeractionvaluesb_405_instances, &layer1loop2_1868_instances, NULL};
+    qualifier_11.set(4, &qualifier_11_instances[0]);
+    static ObjectList* qualifier_12_instances[] = {&mastergroupsa_401_instances, &redspringupright_455_instances, &levelmovingplatform2_987_instances, NULL};
+    qualifier_12.set(3, &qualifier_12_instances[0]);
+    static ObjectList* qualifier_13_instances[] = {&mastergroupsa_401_instances, &levelferriswheel1_1889_instances, &levelferriswheel2_1890_instances, &levelferriswheel3_1891_instances, &levelferriswheel4_1892_instances, &levelmovingplatform1_2090_instances, &levelmovingplatform2_987_instances, NULL};
+    qualifier_13.set(7, &qualifier_13_instances[0]);
+    add_background_object(create_levelparallaxpiece0m_2006(0, 0), 0);
+    add_background_object(create_levelparallaxpiece1_2007(0, 0), 0);
+    add_background_object(create_levelparallaxpiece2_2008(0, 312), 0);
+    add_background_object(create_mosaicwall1_2011(5936, 800), 2);
+    add_background_object(create_mosaicwall1_2011(5808, 800), 2);
+    add_background_object(create_mosaicwall1_2011(3680, 624), 2);
+    add_background_object(create_mosaicwall1_2011(800, 1088), 2);
+    add_background_object(create_mosaicwall1_2011(928, 1088), 2);
+    add_background_object(create_mosaicwall1_2011(1056, 1088), 2);
+    add_background_object(create_mosaicwall1_2011(1184, 1088), 2);
+    add_background_object(create_mosaicwall2_2012(848, 1088), 2);
+    add_background_object(create_mosaicwall2_2012(1248, 1088), 2);
+    add_background_object(create_mosaicwall1_2011(3552, 624), 2);
+    add_background_object(create_mosaicwall2_2012(3568, 624), 2);
+    add_background_object(create_mosaicwall2_2012(3776, 624), 2);
+    add_background_object(create_ferriswheelbase2_1768(1600, 672), 2);
+    add_background_object(create_ferriswheelbase2_1768(1600, 736), 2);
+    add_background_object(create_ferriswheelbase2_1768(1600, 800), 2);
+    add_background_object(create_mallscalecolumn1_2013(768, 1216), 2);
+    add_background_object(create_mallscalecolumn2_2014(768, 1104), 2);
+    add_background_object(create_mallscalecolumn1_2013(768, 1184), 2);
+    add_background_object(create_mallscalecolumn1_2013(768, 1152), 2);
+    add_background_object(create_mallscalecolumn1_2013(768, 1120), 2);
+    add_background_object(create_mallscalecolumn1_2013(1264, 1216), 2);
+    add_background_object(create_mallscalecolumn2_2014(1264, 1104), 2);
+    add_background_object(create_mallscalecolumn1_2013(1264, 1184), 2);
+    add_background_object(create_mallscalecolumn1_2013(1264, 1152), 2);
+    add_background_object(create_mallscalecolumn1_2013(1264, 1120), 2);
+    add_background_object(create_mosaicwall2_2012(5824, 800), 2);
+    add_background_object(create_mosaicwall2_2012(6032, 800), 2);
+    add_background_object(create_mallfloor3_2015(2048, 1056), 2);
+    add_background_object(create_mallfloor3_2015(2176, 1056), 2);
+    add_background_object(create_mallfloor1_2016(4848, 1176), 2);
+    add_background_object(create_mallfloor1_2016(4976, 1176), 2);
+    add_background_object(create_mallfloor1_2016(5104, 1176), 2);
+    add_background_object(create_mosaicwall1_2011(6704, 336), 2);
+    add_background_object(create_mosaicwall1_2011(6832, 336), 2);
+    add_background_object(create_mosaicwall1_2011(6960, 336), 2);
+    add_background_object(create_mosaicwall1_2011(7088, 336), 2);
+    add_object(create_gimmickhangingswitch_1966(3887, 336), 2);
+    add_object(create_gachaponwheel_1967(3808, 415), 2);
+    add_object(create_platformstilt1_2017(4472, 1240), 2);
+    add_object(create_platformstilt1_2017(4600, 1240), 2);
+    add_object(create_platformstilt1_2017(4728, 1240), 2);
+    add_object(create_platformstilt2_2018(4583, 1240), 2);
+    add_object(create_platformstilt2_2018(4711, 1240), 2);
+    add_object(create_platformstilt2_2018(4839, 1240), 2);
+    add_object(create_platformstilt3_2019(4583, 1256), 2);
+    add_object(create_platformstilt3_2019(4711, 1256), 2);
+    add_object(create_platformstilt3_2019(4839, 1256), 2);
+    add_object(create_platformstilt4_2020(4472, 1272), 2);
+    add_object(create_platformstilt4_2020(4600, 1272), 2);
+    add_object(create_platformstilt4_2020(4728, 1272), 2);
+    add_object(create_platformstilt1_2017(5240, 1240), 2);
+    add_object(create_platformstilt2_2018(5351, 1240), 2);
+    add_object(create_platformstilt3_2019(5351, 1256), 2);
+    add_object(create_platformstilt4_2020(5240, 1272), 2);
+    add_object(create_objectcrystal_296(5333, 906), 2);
+    add_object(create_objectcrystal_296(5381, 890), 2);
+    add_object(create_objectcrystal_296(5429, 874), 2);
+    add_object(create_paperlantern_544(3280, 632), 2);
+    add_object(create_paperlantern_544(3344, 632), 2);
+    add_object(create_arrowlight_2021(1600, 792), 2);
+    add_object(create_arrowlight_2021(792, 1120), 2);
+    add_object(create_arrowlight_2021(792, 1184), 2);
+    add_object(create_arrowlight_2021(1288, 1120), 2);
+    add_object(create_arrowlight_2021(1288, 1184), 2);
+    add_object(create_platformstilt1_2017(5624, 952), 2);
+    add_object(create_platformstilt2_2018(5735, 952), 2);
+    add_object(create_platformstilt3_2019(5735, 968), 2);
+    add_object(create_platformstilt4_2020(5624, 984), 2);
+    add_object(create_gimmickhangingswitch_1966(6015, 848), 2);
+    add_object(create_gachaponwheel_1967(5936, 927), 2);
+    add_object(create_gimmickhangingswitch_1966(7143, 384), 2);
+    add_object(create_gachaponwheel_1967(7064, 463), 2);
+    add_object(create_gimmickhangingswitch_1966(6935, 384), 2);
+    add_object(create_gachaponwheel_1967(6856, 463), 2);
+    add_background_object(create_mallfloor4_2022(1343, 864), 3);
+    add_background_object(create_mallscalecolumn1_2013(11032, 1056), 3);
+    add_background_object(create_floor19_1821(10448, 1024), 3);
+    add_background_object(create_mosaicwall1_2011(6528, 384), 3);
+    add_background_object(create_mosaicwall2_2012(6624, 384), 3);
+    add_background_object(create_fnstonetreebase_2023(104, 656), 3);
+    add_background_object(create_birchtree_1970(88, 528), 3);
+    add_background_object(create_mosaicwall1_2011(11296, 896), 3);
+    add_background_object(create_mosaicwall1_2011(11424, 896), 3);
+    add_background_object(create_mosaicwall2_2012(11472, 896), 3);
+    add_background_object(create_mosaicwall2_2012(11296, 896), 3);
+    add_background_object(create_mallscalecolumn1_2013(10976, 544), 3);
+    add_background_object(create_mallscalecolumn1_2013(10976, 512), 3);
+    add_background_object(create_mallscalecolumn1_2013(10976, 480), 3);
+    add_background_object(create_mallscalecolumn1_2013(10976, 448), 3);
+    add_background_object(create_fngianttv_2024(11024, 480), 3);
+    add_background_object(create_floor31_1832(9160, 1160), 3);
+    add_background_object(create_mallscalecolumn1_2013(11224, 640), 3);
+    add_background_object(create_mallscalecolumn1_2013(11224, 672), 3);
+    add_background_object(create_fnlullaby_2025(11232, 936), 3);
+    add_background_object(create_mallscalecolumn1_2013(11224, 704), 3);
+    add_background_object(create_mallscalecolumn2_2014(11224, 624), 3);
+    add_background_object(create_ferriswheelbase2_1768(5920, 576), 3);
+    add_background_object(create_mallscalecolumn1_2013(9376, 960), 3);
+    add_background_object(create_mallscalecolumn1_2013(9376, 928), 3);
+    add_background_object(create_mallscalecolumn1_2013(9376, 1088), 3);
+    add_background_object(create_mallscalecolumn1_2013(9376, 1056), 3);
+    add_background_object(create_mallscalecolumn1_2013(9376, 1024), 3);
+    add_background_object(create_mallscalecolumn1_2013(9376, 992), 3);
+    add_background_object(create_floor31_1832(10056, 1158), 3);
+    add_background_object(create_floor30_1831(9736, 1152), 3);
+    add_background_object(create_floor26_1777(9160, 936), 3);
+    add_background_object(create_mosaicwall1_2011(6400, 384), 3);
+    add_background_object(create_labstarposter_2026(6576, 393), 3);
+    add_background_object(create_mosaicwall2_2012(6424, 384), 3);
+    add_background_object(create_mallscalecolumn1_2013(6344, 384), 3);
+    add_background_object(create_mallscalecolumn1_2013(6344, 416), 3);
+    add_background_object(create_mallscalecolumn1_2013(6344, 512), 3);
+    add_background_object(create_mallscalecolumn1_2013(6344, 480), 3);
+    add_background_object(create_mallscalecolumn1_2013(6344, 448), 3);
+    add_background_object(create_mallscalecolumn1_2013(6280, 512), 3);
+    add_background_object(create_mallscalecolumn1_2013(6280, 480), 3);
+    add_background_object(create_mallscalecolumn1_2013(6280, 448), 3);
+    add_background_object(create_mallscalecolumn1_2013(6280, 416), 3);
+    add_background_object(create_mallscalecolumn1_2013(6344, 32), 3);
+    add_background_object(create_mallscalecolumn1_2013(6344, 0), 3);
+    add_background_object(create_ferriswheelbase2_1768(9120, 640), 3);
+    add_background_object(create_ferriswheelbase2_1768(8352, 592), 3);
+    add_background_object(create_ferriswheelbase2_1768(9120, 832), 3);
+    add_background_object(create_mallscalecolumn1_2013(8288, 704), 3);
+    add_background_object(create_ferriswheelbase2_1768(8216, 832), 3);
+    add_background_object(create_mosaicwall1_2011(8176, 896), 3);
+    add_background_object(create_mosaicwall2_2012(8272, 896), 3);
+    add_background_object(create_mallscalecolumn1_2013(8288, 1024), 3);
+    add_background_object(create_mallscalecolumn1_2013(8288, 992), 3);
+    add_background_object(create_mallscalecolumn1_2013(8288, 960), 3);
+    add_background_object(create_mallscalecolumn1_2013(8288, 928), 3);
+    add_background_object(create_mallscalecolumn1_2013(8288, 864), 3);
+    add_background_object(create_mallscalecolumn1_2013(8288, 832), 3);
+    add_background_object(create_mallscalecolumn1_2013(8288, 800), 3);
+    add_background_object(create_mallscalecolumn1_2013(8288, 768), 3);
+    add_background_object(create_mallscalecolumn1_2013(8288, 736), 3);
+    add_background_object(create_mosaicwall1_2011(5872, 1040), 3);
+    add_background_object(create_mosaicwall2_2012(5872, 1040), 3);
+    add_background_object(create_mosaicwall1_2011(7664, 896), 3);
+    add_background_object(create_mosaicwall2_2012(7680, 896), 3);
+    add_background_object(create_mosaicwall2_2012(7776, 896), 3);
+    add_background_object(create_mosaicwall1_2011(7792, 896), 3);
+    add_background_object(create_mosaicwall1_2011(7616, 704), 3);
+    add_background_object(create_mosaicwall1_2011(7744, 704), 3);
+    add_background_object(create_mosaicwall1_2011(7872, 704), 3);
+    add_background_object(create_mallscalecolumn1_2013(7696, 1024), 3);
+    add_background_object(create_mallscalecolumn1_2013(7696, 992), 3);
+    add_background_object(create_mallscalecolumn1_2013(7696, 960), 3);
+    add_background_object(create_mallscalecolumn1_2013(7696, 928), 3);
+    add_background_object(create_mallscalecolumn1_2013(7696, 896), 3);
+    add_background_object(create_mallscalecolumn1_2013(7696, 864), 3);
+    add_background_object(create_mallscalecolumn1_2013(7696, 832), 3);
+    add_background_object(create_mallscalecolumn1_2013(7696, 800), 3);
+    add_background_object(create_mosaicwall1_2011(7408, 896), 3);
+    add_background_object(create_mosaicwall1_2011(7536, 896), 3);
+    add_background_object(create_mosaicwall1_2011(7104, 704), 3);
+    add_background_object(create_mallscalecolumn1_2013(7072, 864), 3);
+    add_background_object(create_mallscalecolumn1_2013(7072, 832), 3);
+    add_background_object(create_mallscalecolumn1_2013(7072, 800), 3);
+    add_background_object(create_ferriswheelbase2_1768(5536, 656), 3);
+    add_background_object(create_ferriswheelbase2_1768(5536, 528), 3);
+    add_background_object(create_ferriswheelbase2_1768(5536, 464), 3);
+    add_background_object(create_hamstertunnel9_2027(4912, 920), 3);
+    add_background_object(create_hamstertunnel9_2027(4976, 920), 3);
+    add_background_object(create_mallscalecolumn2_2014(7072, 912), 3);
+    add_background_object(create_mallscalecolumn1_2013(7072, 928), 3);
+    add_background_object(create_hamstertunnel9_2027(6064, 1096), 3);
+    add_background_object(create_hamstertunnel9_2027(6000, 1096), 3);
+    add_background_object(create_mallscalecolumn1_2013(4112, 752), 3);
+    add_background_object(create_mallscalecolumn1_2013(4112, 720), 3);
+    add_background_object(create_mallscalecolumn1_2013(4112, 688), 3);
+    add_background_object(create_mallscalecolumn1_2013(4112, 656), 3);
+    add_background_object(create_mallscalecolumn1_2013(4112, 624), 3);
+    add_background_object(create_mallscalecolumn1_2013(4112, 592), 3);
+    add_background_object(create_mallscalecolumn1_2013(4112, 560), 3);
+    add_background_object(create_mallscalecolumn1_2013(4112, 528), 3);
+    add_background_object(create_mallscalecolumn1_2013(4112, 496), 3);
+    add_background_object(create_mallscalecolumn1_2013(4112, 464), 3);
+    add_background_object(create_mallscalecolumn1_2013(4112, 432), 3);
+    add_background_object(create_mallscalecolumn1_2013(4112, 400), 3);
+    add_background_object(create_mallscalecolumn1_2013(4112, 368), 3);
+    add_background_object(create_mallscalecolumn1_2013(4112, 336), 3);
+    add_background_object(create_mallscalecolumn1_2013(4112, 304), 3);
+    add_background_object(create_ferriswheelbase2_1768(1040, 872), 3);
+    add_background_object(create_ferriswheelbase2_1768(1136, 872), 3);
+    add_background_object(create_ferriswheelbase2_1768(1040, 936), 3);
+    add_background_object(create_ferriswheelbase2_1768(1136, 936), 3);
+    add_background_object(create_ferriswheelbase2_1768(1040, 1000), 3);
+    add_background_object(create_ferriswheelbase2_1768(1136, 1000), 3);
+    add_background_object(create_hamstertunnel10_2028(5024, 896), 3);
+    add_background_object(create_mallfloor7_2029(2816, 1048), 3);
+    add_background_object(create_mallfloor7_2029(2944, 1048), 3);
+    add_background_object(create_mallfloor7_2029(3072, 1048), 3);
+    add_background_object(create_mallfloor1_2016(3200, 1056), 3);
+    add_background_object(create_mallscalecolumn1_2013(1592, 1072), 3);
+    add_background_object(create_mallscalecolumn1_2013(1592, 1040), 3);
+    add_background_object(create_mallscalecolumn1_2013(1592, 1008), 3);
+    add_background_object(create_mallscalecolumn1_2013(1592, 976), 3);
+    add_background_object(create_mallscalecolumn2_2014(1592, 960), 3);
+    add_background_object(create_mosaicwall1_2011(2176, 896), 3);
+    add_background_object(create_mosaicwall1_2011(2048, 896), 3);
+    add_background_object(create_mosaicwall2_2012(2272, 896), 3);
+    add_background_object(create_mosaicwall2_2012(2048, 896), 3);
+    add_background_object(create_mallscalecolumn1_2013(2544, 1024), 3);
+    add_background_object(create_mallscalecolumn1_2013(2544, 992), 3);
+    add_background_object(create_mallscalecolumn1_2013(1536, 1216), 3);
+    add_background_object(create_mallscalecolumn1_2013(1536, 1184), 3);
+    add_background_object(create_mallscalecolumn1_2013(3792, 832), 3);
+    add_background_object(create_mallscalecolumn2_2014(3792, 832), 3);
+    add_background_object(create_fnlullaby_2025(2016, 928), 3);
+    add_background_object(create_mallscalecolumn1_2013(3792, 1216), 3);
+    add_background_object(create_mallscalecolumn1_2013(3792, 1184), 3);
+    add_background_object(create_mallscalecolumn1_2013(3424, 1120), 3);
+    add_background_object(create_mallscalecolumn1_2013(3424, 1088), 3);
+    add_background_object(create_mallscalecolumn1_2013(3424, 1056), 3);
+    add_background_object(create_mallscalecolumn1_2013(3424, 1024), 3);
+    add_background_object(create_hamstertunnel8_2030(5048, 848), 3);
+    add_background_object(create_hamstertunnel8_2030(5048, 784), 3);
+    add_background_object(create_mosaicwall1_2011(5040, 1016), 3);
+    add_background_object(create_mosaicwall1_2011(4912, 1016), 3);
+    add_background_object(create_mosaicwall2_2012(4928, 1016), 3);
+    add_background_object(create_mosaicwall2_2012(5136, 1016), 3);
+    add_background_object(create_mallscalecolumn1_2013(4848, 1048), 3);
+    add_background_object(create_mallscalecolumn1_2013(4848, 1016), 3);
+    add_background_object(create_mallscalecolumn1_2013(5152, 1048), 3);
+    add_background_object(create_mallscalecolumn1_2013(5152, 1016), 3);
+    add_background_object(create_mallscalecolumn2_2014(5152, 1024), 3);
+    add_background_object(create_mallscalecolumn2_2014(4848, 1024), 3);
+    add_background_object(create_ferriswheelbase_1788(1584, 664), 3);
+    add_background_object(create_ferriswheelbase2_1768(2240, 672), 3);
+    add_background_object(create_ferriswheelbase2_1768(2240, 736), 3);
+    add_background_object(create_ferriswheelbase2_1768(2240, 800), 3);
+    add_background_object(create_ferriswheelbase_1788(2224, 664), 3);
+    add_background_object(create_ferriswheelbase2_1768(3904, 1184), 3);
+    add_background_object(create_ferriswheelbase2_1768(3904, 864), 3);
+    add_background_object(create_ferriswheelbase_1788(3888, 856), 3);
+    add_background_object(create_ferriswheelbase2_1768(4488, 1184), 3);
+    add_background_object(create_ferriswheelbase2_1768(4488, 864), 3);
+    add_background_object(create_ferriswheelbase_1788(4472, 856), 3);
+    add_background_object(create_mallscalecolumn1_2013(3936, 688), 3);
+    add_background_object(create_mallscalecolumn1_2013(3936, 752), 3);
+    add_background_object(create_mallscalecolumn1_2013(3936, 720), 3);
+    add_background_object(create_mallscalecolumn1_2013(3936, 656), 3);
+    add_background_object(create_mallscalecolumn2_2014(3936, 640), 3);
+    add_background_object(create_floor30_1831(5400, 1104), 3);
+    add_background_object(create_mallscalecolumn1_2013(4024, 864), 3);
+    add_background_object(create_mallscalecolumn1_2013(4024, 832), 3);
+    add_background_object(create_mallfloor7_2029(3008, 808), 3);
+    add_background_object(create_mallfloor7_2029(3104, 808), 3);
+    add_background_object(create_mallfloor7_2029(2560, 808), 3);
+    add_background_object(create_mallfloor7_2029(2656, 808), 3);
+    add_background_object(create_mallfloor7_2029(4320, 1240), 3);
+    add_background_object(create_parasolbase_2031(3640, 1136), 3);
+    add_background_object(create_parasolbase2_2032(3616, 1168), 3);
+    add_background_object(create_discoballbase_2033(3272, 976), 3);
+    add_background_object(create_fntreeshadow_2034(1120, 1104), 3);
+    add_background_object(create_fntreeshadow_2034(864, 1104), 3);
+    add_background_object(create_mallscalecolumn1_2013(448, 1056), 3);
+    add_background_object(create_mallscalecolumn1_2013(448, 1088), 3);
+    add_background_object(create_mallscalecolumn1_2013(448, 1120), 3);
+    add_background_object(create_mallscalecolumn1_2013(448, 1152), 3);
+    add_background_object(create_mallscalecolumn1_2013(448, 1184), 3);
+    add_background_object(create_mallscalecolumn1_2013(448, 1216), 3);
+    add_background_object(create_mallscalecolumn1_2013(2288, 1024), 3);
+    add_background_object(create_mallscalecolumn1_2013(2288, 992), 3);
+    add_background_object(create_mallfloor1_2016(0, 1248), 3);
+    add_background_object(create_lamppostback_1833(240, 1168), 3);
+    add_background_object(create_mallfloor1_2016(128, 1248), 3);
+    add_background_object(create_mallfloor1_2016(256, 1248), 3);
+    add_background_object(create_fnstonetreebase_2023(496, 1232), 3);
+    add_background_object(create_mallfountain1_2035(112, 1152), 3);
+    add_background_object(create_mallfloor1_2016(384, 1248), 3);
+    add_background_object(create_mallfloor1_2016(512, 1248), 3);
+    add_background_object(create_birchtree_1970(480, 1104), 3);
+    add_background_object(create_fnstonetreebase_2023(16, 1232), 3);
+    add_background_object(create_birchtree_1970(0, 1104), 3);
+    add_background_object(create_escalatorback1_2036(552, 1216), 3);
+    add_background_object(create_escalatorback2_2037(584, 1184), 3);
+    add_background_object(create_mallfloor1_2016(640, 1248), 3);
+    add_background_object(create_mallfloor1_2016(768, 1248), 3);
+    add_background_object(create_mallfloor1_2016(896, 1248), 3);
+    add_background_object(create_mallfloor3_2015(832, 1056), 3);
+    add_background_object(create_mallfloor5_2038(2304, 864), 3);
+    add_background_object(create_mallfloor4_2022(760, 1056), 3);
+    add_background_object(create_escalatorback2_2037(616, 1152), 3);
+    add_background_object(create_escalatorback2_2037(648, 1120), 3);
+    add_background_object(create_escalatorback2_2037(680, 1088), 3);
+    add_background_object(create_escalatorback2_2037(712, 1056), 3);
+    add_background_object(create_escalatorback3_2039(744, 1032), 3);
+    add_background_object(create_mallfloor3_2015(896, 1056), 3);
+    add_background_object(create_mallfloor3_2015(2176, 864), 3);
+    add_background_object(create_mallfloor1_2016(1024, 1248), 3);
+    add_background_object(create_escalatorback4_2040(2520, 1024), 3);
+    add_background_object(create_escalatorback5_2041(2488, 992), 3);
+    add_background_object(create_escalatorback6_2042(2336, 840), 3);
+    add_background_object(create_escalatorback5_2041(2456, 960), 3);
+    add_background_object(create_escalatorback5_2041(2424, 928), 3);
+    add_background_object(create_escalatorback5_2041(2392, 896), 3);
+    add_background_object(create_escalatorback5_2041(2360, 864), 3);
+    add_background_object(create_mallfloor3_2015(3456, 784), 3);
+    add_background_object(create_mallfloor3_2015(3584, 784), 3);
+    add_background_object(create_mallfloor3_2015(1024, 1056), 3);
+    add_background_object(create_mallfloor1_2016(3312, 1056), 3);
+    add_background_object(create_malllogo_2043(1008, 848), 3);
+    add_background_object(create_mallfountain1_2035(272, 1152), 3);
+    add_background_object(create_mallfountain1_2035(896, 960), 3);
+    add_background_object(create_lamppostback_1833(80, 1168), 3);
+    add_background_object(create_lamppostback_1833(400, 1168), 3);
+    add_background_object(create_mallfloor3_2015(1152, 1056), 3);
+    add_background_object(create_mallfloor5_2038(1280, 1056), 3);
+    add_background_object(create_escalatorback4_2040(1496, 1216), 3);
+    add_background_object(create_escalatorback5_2041(1464, 1184), 3);
+    add_background_object(create_escalatorback6_2042(1312, 1032), 3);
+    add_background_object(create_escalatorback5_2041(1432, 1152), 3);
+    add_background_object(create_escalatorback5_2041(1400, 1120), 3);
+    add_background_object(create_escalatorback5_2041(1368, 1088), 3);
+    add_background_object(create_escalatorback5_2041(1336, 1056), 3);
+    add_background_object(create_mallfloor1_2016(1152, 1248), 3);
+    add_background_object(create_mallfloor1_2016(1280, 1248), 3);
+    add_background_object(create_mallfloor1_2016(1408, 1248), 3);
+    add_background_object(create_mallfloor1_2016(1536, 1248), 3);
+    add_background_object(create_mallfloor1_2016(1792, 1248), 3);
+    add_background_object(create_redcarpet_2044(0, 1248), 3);
+    add_background_object(create_mallfloor1_2016(3312, 1248), 3);
+    add_background_object(create_mallfloor1_2016(3312, 1152), 3);
+    add_background_object(create_mallscalecolumn1_2013(2288, 960), 3);
+    add_background_object(create_mallscalecolumn1_2013(2288, 928), 3);
+    add_background_object(create_mallscalecolumn2_2014(2288, 912), 3);
+    add_background_object(create_mallfloor3_2015(2048, 864), 3);
+    add_background_object(create_mallfloor1_2016(1920, 864), 3);
+    add_background_object(create_mallfloor3_2015(1792, 912), 3);
+    add_background_object(create_mallfloor3_2015(1664, 912), 3);
+    add_background_object(create_mallfloor1_2016(1536, 864), 3);
+    add_background_object(create_mallfloor6_2045(1648, 864), 3);
+    add_background_object(create_mallfloor1_2016(576, 816), 3);
+    add_background_object(create_mallscalecolumn1_2013(448, 992), 3);
+    add_background_object(create_mallscalecolumn1_2013(448, 1024), 3);
+    add_background_object(create_mallscalecolumn1_2013(448, 960), 3);
+    add_background_object(create_mallscalecolumn2_2014(448, 960), 3);
+    add_background_object(create_fnstonetreebase_2023(2016, 848), 3);
+    add_background_object(create_birchtree_1970(2000, 720), 3);
+    add_background_object(create_fnstonetreebase_2023(1456, 848), 3);
+    add_background_object(create_birchtree_1970(1440, 720), 3);
+    add_background_object(create_fnstonetreebase_2023(896, 1232), 3);
+    add_background_object(create_birchtree_1970(880, 1104), 3);
+    add_background_object(create_fnstonetreebase_2023(1152, 1232), 3);
+    add_background_object(create_birchtree_1970(1136, 1104), 3);
+    add_background_object(create_mallfloor6_2045(1920, 864), 3);
+    add_background_object(create_mallfloor1_2016(3440, 1248), 3);
+    add_background_object(create_mallfloor1_2016(3568, 1248), 3);
+    add_background_object(create_mallfloor1_2016(3696, 1248), 3);
+    add_background_object(create_mallfloor1_2016(3824, 1248), 3);
+    add_background_object(create_mallfloor1_2016(3952, 1248), 3);
+    add_background_object(create_mallfloor1_2016(4080, 1248), 3);
+    add_background_object(create_mallfloor1_2016(4208, 1248), 3);
+    add_background_object(create_mallfloor1_2016(4336, 1248), 3);
+    add_background_object(create_mallfloor1_2016(4464, 1248), 3);
+    add_background_object(create_mallfloor1_2016(4592, 1248), 3);
+    add_background_object(create_switchwallbase_2046(1648, 1200), 3);
+    add_background_object(create_mallfloor1_2016(1792, 1104), 3);
+    add_background_object(create_mallfloor6_2045(2032, 912), 3);
+    add_background_object(create_mallfloor3_2015(1536, 1104), 3);
+    add_background_object(create_mallfloor1_2016(3488, 544), 3);
+    add_background_object(create_mallfloor1_2016(3360, 544), 3);
+    add_background_object(create_mallscalecolumn1_2013(3488, 688), 3);
+    add_background_object(create_mallscalecolumn1_2013(3488, 752), 3);
+    add_background_object(create_mallscalecolumn1_2013(3488, 720), 3);
+    add_background_object(create_mallscalecolumn2_2014(3488, 640), 3);
+    add_background_object(create_mallscalecolumn1_2013(3488, 656), 3);
+    add_background_object(create_mallfloor1_2016(3616, 544), 3);
+    add_background_object(create_mallfloor3_2015(3712, 784), 3);
+    add_background_object(create_mallfloor1_2016(3744, 544), 3);
+    add_background_object(create_mallscalecolumn1_2013(3792, 688), 3);
+    add_background_object(create_mallscalecolumn1_2013(3792, 752), 3);
+    add_background_object(create_mallscalecolumn1_2013(3792, 720), 3);
+    add_background_object(create_mallscalecolumn2_2014(3792, 640), 3);
+    add_background_object(create_mallscalecolumn1_2013(3792, 656), 3);
+    add_background_object(create_mallfloor1_2016(3872, 544), 3);
+    add_background_object(create_mallfloor3_2015(3936, 784), 3);
+    add_background_object(create_mallfloor1_2016(4000, 544), 3);
+    add_background_object(create_mallfloor1_2016(-128, 1248), 3);
+    add_background_object(create_mallfloor1_2016(-176, 1152), 3);
+    add_background_object(create_mallfloor1_2016(-176, 1056), 3);
+    add_background_object(create_mallfloor1_2016(-176, 960), 3);
+    add_background_object(create_mallfloor1_2016(576, 720), 3);
+    add_background_object(create_mallfloor1_2016(3440, 1152), 3);
+    add_background_object(create_mallfloor1_2016(3568, 1200), 3);
+    add_background_object(create_parasolbase_2031(3752, 1184), 3);
+    add_background_object(create_parasolbase_2031(3752, 1112), 3);
+    add_background_object(create_parasolbase_2031(3752, 1040), 3);
+    add_background_object(create_parasolbase2_2032(3728, 1216), 3);
+    add_background_object(create_mallfloor6_2045(4304, 1240), 3);
+    add_background_object(create_mallfloor6_2045(4448, 1240), 3);
+    add_background_object(create_birchtree_1970(4328, 1112), 3);
+    add_background_object(create_redcarpet_2044(128, 1248), 3);
+    add_background_object(create_redcarpet_2044(256, 1248), 3);
+    add_background_object(create_redcarpet_2044(384, 1248), 3);
+    add_background_object(create_redcarpet_2044(512, 1248), 3);
+    add_background_object(create_redcarpet_2044(640, 1248), 3);
+    add_background_object(create_redcarpet_2044(768, 1248), 3);
+    add_background_object(create_redcarpet_2044(896, 1248), 3);
+    add_background_object(create_redcarpet_2044(1024, 1248), 3);
+    add_background_object(create_redcarpet_2044(1152, 1248), 3);
+    add_background_object(create_redcarpet_2044(1280, 1248), 3);
+    add_background_object(create_redcarpet_2044(1408, 1248), 3);
+    add_background_object(create_redcarpet_2044(1536, 1248), 3);
+    add_background_object(create_mallfloor6_2045(1536, 1104), 3);
+    add_background_object(create_redcarpet_2044(3312, 1056), 3);
+    add_background_object(create_mallfloor6_2045(3424, 1056), 3);
+    add_background_object(create_mallfloor6_2045(3552, 1152), 3);
+    add_background_object(create_mallfloor6_2045(3680, 1200), 3);
+    add_background_object(create_mallscalecolumn1_2013(3424, 992), 3);
+    add_background_object(create_mallscalecolumn1_2013(3424, 960), 3);
+    add_background_object(create_mallscalecolumn1_2013(3424, 928), 3);
+    add_background_object(create_mallscalecolumn1_2013(3424, 896), 3);
+    add_background_object(create_mallscalecolumn1_2013(3424, 864), 3);
+    add_background_object(create_mallscalecolumn1_2013(3424, 832), 3);
+    add_background_object(create_mallscalecolumn2_2014(3424, 832), 3);
+    add_background_object(create_parasolbase_2031(1848, 848), 3);
+    add_background_object(create_parasolbase2_2032(1824, 880), 3);
+    add_background_object(create_parasolbase_2031(1720, 848), 3);
+    add_background_object(create_parasolbase2_2032(1696, 880), 3);
+    add_background_object(create_mallfloor3_2015(2544, 816), 3);
+    add_background_object(create_mallfloor3_2015(2672, 816), 3);
+    add_background_object(create_mallfloor6_2045(2784, 808), 3);
+    add_background_object(create_mallfloor6_2045(2544, 808), 3);
+    add_background_object(create_mallfloor1_2016(3616, 448), 3);
+    add_background_object(create_mallfloor1_2016(3744, 448), 3);
+    add_background_object(create_mallfloor1_2016(3872, 448), 3);
+    add_background_object(create_mallfloor1_2016(4000, 448), 3);
+    add_background_object(create_mallfloor3_2015(2992, 816), 3);
+    add_background_object(create_mallfloor3_2015(3120, 816), 3);
+    add_background_object(create_mallfloor6_2045(3232, 808), 3);
+    add_background_object(create_mallfloor6_2045(2992, 808), 3);
+    add_background_object(create_mallfloor3_2015(3232, 592), 3);
+    add_background_object(create_mallfloor3_2015(3104, 592), 3);
+    add_background_object(create_mallfloor6_2045(3104, 592), 3);
+    add_background_object(create_birchtree_1970(2624, 680), 3);
+    add_background_object(create_birchtree_1970(3072, 680), 3);
+    add_background_object(create_mallfloor3_2015(3488, 496), 3);
+    add_background_object(create_mallfloor6_2045(3360, 544), 3);
+    add_background_object(create_mallfloor6_2045(3488, 496), 3);
+    add_background_object(create_mallfloor6_2045(3616, 448), 3);
+    add_background_object(create_edgeoverlay_1929(3440, 520), 3);
+    add_background_object(create_gachaponbase_1974(3744, 288), 3);
+    add_background_object(create_fncable_2047(1624, 688), 3);
+    add_background_object(create_fncable_2047(1680, 688), 3);
+    add_background_object(create_fncable_2047(1744, 688), 3);
+    add_background_object(create_fncable_2047(1808, 688), 3);
+    add_background_object(create_fncable_2047(1872, 688), 3);
+    add_background_object(create_fncable_2047(1936, 688), 3);
+    add_background_object(create_fncable_2047(2000, 688), 3);
+    add_background_object(create_fncable_2047(2064, 688), 3);
+    add_background_object(create_fncable_2047(2128, 688), 3);
+    add_background_object(create_fncable_2047(2192, 688), 3);
+    add_background_object(create_hamstertunnel1_2048(4856, 928), 3);
+    add_background_object(create_hamstertunnel1_2048(5056, 928), 3);
+    add_background_object(create_hamstertunnel3_2049(4848, 912), 3);
+    add_background_object(create_mallfloor1_2016(4720, 1248), 3);
+    add_background_object(create_mallfloor1_2016(4848, 1176), 3);
+    add_background_object(create_mallfloor1_2016(4976, 1176), 3);
+    add_background_object(create_mallfloor6_2045(4848, 1224), 3);
+    add_background_object(create_mallfloor3_2015(4848, 976), 3);
+    add_background_object(create_mallfloor3_2015(4976, 976), 3);
+    add_background_object(create_mallfloor6_2045(4848, 976), 3);
+    add_background_object(create_mallfloor1_2016(5104, 928), 3);
+    add_background_object(create_mallfloor1_2016(5104, 832), 3);
+    add_background_object(create_mallfloor6_2045(5104, 928), 3);
+    add_background_object(create_mallfloor6_2045(5104, 832), 3);
+    add_background_object(create_mallfloor1_2016(5104, 736), 3);
+    add_background_object(create_mallfloor6_2045(5104, 736), 3);
+    add_background_object(create_edgeoverlay2_2050(4912, 928), 3);
+    add_background_object(create_edgeoverlay2_2050(4976, 928), 3);
+    add_background_object(create_edgeoverlay3_2051(5056, 784), 3);
+    add_background_object(create_edgeoverlay3_2051(5056, 848), 3);
+    add_background_object(create_mallfloor1_2016(5104, 640), 3);
+    add_background_object(create_mallfloor6_2045(5104, 640), 3);
+    add_background_object(create_fncable_2047(3920, 880), 3);
+    add_background_object(create_fncable_2047(3984, 880), 3);
+    add_background_object(create_fncable_2047(4048, 880), 3);
+    add_background_object(create_fncable_2047(4112, 880), 3);
+    add_background_object(create_fncable_2047(4176, 880), 3);
+    add_background_object(create_fncable_2047(4240, 880), 3);
+    add_background_object(create_fncable_2047(4304, 880), 3);
+    add_background_object(create_fncable_2047(4432, 880), 3);
+    add_background_object(create_mallfloor1_2016(5104, 1176), 3);
+    add_background_object(create_mallfloor1_2016(5488, 1200), 3);
+    add_background_object(create_mallfloor1_2016(5488, 1104), 3);
+    add_background_object(create_mallfloor6_2045(5488, 1104), 3);
+    add_background_object(create_mallfloor1_2016(5488, 1008), 3);
+    add_background_object(create_mallfloor6_2045(5488, 1008), 3);
+    add_background_object(create_mallfloor1_2016(5488, 912), 3);
+    add_background_object(create_mallfloor6_2045(5488, 912), 3);
+    add_background_object(create_mallfloor6_2045(5104, 880), 3);
+    add_background_object(create_mallfloor6_2045(5104, 784), 3);
+    add_background_object(create_mallfloor6_2045(5104, 688), 3);
+    add_background_object(create_mallfloor6_2045(5488, 1056), 3);
+    add_background_object(create_mallfloor6_2045(5488, 1152), 3);
+    add_background_object(create_stopperback_2052(3912, 880), 3);
+    add_background_object(create_stopperback_2052(1616, 688), 3);
+    add_background_object(create_mallscalecolumn1_2013(4024, 1120), 3);
+    add_background_object(create_mallscalecolumn1_2013(4024, 1088), 3);
+    add_background_object(create_mallscalecolumn1_2013(4024, 1056), 3);
+    add_background_object(create_mallscalecolumn1_2013(4024, 1024), 3);
+    add_background_object(create_mallscalecolumn1_2013(4024, 992), 3);
+    add_background_object(create_mallscalecolumn1_2013(4024, 960), 3);
+    add_background_object(create_mallscalecolumn1_2013(4024, 928), 3);
+    add_background_object(create_mallscalecolumn1_2013(4024, 896), 3);
+    add_background_object(create_mallscalecolumn2_2014(4024, 832), 3);
+    add_background_object(create_mallscalecolumn1_2013(4024, 1216), 3);
+    add_background_object(create_mallscalecolumn1_2013(4024, 1184), 3);
+    add_background_object(create_mallscalecolumn1_2013(4024, 1152), 3);
+    add_background_object(create_fncable_2047(4368, 880), 3);
+    add_background_object(create_mallfloor1_2016(5360, 1200), 3);
+    add_background_object(create_mallfloor3_2015(4848, 1272), 3);
+    add_background_object(create_mallfloor3_2015(4976, 1272), 3);
+    add_background_object(create_mallfloor6_2045(4848, 1176), 3);
+    add_background_object(create_mallfloor3_2015(5104, 1272), 3);
+    add_background_object(create_mallfloor6_2045(5216, 1176), 3);
+    add_background_object(create_mallfloor3_2015(5232, 1248), 3);
+    add_background_object(create_mallfloor6_2045(5216, 1224), 3);
+    add_background_object(create_mallfloor6_2045(5360, 1200), 3);
+    add_background_object(create_mallfloor1_2016(4000, 688), 3);
+    add_background_object(create_mallfloor3_2015(4000, 640), 3);
+    add_background_object(create_mallfloor6_2045(3936, 784), 3);
+    add_background_object(create_mallfloor6_2045(4000, 688), 3);
+    add_background_object(create_mallfloor6_2045(4112, 688), 3);
+    add_background_object(create_mallfloor6_2045(4000, 640), 3);
+    add_background_object(create_mallfloor6_2045(4112, 640), 3);
+    add_background_object(create_mallfloor3_2015(4064, 784), 3);
+    add_background_object(create_mallfloor6_2045(4176, 784), 3);
+    add_background_object(create_ferriswheelbase2_1768(4488, 928), 3);
+    add_background_object(create_ferriswheelbase2_1768(4488, 992), 3);
+    add_background_object(create_ferriswheelbase2_1768(4488, 1056), 3);
+    add_background_object(create_ferriswheelbase2_1768(4488, 1120), 3);
+    add_background_object(create_ferriswheelbase2_1768(3904, 928), 3);
+    add_background_object(create_ferriswheelbase2_1768(3904, 992), 3);
+    add_background_object(create_ferriswheelbase2_1768(3904, 1056), 3);
+    add_background_object(create_ferriswheelbase2_1768(3904, 1120), 3);
+    add_background_object(create_mallscalecolumn1_2013(4848, 1080), 3);
+    add_background_object(create_mallscalecolumn1_2013(4848, 1144), 3);
+    add_background_object(create_mallscalecolumn1_2013(4848, 1112), 3);
+    add_background_object(create_mallscalecolumn1_2013(5152, 1080), 3);
+    add_background_object(create_mallscalecolumn1_2013(5152, 1144), 3);
+    add_background_object(create_mallscalecolumn1_2013(5152, 1112), 3);
+    add_background_object(create_mallfloor8_2053(3840, 832), 3);
+    add_background_object(create_mallfloor8_2053(3936, 832), 3);
+    add_background_object(create_mallfloor8_2053(3424, 784), 3);
+    add_background_object(create_mallfloor8_2053(3424, 808), 3);
+    add_background_object(create_mallfloor8_2053(3840, 784), 3);
+    add_background_object(create_mallfloor8_2053(3840, 808), 3);
+    add_background_object(create_mallscalecolumn1_2013(3792, 1152), 3);
+    add_background_object(create_mallscalecolumn1_2013(3792, 1120), 3);
+    add_background_object(create_mallscalecolumn1_2013(3792, 1088), 3);
+    add_background_object(create_mallscalecolumn1_2013(3792, 1056), 3);
+    add_background_object(create_mallscalecolumn1_2013(3792, 1024), 3);
+    add_background_object(create_mallscalecolumn1_2013(3792, 992), 3);
+    add_background_object(create_mallscalecolumn1_2013(3792, 960), 3);
+    add_background_object(create_mallscalecolumn1_2013(3792, 928), 3);
+    add_background_object(create_mallscalecolumn1_2013(3792, 896), 3);
+    add_background_object(create_mallscalecolumn1_2013(3792, 864), 3);
+    add_background_object(create_mallscalecolumn1_2013(1536, 1152), 3);
+    add_background_object(create_mallscalecolumn2_2014(1536, 1152), 3);
+    add_background_object(create_redcarpet_2044(3456, 784), 3);
+    add_background_object(create_redcarpet_2044(3584, 784), 3);
+    add_background_object(create_redcarpet_2044(3712, 784), 3);
+    add_background_object(create_fntreeshadow_2034(4976, 1032), 3);
+    add_background_object(create_fnstonetreebase_2023(5008, 1160), 3);
+    add_background_object(create_birchtree_1970(4992, 1032), 3);
+    add_background_object(create_mallfloor3_2015(1408, 864), 3);
+    add_background_object(create_escalatorback2_2037(1256, 896), 3);
+    add_background_object(create_escalatorback2_2037(1224, 928), 3);
+    add_background_object(create_escalatorback2_2037(1192, 960), 3);
+    add_background_object(create_escalatorback2_2037(1160, 992), 3);
+    add_background_object(create_escalatorback2_2037(1288, 864), 3);
+    add_background_object(create_escalatorback3_2039(1320, 840), 3);
+    add_background_object(create_escalatorback1_2036(1128, 1024), 3);
+    add_background_object(create_mallfloor9_2054(816, 1352), 3);
+    add_background_object(create_mallfloor3_2015(576, 912), 3);
+    add_background_object(create_mallfloor6_2045(688, 912), 3);
+    add_background_object(create_mallfloor1_2016(1792, 960), 3);
+    add_background_object(create_mallfloor3_2015(1792, 1056), 3);
+    add_background_object(create_mallfloor3_2015(1792, 1200), 3);
+    add_background_object(create_mallfloor3_2015(1920, 960), 3);
+    add_background_object(create_mallfloor1_2016(1920, 1008), 3);
+    add_background_object(create_mallfloor3_2015(1920, 1104), 3);
+    add_background_object(create_mallfloor1_2016(1920, 1152), 3);
+    add_background_object(create_mallfloor3_2015(1920, 1248), 3);
+    add_background_object(create_mallfloor1_2016(2048, 1248), 3);
+    add_background_object(create_mallfloor1_2016(2048, 1104), 3);
+    add_background_object(create_mallfloor3_2015(2048, 1056), 3);
+    add_background_object(create_mallfloor3_2015(2048, 1200), 3);
+    add_background_object(create_mallfloor3_2015(1664, 960), 3);
+    add_background_object(create_mallfloor1_2016(1664, 1008), 3);
+    add_background_object(create_mallfloor3_2015(1664, 1104), 3);
+    add_background_object(create_mallfloor1_2016(1664, 1152), 3);
+    add_background_object(create_mallfloor3_2015(1664, 1248), 3);
+    add_background_object(create_mallfloor6_2045(1664, 1008), 3);
+    add_background_object(create_mallfloor6_2045(1664, 960), 3);
+    add_background_object(create_mallfloor6_2045(1664, 1056), 3);
+    add_background_object(create_mallfloor6_2045(1664, 1152), 3);
+    add_background_object(create_mallfloor6_2045(1664, 1200), 3);
+    add_background_object(create_mallfloor1_2016(2176, 1104), 3);
+    add_background_object(create_mallfloor1_2016(2176, 1200), 3);
+    add_background_object(create_mallfloor3_2015(2176, 1056), 3);
+    add_background_object(create_mallfloor1_2016(2304, 1104), 3);
+    add_background_object(create_mallfloor1_2016(2304, 1200), 3);
+    add_background_object(create_mallfloor3_2015(2304, 1056), 3);
+    add_background_object(create_mallfloor6_2045(2032, 960), 3);
+    add_background_object(create_mallfloor6_2045(2032, 1008), 3);
+    add_background_object(create_mallfloor1_2016(2432, 1104), 3);
+    add_background_object(create_mallfloor1_2016(2432, 1200), 3);
+    add_background_object(create_mallfloor3_2015(2432, 1056), 3);
+    add_background_object(create_mallfloor1_2016(2560, 1104), 3);
+    add_background_object(create_mallfloor1_2016(2560, 1200), 3);
+    add_background_object(create_mallfloor3_2015(2560, 1056), 3);
+    add_background_object(create_mallfloor1_2016(2688, 1104), 3);
+    add_background_object(create_mallfloor1_2016(2688, 1200), 3);
+    add_background_object(create_mallfloor3_2015(2688, 1056), 3);
+    add_background_object(create_mallfloor1_2016(2816, 1104), 3);
+    add_background_object(create_mallfloor1_2016(2816, 1200), 3);
+    add_background_object(create_mallfloor3_2015(2816, 1056), 3);
+    add_background_object(create_mallscalecolumn1_2013(2544, 960), 3);
+    add_background_object(create_mallscalecolumn1_2013(2544, 928), 3);
+    add_background_object(create_mallscalecolumn1_2013(2544, 896), 3);
+    add_background_object(create_mallscalecolumn1_2013(2544, 864), 3);
+    add_background_object(create_mallscalecolumn1_2013(2720, 1024), 3);
+    add_background_object(create_mallscalecolumn1_2013(2720, 992), 3);
+    add_background_object(create_mallscalecolumn1_2013(2720, 960), 3);
+    add_background_object(create_mallscalecolumn1_2013(2720, 928), 3);
+    add_background_object(create_mallscalecolumn1_2013(2720, 896), 3);
+    add_background_object(create_mallscalecolumn1_2013(2720, 864), 3);
+    add_background_object(create_mallscalecolumn2_2014(2544, 864), 3);
+    add_background_object(create_mallscalecolumn2_2014(2720, 864), 3);
+    add_background_object(create_mallfloor3_2015(320, 912), 3);
+    add_background_object(create_mallfloor3_2015(192, 912), 3);
+    add_background_object(create_mallfloor3_2015(64, 912), 3);
+    add_background_object(create_mallfloor3_2015(-64, 912), 3);
+    add_background_object(create_mallfloor1_2016(320, 816), 3);
+    add_background_object(create_mallfloor1_2016(320, 720), 3);
+    add_background_object(create_mallfloor1_2016(192, 816), 3);
+    add_background_object(create_mallfloor1_2016(192, 720), 3);
+    add_background_object(create_mallfloor1_2016(64, 816), 3);
+    add_background_object(create_mallfloor1_2016(64, 720), 3);
+    add_background_object(create_mallfloor1_2016(-64, 816), 3);
+    add_background_object(create_mallfloor1_2016(-64, 720), 3);
+    add_background_object(create_mallfloor3_2015(576, 672), 3);
+    add_background_object(create_mallfloor6_2045(688, 672), 3);
+    add_background_object(create_mallfloor3_2015(320, 672), 3);
+    add_background_object(create_mallfloor3_2015(192, 672), 3);
+    add_background_object(create_mallfloor3_2015(64, 672), 3);
+    add_background_object(create_mallfloor3_2015(-64, 672), 3);
+    add_background_object(create_mallfloor1_2016(-64, 576), 3);
+    add_background_object(create_mallfloor3_2015(-64, 528), 3);
+    add_background_object(create_mallfloor8_2053(48, 528), 3);
+    add_background_object(create_mallfloor8_2053(64, 552), 3);
+    add_background_object(create_mallfloor8_2053(48, 576), 3);
+    add_background_object(create_mallfloor8_2053(64, 600), 3);
+    add_background_object(create_mallfloor8_2053(48, 624), 3);
+    add_background_object(create_mallfloor8_2053(64, 648), 3);
+    add_background_object(create_fnstonetreebase_2023(608, 656), 3);
+    add_background_object(create_birchtree_1970(592, 528), 3);
+    add_background_object(create_fnstonetreebase_2023(352, 656), 3);
+    add_background_object(create_birchtree_1970(336, 528), 3);
+    add_background_object(create_mallfloor6_2045(688, 720), 3);
+    add_background_object(create_mallfloor6_2045(688, 768), 3);
+    add_background_object(create_mallfloor6_2045(688, 816), 3);
+    add_background_object(create_mallfloor6_2045(688, 864), 3);
+    add_background_object(create_mallfloor1_2016(2944, 1104), 3);
+    add_background_object(create_mallfloor1_2016(2944, 1200), 3);
+    add_background_object(create_mallfloor3_2015(2944, 1056), 3);
+    add_background_object(create_mallfloor1_2016(3072, 1104), 3);
+    add_background_object(create_mallfloor1_2016(3072, 1200), 3);
+    add_background_object(create_mallfloor3_2015(3072, 1056), 3);
+    add_background_object(create_redcarpet_2044(3200, 1056), 3);
+    add_background_object(create_mallfloor6_2045(3312, 1104), 3);
+    add_background_object(create_mallfloor1_2016(3200, 1152), 3);
+    add_background_object(create_mallfloor1_2016(3200, 1248), 3);
+    add_background_object(create_mallfloor6_2045(3312, 1200), 3);
+    add_background_object(create_mallfloor6_2045(3312, 1152), 3);
+    add_background_object(create_mallfloor6_2045(3312, 1248), 3);
+    add_background_object(create_redcarpet_2044(2672, 1056), 3);
+    add_background_object(create_redcarpet_2044(2560, 1056), 3);
+    add_background_object(create_redcarpet_2044(2432, 1056), 3);
+    add_background_object(create_redcarpet_2044(2304, 1056), 3);
+    add_background_object(create_redcarpet_2044(2176, 1056), 3);
+    add_background_object(create_mallfloor6_2045(2800, 1048), 3);
+    add_background_object(create_mallfloor6_2045(3184, 1048), 3);
+    add_background_object(create_birchtree_1970(2840, 920), 3);
+    add_background_object(create_birchtree_1970(3064, 920), 3);
+    add_background_object(create_mallfloor6_2045(5600, 912), 3);
+    add_background_object(create_mallfloor1_2016(5616, 1056), 3);
+    add_background_object(create_mallfloor1_2016(5616, 1152), 3);
+    add_background_object(create_mallfloor3_2015(5616, 1248), 3);
+    add_background_object(create_mallfloor3_2015(5744, 960), 3);
+    add_background_object(create_mallfloor1_2016(5744, 1008), 3);
+    add_background_object(create_mallfloor1_2016(5744, 1104), 3);
+    add_background_object(create_mallfloor1_2016(5744, 1200), 3);
+    add_background_object(create_mallfloor1_2016(5872, 960), 3);
+    add_background_object(create_mallfloor1_2016(5872, 1152), 3);
+    add_background_object(create_mallfloor3_2015(5872, 1248), 3);
+    add_background_object(create_mallfloor1_2016(5616, 960), 3);
+    add_background_object(create_mallscalecolumn1_2013(5512, 880), 3);
+    add_background_object(create_mallscalecolumn1_2013(5512, 848), 3);
+    add_background_object(create_mallscalecolumn1_2013(5512, 816), 3);
+    add_background_object(create_mallscalecolumn1_2013(5744, 896), 3);
+    add_background_object(create_mallscalecolumn1_2013(5744, 864), 3);
+    add_background_object(create_mallscalecolumn1_2013(5744, 832), 3);
+    add_background_object(create_mallscalecolumn1_2013(5744, 928), 3);
+    add_background_object(create_mallfloor3_2015(5776, 688), 3);
+    add_background_object(create_mallfloor3_2015(5488, 688), 3);
+    add_background_object(create_mallscalecolumn1_2013(5512, 784), 3);
+    add_background_object(create_mallscalecolumn1_2013(5512, 752), 3);
+    add_background_object(create_mallscalecolumn2_2014(5512, 736), 3);
+    add_background_object(create_mallscalecolumn1_2013(5744, 800), 3);
+    add_background_object(create_mallscalecolumn1_2013(5744, 768), 3);
+    add_background_object(create_mallscalecolumn1_2013(5744, 736), 3);
+    add_background_object(create_mallscalecolumn2_2014(5744, 736), 3);
+    add_background_object(create_mallfloor3_2015(6000, 960), 3);
+    add_background_object(create_mallfloor1_2016(6000, 1008), 3);
+    add_background_object(create_mallfloor1_2016(6000, 1200), 3);
+    add_background_object(create_mallfloor3_2015(6128, 1248), 3);
+    add_background_object(create_mallfloor3_2015(5968, 688), 3);
+    add_background_object(create_mallscalecolumn1_2013(6048, 896), 3);
+    add_background_object(create_mallscalecolumn1_2013(6048, 864), 3);
+    add_background_object(create_mallscalecolumn1_2013(6048, 832), 3);
+    add_background_object(create_mallscalecolumn1_2013(6048, 928), 3);
+    add_background_object(create_mallscalecolumn1_2013(6048, 800), 3);
+    add_background_object(create_mallscalecolumn1_2013(6048, 768), 3);
+    add_background_object(create_mallscalecolumn1_2013(6048, 736), 3);
+    add_background_object(create_mallscalecolumn2_2014(6048, 736), 3);
+    add_background_object(create_mallfloor6_2045(5488, 688), 3);
+    add_background_object(create_gachaponbase_1974(5872, 800), 3);
+    add_background_object(create_mallfloor8_2053(5744, 688), 3);
+    add_background_object(create_mallfloor8_2053(5744, 712), 3);
+    add_background_object(create_mallfloor8_2053(5904, 688), 3);
+    add_background_object(create_mallfloor8_2053(5904, 712), 3);
+    add_background_object(create_mallfloor8_2053(6096, 688), 3);
+    add_background_object(create_mallfloor8_2053(6096, 712), 3);
+    add_background_object(create_mallfloor8_2053(5936, 712), 3);
+    add_background_object(create_mallfloor8_2053(5936, 688), 3);
+    add_background_object(create_mallfloor6_2045(5600, 688), 3);
+    add_background_object(create_mallfountain1_2035(5104, 544), 3);
+    add_background_object(create_mallfloor6_2045(5216, 640), 3);
+    add_background_object(create_mallfloor6_2045(5216, 688), 3);
+    add_background_object(create_mallfloor6_2045(5216, 736), 3);
+    add_background_object(create_mallfloor6_2045(5216, 784), 3);
+    add_background_object(create_mallfloor6_2045(5216, 832), 3);
+    add_background_object(create_mallfloor6_2045(5216, 880), 3);
+    add_background_object(create_mallfloor6_2045(5216, 928), 3);
+    add_background_object(create_mallfloor6_2045(5216, 976), 3);
+    add_background_object(create_mallfloor6_2045(5488, 960), 3);
+    add_background_object(create_hamstertunnel1_2048(5752, 640), 3);
+    add_background_object(create_hamstertunnel9_2027(5808, 632), 3);
+    add_background_object(create_hamstertunnel9_2027(5872, 632), 3);
+    add_background_object(create_hamstertunnel1_2048(6072, 640), 3);
+    add_background_object(create_hamstertunnel9_2027(5936, 632), 3);
+    add_background_object(create_hamstertunnel9_2027(6000, 632), 3);
+    add_background_object(create_hamstertunnel3_2049(5744, 624), 3);
+    add_background_object(create_hamstertunnel3_2049(6064, 624), 3);
+    add_background_object(create_edgeoverlay2_2050(5808, 638), 3);
+    add_background_object(create_edgeoverlay2_2050(5872, 638), 3);
+    add_background_object(create_edgeoverlay2_2050(5936, 638), 3);
+    add_background_object(create_edgeoverlay2_2050(6000, 638), 3);
+    add_background_object(create_restroomback_2055(4944, 1112), 3);
+    add_background_object(create_restroomback_2055(5088, 1112), 3);
+    add_background_object(create_restroomback_2055(2208, 992), 3);
+    add_background_object(create_redcarpet_2044(2048, 1056), 3);
+    add_background_object(create_restroomback_2055(2080, 992), 3);
+    add_background_object(create_restroomback_2055(1056, 1184), 3);
+    add_background_object(create_mallfloor1_2016(4096, 192), 3);
+    add_background_object(create_mallfloor6_2045(4112, 448), 3);
+    add_background_object(create_mallfloor6_2045(4112, 496), 3);
+    add_background_object(create_mallfloor6_2045(4112, 544), 3);
+    add_background_object(create_mallfloor6_2045(4112, 592), 3);
+    add_background_object(create_mallfloor6_2045(4112, 736), 3);
+    add_background_object(create_mallfloor6_2045(4000, 736), 3);
+    add_background_object(create_mallfloor6_2045(4096, 192), 3);
+    add_background_object(create_mallfloor6_2045(4208, 192), 3);
+    add_background_object(create_mallfloor6_2045(4208, 240), 3);
+    add_background_object(create_mallfloor6_2045(4096, 240), 3);
+    add_background_object(create_mallscalecolumn2_2014(4112, 288), 3);
+    add_background_object(create_birchtree_1970(4112, 48), 3);
+    add_background_object(create_fnstonetreebase_2023(4128, 176), 3);
+    add_background_object(create_fngianttv_2024(3152, 496), 3);
+    add_background_object(create_velvetrope_2056(3128, 560), 3);
+    add_background_object(create_velvetrope_2056(3184, 560), 3);
+    add_background_object(create_velvetrope_2056(3240, 560), 3);
+    add_background_object(create_mallfloor3_2015(6384, 1248), 3);
+    add_background_object(create_mallfloor3_2015(6256, 1248), 3);
+    add_background_object(create_floor34_1781(6464, 938), 3);
+    add_background_object(create_floor19_1821(6128, 688), 3);
+    add_background_object(create_floor22_1822(6352, 904), 3);
+    add_background_object(create_floor30_1831(6496, 840), 3);
+    add_background_object(create_floor25_1778(6488, 712), 3);
+    add_background_object(create_mallfloor1_2016(6128, 1152), 3);
+    add_background_object(create_mallfloor1_2016(6256, 1152), 3);
+    add_background_object(create_mallfloor1_2016(6384, 1152), 3);
+    add_background_object(create_parasolbase_2031(6440, 1088), 3);
+    add_background_object(create_parasolbase2_2032(6416, 1120), 3);
+    add_background_object(create_mallfloor3_2015(6512, 1248), 3);
+    add_background_object(create_mallfloor1_2016(6512, 1152), 3);
+    add_background_object(create_parasolbase_2031(6568, 1088), 3);
+    add_background_object(create_parasolbase2_2032(6544, 1120), 3);
+    add_background_object(create_parasolbase_2031(6312, 1088), 3);
+    add_background_object(create_parasolbase2_2032(6288, 1120), 3);
+    add_background_object(create_mallfloor6_2045(6112, 1008), 3);
+    add_background_object(create_mallfloor6_2045(6112, 1056), 3);
+    add_background_object(create_mallfloor3_2015(6000, 1152), 3);
+    add_background_object(create_mallfloor6_2045(5856, 1056), 3);
+    add_background_object(create_mallfloor6_2045(5856, 1104), 3);
+    add_background_object(create_birchtree_1970(6144, 1008), 3);
+    add_background_object(create_fnstonetreebase_2023(6160, 1136), 3);
+    add_background_object(create_discoballbase_2033(4936, 104), 3);
+    add_background_object(create_mallfloor3_2015(4912, 184), 3);
+    add_background_object(create_floor19_1821(5040, 184), 3);
+    add_background_object(create_floor22_1822(5120, 256), 3);
+    add_background_object(create_mallfloor3_2015(5256, 288), 3);
+    add_background_object(create_mallfloor3_2015(6640, 1248), 3);
+    add_background_object(create_mallfloor1_2016(6640, 1152), 3);
+    add_background_object(create_mallfloor3_2015(6768, 1248), 3);
+    add_background_object(create_mallfloor1_2016(6768, 1152), 3);
+    add_background_object(create_escalatorback2_2037(6856, 1056), 3);
+    add_background_object(create_escalatorback2_2037(6824, 1088), 3);
+    add_background_object(create_escalatorback1_2036(6792, 1120), 3);
+    add_background_object(create_mallfloor3_2015(6896, 1248), 3);
+    add_background_object(create_mallfloor1_2016(6896, 1152), 3);
+    add_background_object(create_escalatorback2_2037(7048, 864), 3);
+    add_background_object(create_escalatorback2_2037(6888, 1024), 3);
+    add_background_object(create_escalatorback3_2039(7080, 840), 3);
+    add_background_object(create_mallfloor3_2015(7168, 864), 3);
+    add_background_object(create_mallfloor4_2022(7096, 864), 3);
+    add_background_object(create_mallfloor3_2015(7024, 1248), 3);
+    add_background_object(create_mallfloor1_2016(7024, 1152), 3);
+    add_background_object(create_mallfloor3_2015(7152, 1248), 3);
+    add_background_object(create_mallfloor1_2016(7152, 1152), 3);
+    add_background_object(create_mallfloor1_2016(7152, 1056), 3);
+    add_background_object(create_escalatorback2_2037(7016, 896), 3);
+    add_background_object(create_escalatorback2_2037(6920, 992), 3);
+    add_background_object(create_escalatorback2_2037(6952, 960), 3);
+    add_background_object(create_escalatorback2_2037(6984, 928), 3);
+    add_background_object(create_mallfloor1_2016(7152, 960), 3);
+    add_background_object(create_mallfloor3_2015(7152, 912), 3);
+    add_background_object(create_mallscalecolumn1_2013(7072, 1120), 3);
+    add_background_object(create_mallscalecolumn1_2013(7072, 1088), 3);
+    add_background_object(create_mallscalecolumn1_2013(7072, 1056), 3);
+    add_background_object(create_mallscalecolumn1_2013(7072, 1024), 3);
+    add_background_object(create_mallscalecolumn1_2013(7072, 992), 3);
+    add_background_object(create_mallscalecolumn1_2013(7072, 960), 3);
+    add_background_object(create_mallfloor6_2045(7152, 912), 3);
+    add_background_object(create_mallfloor6_2045(7152, 960), 3);
+    add_background_object(create_mallfloor6_2045(7152, 1008), 3);
+    add_background_object(create_mallfloor6_2045(7152, 1056), 3);
+    add_background_object(create_mallfloor6_2045(7152, 1104), 3);
+    add_background_object(create_mallfloor1_2016(7280, 912), 3);
+    add_background_object(create_mallfloor1_2016(7280, 1008), 3);
+    add_background_object(create_mallfloor1_2016(7280, 1104), 3);
+    add_background_object(create_mallfloor1_2016(7280, 1200), 3);
+    add_background_object(create_hamstertunnel8_2030(7096, 1024), 3);
+    add_background_object(create_hamstertunnel9_2027(7024, 1096), 3);
+    add_background_object(create_hamstertunnel1_2048(7104, 1104), 3);
+    add_background_object(create_edgeoverlay2_2050(7024, 1102), 3);
+    add_background_object(create_edgeoverlay3_2051(7102, 1024), 3);
+    add_background_object(create_discoballbase_2033(5280, 208), 3);
+    add_background_object(create_mallfloor6_2045(5256, 288), 3);
+    add_background_object(create_mallfloor6_2045(5368, 288), 3);
+    add_background_object(create_ferriswheelbase_1788(5520, 432), 3);
+    add_background_object(create_ferriswheelbase2_1768(5536, 592), 3);
+    add_background_object(create_mallfloor3_2015(6384, 544), 3);
+    add_background_object(create_mallfloor1_2016(6512, 496), 3);
+    add_background_object(create_mallfloor3_2015(6256, 544), 3);
+    add_background_object(create_redcarpet_2044(5744, 960), 3);
+    add_background_object(create_redcarpet_2044(5872, 960), 3);
+    add_background_object(create_redcarpet_2044(6000, 960), 3);
+    add_background_object(create_mallfloor6_2045(6112, 960), 3);
+    add_background_object(create_mallfloor6_2045(5744, 960), 3);
+    add_background_object(create_fnstonetreebase_2023(6288, 528), 3);
+    add_background_object(create_mallfloor6_2045(6512, 496), 3);
+    add_background_object(create_mallfloor6_2045(6256, 544), 3);
+    add_background_object(create_mallfloor6_2045(4912, 184), 3);
+    add_background_object(create_mallfloor6_2045(5024, 184), 3);
+    add_background_object(create_mallfloor3_2015(6640, 544), 3);
+    add_background_object(create_mallfloor1_2016(6768, 496), 3);
+    add_background_object(create_mallfloor3_2015(6768, -32), 3);
+    add_background_object(create_mallfloor1_2016(6896, -32), 3);
+    add_background_object(create_mallfloor3_2015(6896, 544), 3);
+    add_background_object(create_mallfloor1_2016(7024, 496), 3);
+    add_background_object(create_mallfloor1_2016(7024, 16), 3);
+    add_background_object(create_mallfloor3_2015(7024, -32), 3);
+    add_background_object(create_mallfloor1_2016(7152, 64), 3);
+    add_background_object(create_mallfloor1_2016(7152, -32), 3);
+    add_background_object(create_mallfloor3_2015(7296, 864), 3);
+    add_background_object(create_mallfloor1_2016(7280, 112), 3);
+    add_background_object(create_mallfloor1_2016(7280, 16), 3);
+    add_background_object(create_mallfloor3_2015(7280, -32), 3);
+    add_background_object(create_mallfloor1_2016(7408, 448), 3);
+    add_background_object(create_mallfloor1_2016(7408, 352), 3);
+    add_background_object(create_mallfloor1_2016(7408, 256), 3);
+    add_background_object(create_mallfloor1_2016(7408, 160), 3);
+    add_background_object(create_mallfloor1_2016(7408, 64), 3);
+    add_background_object(create_mallfloor1_2016(7408, -32), 3);
+    add_background_object(create_mallfloor3_2015(7424, 864), 3);
+    add_background_object(create_mallfloor1_2016(7024, 592), 3);
+    add_background_object(create_mallfloor1_2016(7152, 544), 3);
+    add_background_object(create_mallfloor1_2016(7408, 544), 3);
+    add_background_object(create_mallscalecolumn1_2013(7072, 768), 3);
+    add_background_object(create_mallscalecolumn1_2013(7072, 736), 3);
+    add_background_object(create_mallscalecolumn1_2013(7072, 704), 3);
+    add_background_object(create_mallscalecolumn2_2014(7072, 688), 3);
+    add_background_object(create_mosaicwall1_2011(7232, 704), 3);
+    add_background_object(create_mosaicwall1_2011(7360, 704), 3);
+    add_background_object(create_mallfloor3_2015(7552, 864), 3);
+    add_background_object(create_mallfloor3_2015(7536, 592), 3);
+    add_background_object(create_mallfloor1_2016(7536, 496), 3);
+    add_background_object(create_mallfloor1_2016(7536, 400), 3);
+    add_background_object(create_mallfloor1_2016(7536, 304), 3);
+    add_background_object(create_mallfloor1_2016(7536, 208), 3);
+    add_background_object(create_mallfloor1_2016(7536, 112), 3);
+    add_background_object(create_mallfloor1_2016(7536, 16), 3);
+    add_background_object(create_mallfloor3_2015(7536, -32), 3);
+    add_background_object(create_mallfloor1_2016(7664, 448), 3);
+    add_background_object(create_mallfloor1_2016(7664, 352), 3);
+    add_background_object(create_mallfloor1_2016(7664, 256), 3);
+    add_background_object(create_mallfloor1_2016(7664, 160), 3);
+    add_background_object(create_mallfloor1_2016(7664, 64), 3);
+    add_background_object(create_mallfloor1_2016(7664, -32), 3);
+    add_background_object(create_mallfloor1_2016(7664, 544), 3);
+    add_background_object(create_mosaicwall1_2011(7488, 704), 3);
+    add_background_object(create_mallfloor3_2015(7792, 864), 3);
+    add_background_object(create_mallfloor8_2053(4440, 448), 3);
+    add_background_object(create_mallfloor8_2053(4408, 448), 3);
+    add_background_object(create_mallfloor8_2053(4376, 448), 3);
+    add_background_object(create_mallfloor8_2053(4440, 472), 3);
+    add_background_object(create_mallfloor8_2053(4408, 472), 3);
+    add_background_object(create_mallfloor8_2053(4376, 472), 3);
+    add_background_object(create_mallfloor8_2053(4976, 256), 3);
+    add_background_object(create_mallfloor8_2053(4944, 256), 3);
+    add_background_object(create_mallfloor8_2053(4912, 256), 3);
+    add_background_object(create_mallfloor8_2053(4896, 232), 3);
+    add_background_object(create_mallfloor8_2053(4928, 232), 3);
+    add_background_object(create_mallfloor8_2053(4960, 232), 3);
+    add_background_object(create_mallfloor8_2053(4992, 232), 3);
+    add_background_object(create_mallfloor8_2053(4472, 472), 3);
+    add_background_object(create_mallfloor8_2053(4504, 472), 3);
+    add_background_object(create_mallfloor8_2053(4536, 472), 3);
+    add_background_object(create_mallfloor8_2053(4568, 472), 3);
+    add_background_object(create_parasolbase_2031(6696, 1088), 3);
+    add_background_object(create_parasolbase2_2032(6672, 1120), 3);
+    add_background_object(create_parasolbase_2031(6696, 1016), 3);
+    add_background_object(create_mallfloor3_2015(7536, 1056), 3);
+    add_background_object(create_mallfloor1_2016(7408, 1056), 3);
+    add_background_object(create_mallfloor1_2016(7408, 1152), 3);
+    add_background_object(create_mallfloor3_2015(7408, 1248), 3);
+    add_background_object(create_mallfloor1_2016(7536, 1104), 3);
+    add_background_object(create_mallfloor1_2016(7536, 1200), 3);
+    add_background_object(create_mallfloor3_2015(7792, 1056), 3);
+    add_background_object(create_mallfloor1_2016(7664, 1056), 3);
+    add_background_object(create_mallfloor1_2016(7664, 1152), 3);
+    add_background_object(create_mallfloor3_2015(7664, 1248), 3);
+    add_background_object(create_mallfloor1_2016(7792, 1104), 3);
+    add_background_object(create_mallfloor1_2016(7792, 1200), 3);
+    add_background_object(create_mallfloor6_2045(7136, 640), 3);
+    add_background_object(create_mallfloor8_2053(7680, 864), 3);
+    add_background_object(create_mallfloor8_2053(7680, 888), 3);
+    add_background_object(create_mallfloor8_2053(7760, 888), 3);
+    add_background_object(create_mallfloor8_2053(7760, 864), 3);
+    add_background_object(create_fnladder_1786(7716, 864), 3);
+    add_background_object(create_fnladder_1786(7716, 896), 3);
+    add_background_object(create_fnladder_1786(7716, 928), 3);
+    add_background_object(create_fnladder_1786(7716, 960), 3);
+    add_background_object(create_fnladder_1786(7716, 992), 3);
+    add_background_object(create_mallscalecolumn1_2013(7696, 768), 3);
+    add_background_object(create_mallscalecolumn1_2013(7696, 736), 3);
+    add_background_object(create_mallscalecolumn1_2013(7696, 704), 3);
+    add_background_object(create_mallscalecolumn1_2013(7696, 672), 3);
+    add_background_object(create_mallscalecolumn1_2013(7696, 640), 3);
+    add_background_object(create_mallscalecolumn2_2014(7696, 640), 3);
+    add_background_object(create_mosaicwall1_2011(7920, 896), 3);
+    add_background_object(create_mosaicwall1_2011(8048, 896), 3);
+    add_background_object(create_mallfloor3_2015(7920, 864), 3);
+    add_background_object(create_mallfloor3_2015(8048, 1056), 3);
+    add_background_object(create_mallfloor1_2016(7920, 1056), 3);
+    add_background_object(create_mallfloor1_2016(7920, 1152), 3);
+    add_background_object(create_mallfloor3_2015(7920, 1248), 3);
+    add_background_object(create_mallfloor1_2016(8048, 1104), 3);
+    add_background_object(create_mallfloor1_2016(8048, 1200), 3);
+    add_background_object(create_mallfloor6_2045(7392, 960), 3);
+    add_background_object(create_mallfloor6_2045(7392, 912), 3);
+    add_background_object(create_mallfloor6_2045(7392, 1008), 3);
+    add_background_object(create_restroomback_2055(7808, 992), 3);
+    add_background_object(create_restroomback_2055(7968, 992), 3);
+    add_background_object(create_fnstonetreebase_2023(7880, 1040), 3);
+    add_background_object(create_mallfloor3_2015(8048, 864), 3);
+    add_background_object(create_mallfloor3_2015(8176, 864), 3);
+    add_background_object(create_mosaicwall1_2011(8000, 704), 3);
+    add_background_object(create_mallfloor1_2016(8048, 768), 3);
+    add_background_object(create_mallfloor1_2016(8048, 672), 3);
+    add_background_object(create_mallfloor3_2015(7792, 592), 3);
+    add_background_object(create_mallfloor1_2016(7792, 496), 3);
+    add_background_object(create_mallfloor1_2016(7792, 400), 3);
+    add_background_object(create_mallfloor1_2016(7792, 304), 3);
+    add_background_object(create_mallfloor1_2016(7792, 208), 3);
+    add_background_object(create_mallfloor1_2016(7792, 112), 3);
+    add_background_object(create_mallfloor1_2016(7792, 16), 3);
+    add_background_object(create_mallfloor3_2015(7792, -32), 3);
+    add_background_object(create_mallfloor1_2016(7920, 448), 3);
+    add_background_object(create_mallfloor1_2016(7920, 352), 3);
+    add_background_object(create_mallfloor1_2016(7920, 256), 3);
+    add_background_object(create_mallfloor1_2016(7920, 160), 3);
+    add_background_object(create_mallfloor1_2016(7920, 64), 3);
+    add_background_object(create_mallfloor1_2016(7920, -32), 3);
+    add_background_object(create_mallfloor1_2016(7920, 544), 3);
+    add_background_object(create_mallfloor1_2016(8048, 480), 3);
+    add_background_object(create_mallfloor1_2016(8048, 384), 3);
+    add_background_object(create_mallfloor1_2016(8048, 288), 3);
+    add_background_object(create_mallfloor1_2016(8048, 192), 3);
+    add_background_object(create_mallfloor1_2016(8048, 96), 3);
+    add_background_object(create_mallfloor1_2016(8048, 0), 3);
+    add_background_object(create_mallfloor1_2016(8176, 528), 3);
+    add_background_object(create_mallfloor1_2016(8176, 336), 3);
+    add_background_object(create_mallfloor1_2016(8176, 240), 3);
+    add_background_object(create_mallfloor1_2016(8176, 144), 3);
+    add_background_object(create_mallfloor1_2016(8176, 48), 3);
+    add_background_object(create_mallfloor1_2016(8176, -48), 3);
+    add_background_object(create_mallfloor1_2016(8176, 432), 3);
+    add_background_object(create_mallfloor1_2016(8048, 576), 3);
+    add_background_object(create_mallfloor6_2045(7792, 864), 3);
+    add_background_object(create_mallfloor6_2045(7664, 864), 3);
+    add_background_object(create_mallfloor6_2045(8048, 672), 3);
+    add_background_object(create_mallfloor6_2045(8048, 624), 3);
+    add_background_object(create_mallfloor6_2045(8048, 576), 3);
+    add_background_object(create_mallfloor6_2045(8032, 592), 3);
+    add_background_object(create_mallfloor6_2045(8032, 544), 3);
+    add_background_object(create_mallfloor6_2045(8048, 528), 3);
+    add_background_object(create_mallfloor6_2045(8048, 720), 3);
+    add_background_object(create_mallfloor6_2045(8048, 768), 3);
+    add_background_object(create_mallfloor6_2045(8048, 816), 3);
+    add_background_object(create_mallfloor6_2045(8160, 720), 3);
+    add_background_object(create_mallfloor6_2045(8160, 768), 3);
+    add_background_object(create_mallfloor6_2045(8160, 816), 3);
+    add_background_object(create_mallstorebase_2057(7328, 784), 3);
+    add_background_object(create_mallstorebase_2057(7456, 976), 3);
+    add_background_object(create_mallstorebase2_2058(7368, 816), 3);
+    add_background_object(create_mallstorebase3_2059(7864, 824), 3);
+    add_background_object(create_mallstorebase_2057(7856, 784), 3);
+    add_background_object(create_edgeoverlay_1929(6400, 520), 3);
+    add_background_object(create_edgeoverlay_1929(7792, 840), 3);
+    add_background_object(create_fnstonetreebase_2023(7216, 848), 3);
+    add_background_object(create_fntreeshadow_2034(7184, 720), 3);
+    add_background_object(create_birchtree_1970(7200, 720), 3);
+    add_background_object(create_fntreeshadow_2034(7848, 912), 3);
+    add_background_object(create_birchtree_1970(7864, 912), 3);
+    add_background_object(create_mosaicwall2_2012(7680, 704), 3);
+    add_background_object(create_mosaicwall2_2012(7776, 704), 3);
+    add_background_object(create_mallstorebase_2057(8080, 976), 3);
+    add_background_object(create_mallfloor3_2015(8304, 1056), 3);
+    add_background_object(create_mallfloor1_2016(8176, 1056), 3);
+    add_background_object(create_mallfloor1_2016(8176, 1152), 3);
+    add_background_object(create_mallfloor3_2015(8176, 1248), 3);
+    add_background_object(create_mallfloor1_2016(8304, 1104), 3);
+    add_background_object(create_mallfloor1_2016(8304, 1200), 3);
+    add_background_object(create_mallfloor3_2015(8176, 624), 3);
+    add_background_object(create_mallfloor1_2016(8432, 1152), 3);
+    add_background_object(create_mallfloor3_2015(8432, 1248), 3);
+    add_background_object(create_mallfloor3_2015(8560, 1152), 3);
+    add_background_object(create_mallfloor1_2016(8560, 1200), 3);
+    add_background_object(create_mallfloor6_2045(8416, 1056), 3);
+    add_background_object(create_mallfloor6_2045(8416, 1104), 3);
+    add_background_object(create_ferriswheelbase2_1768(8216, 704), 3);
+    add_background_object(create_ferriswheelbase_1788(8200, 696), 3);
+    add_background_object(create_ferriswheelbase2_1768(9120, 704), 3);
+    add_background_object(create_ferriswheelbase_1788(9104, 696), 3);
+    add_background_object(create_fncable_2047(8232, 720), 3);
+    add_background_object(create_fncable_2047(8296, 720), 3);
+    add_background_object(create_fncable_2047(8360, 720), 3);
+    add_background_object(create_fncable_2047(8424, 720), 3);
+    add_background_object(create_fncable_2047(8488, 720), 3);
+    add_background_object(create_fncable_2047(8552, 720), 3);
+    add_background_object(create_fncable_2047(8808, 720), 3);
+    add_background_object(create_fncable_2047(9064, 720), 3);
+    add_background_object(create_stopperback_2052(8224, 720), 3);
+    add_background_object(create_fncable_2047(8872, 720), 3);
+    add_background_object(create_ferriswheelbase2_1768(9120, 768), 3);
+    add_background_object(create_ferriswheelbase2_1768(8216, 768), 3);
+    add_background_object(create_mallfloor3_2015(8304, 864), 3);
+    add_background_object(create_mallscalecolumn1_2013(8288, 672), 3);
+    add_background_object(create_mallscalecolumn2_2014(8288, 672), 3);
+    add_background_object(create_mallfloor6_2045(8416, 864), 3);
+    add_background_object(create_mallfloor1_2016(8688, 1152), 3);
+    add_background_object(create_mallfloor3_2015(8688, 1248), 3);
+    add_background_object(create_mallfloor3_2015(8816, 1056), 3);
+    add_background_object(create_mallfloor1_2016(8816, 1104), 3);
+    add_background_object(create_mallfloor1_2016(8816, 1200), 3);
+    add_background_object(create_mallfloor6_2045(8816, 1056), 3);
+    add_background_object(create_mallfloor6_2045(8816, 1104), 3);
+    add_background_object(create_mallfloor3_2015(8816, 864), 3);
+    add_background_object(create_fncable_2047(8616, 720), 3);
+    add_background_object(create_mallfloor1_2016(8944, 1152), 3);
+    add_background_object(create_mallfloor3_2015(8944, 1248), 3);
+    add_background_object(create_mallfloor1_2016(8944, 1056), 3);
+    add_background_object(create_mallfloor1_2016(8944, 960), 3);
+    add_background_object(create_mallfloor1_2016(8944, 864), 3);
+    add_background_object(create_mallfloor6_2045(8944, 1008), 3);
+    add_background_object(create_mallfloor6_2045(8944, 960), 3);
+    add_background_object(create_mallfloor6_2045(8944, 912), 3);
+    add_background_object(create_fncable_2047(8680, 720), 3);
+    add_background_object(create_fncable_2047(8744, 720), 3);
+    add_background_object(create_mallfloor6_2045(8816, 864), 3);
+    add_background_object(create_mallfloor3_2015(8688, 624), 3);
+    add_background_object(create_mallfloor3_2015(8560, 624), 3);
+    add_background_object(create_mallfloor3_2015(8432, 624), 3);
+    add_background_object(create_mallfloor3_2015(9072, 864), 3);
+    add_background_object(create_mallfloor1_2016(9072, 1200), 3);
+    add_background_object(create_mallfloor1_2016(9072, 1104), 3);
+    add_background_object(create_mallfloor1_2016(9072, 1008), 3);
+    add_background_object(create_mallfloor1_2016(9072, 912), 3);
+    add_background_object(create_fncable_2047(8936, 720), 3);
+    add_background_object(create_fncable_2047(9000, 720), 3);
+    add_background_object(create_mallfloor3_2015(8816, 624), 3);
+    add_background_object(create_mallfloor6_2045(8928, 624), 3);
+    add_background_object(create_mallscalecolumn1_2013(8840, 1024), 3);
+    add_background_object(create_mallscalecolumn1_2013(8840, 992), 3);
+    add_background_object(create_mallscalecolumn1_2013(8840, 960), 3);
+    add_background_object(create_mallscalecolumn1_2013(8840, 928), 3);
+    add_background_object(create_mallscalecolumn2_2014(8840, 912), 3);
+    add_background_object(create_mallscalecolumn2_2014(8288, 912), 3);
+    add_background_object(create_mallfloor3_2015(9200, 1248), 3);
+    add_background_object(create_mallfloor3_2015(9328, 1248), 3);
+    add_background_object(create_mallfloor3_2015(8304, 624), 3);
+    add_background_object(create_ferriswheelbase2_1768(8352, 464), 3);
+    add_background_object(create_ferriswheelbase_1788(8336, 456), 3);
+    add_background_object(create_fncable_2047(8368, 480), 3);
+    add_background_object(create_fncable_2047(8432, 480), 3);
+    add_background_object(create_fncable_2047(8496, 480), 3);
+    add_background_object(create_fncable_2047(8560, 480), 3);
+    add_background_object(create_fncable_2047(8624, 480), 3);
+    add_background_object(create_fncable_2047(8688, 480), 3);
+    add_background_object(create_stopperback_2052(8360, 480), 3);
+    add_background_object(create_ferriswheelbase2_1768(8352, 528), 3);
+    add_background_object(create_fncable_2047(8752, 480), 3);
+    add_background_object(create_fncable_2047(8816, 480), 3);
+    add_background_object(create_fncable_2047(8880, 480), 3);
+    add_background_object(create_fncable_2047(8944, 480), 3);
+    add_background_object(create_ferriswheelbase2_1768(9120, 512), 3);
+    add_background_object(create_ferriswheelbase2_1768(9120, 576), 3);
+    add_background_object(create_ferriswheelbase2_1768(9120, 464), 3);
+    add_background_object(create_ferriswheelbase_1788(9104, 456), 3);
+    add_background_object(create_fncable_2047(9064, 480), 3);
+    add_background_object(create_fncable_2047(9000, 480), 3);
+    add_background_object(create_mallfloor3_2015(9456, 1248), 3);
+    add_background_object(create_mallfloor3_2015(9584, 1248), 3);
+    add_background_object(create_mallfloor3_2015(9712, 1248), 3);
+    add_background_object(create_mallfloor3_2015(9840, 1248), 3);
+    add_background_object(create_gachaponbase_1974(7000, 336), 3);
+    add_background_object(create_floor19_1821(9296, 936), 3);
+    add_background_object(create_floor22_1822(9424, 1056), 3);
+    add_background_object(create_floor30_1831(9560, 992), 3);
+    add_background_object(create_floor25_1778(9552, 864), 3);
+    add_background_object(create_dragonslope1_1826(9376, 1008), 3);
+    add_background_object(create_floor34_1781(9520, 864), 3);
+    add_background_object(create_floor34_1781(9488, 864), 3);
+    add_background_object(create_floor34_1781(9456, 864), 3);
+    add_background_object(create_mallfloor6_2045(9184, 1200), 3);
+    add_background_object(create_mallfloor6_2045(9184, 1152), 3);
+    add_background_object(create_mallfloor6_2045(9184, 1104), 3);
+    add_background_object(create_mallfloor6_2045(9184, 1056), 3);
+    add_background_object(create_mallfloor6_2045(9184, 1008), 3);
+    add_background_object(create_mallfloor6_2045(9184, 960), 3);
+    add_background_object(create_mallfloor6_2045(9184, 912), 3);
+    add_background_object(create_fngianttv_2024(8560, 1056), 3);
+    add_background_object(create_velvetrope_2056(8536, 1120), 3);
+    add_background_object(create_velvetrope_2056(8592, 1120), 3);
+    add_background_object(create_velvetrope_2056(8648, 1120), 3);
+    add_background_object(create_floor25_1778(9960, 1032), 3);
+    add_background_object(create_mallfloor3_2015(9968, 1248), 3);
+    add_background_object(create_floor26_1777(9824, 1032), 3);
+    add_background_object(create_mallfloor3_2015(10096, 1248), 3);
+    add_background_object(create_floor30_1831(10224, 1152), 3);
+    add_background_object(create_mallfloor3_2015(10224, 1248), 3);
+    add_background_object(create_floor26_1777(10312, 1024), 3);
+    add_background_object(create_mallfloor3_2015(9200, 864), 3);
+    add_background_object(create_mallfloor3_2015(9328, 864), 3);
+    add_background_object(create_mallfloor6_2045(9440, 864), 3);
+    add_background_object(create_mallscalecolumn1_2013(9376, 1216), 3);
+    add_background_object(create_mallscalecolumn1_2013(9376, 1184), 3);
+    add_background_object(create_mallscalecolumn1_2013(9376, 1152), 3);
+    add_background_object(create_mallscalecolumn1_2013(9376, 1120), 3);
+    add_background_object(create_mallscalecolumn2_2014(9376, 912), 3);
+    add_background_object(create_mallstorebase3_2059(7960, 824), 3);
+    add_background_object(create_mallstorebase3_2059(7912, 824), 3);
+    add_background_object(create_mallstorebase4_2060(7472, 992), 3);
+    add_background_object(create_mallfloor3_2015(10976, 576), 3);
+    add_background_object(create_mallfloor3_2015(11104, 576), 3);
+    add_background_object(create_mallfloor3_2015(11232, 576), 3);
+    add_background_object(create_mallfloor3_2015(11360, 576), 3);
+    add_background_object(create_mallfloor3_2015(11488, 576), 3);
+    add_background_object(create_mallfloor3_2015(11616, 576), 3);
+    add_background_object(create_mallfloor3_2015(10352, 1248), 3);
+    add_background_object(create_mallfloor3_2015(10480, 1248), 3);
+    add_background_object(create_mallfloor3_2015(10608, 1248), 3);
+    add_background_object(create_mallfloor3_2015(10736, 1248), 3);
+    add_background_object(create_mallfloor3_2015(10864, 1248), 3);
+    add_background_object(create_mallfloor3_2015(10992, 1248), 3);
+    add_background_object(create_mallfloor3_2015(11120, 1248), 3);
+    add_background_object(create_mallfloor3_2015(11248, 1248), 3);
+    add_background_object(create_mallfloor3_2015(11376, 1248), 3);
+    add_background_object(create_mallfloor3_2015(11504, 1248), 3);
+    add_background_object(create_mallfloor6_2045(8288, 576), 3);
+    add_background_object(create_mallfloor6_2045(8288, 528), 3);
+    add_background_object(create_mallfloor6_2045(8288, 480), 3);
+    add_background_object(create_mallfloor6_2045(8288, 432), 3);
+    add_background_object(create_ferriswheelbase2_1768(5920, 448), 3);
+    add_background_object(create_ferriswheelbase2_1768(5920, 384), 3);
+    add_background_object(create_ferriswheelbase_1788(5904, 352), 3);
+    add_background_object(create_ferriswheelbase2_1768(5920, 512), 3);
+    add_background_object(create_mallscalecolumn1_2013(11032, 640), 3);
+    add_background_object(create_mallscalecolumn1_2013(11032, 672), 3);
+    add_background_object(create_mallscalecolumn1_2013(11032, 704), 3);
+    add_background_object(create_mallscalecolumn1_2013(11032, 736), 3);
+    add_background_object(create_mallscalecolumn1_2013(11032, 768), 3);
+    add_background_object(create_mallscalecolumn1_2013(11032, 800), 3);
+    add_background_object(create_mallscalecolumn1_2013(11032, 832), 3);
+    add_background_object(create_mallscalecolumn1_2013(11032, 864), 3);
+    add_background_object(create_mallscalecolumn1_2013(11032, 896), 3);
+    add_background_object(create_mallscalecolumn1_2013(11032, 928), 3);
+    add_background_object(create_mallscalecolumn1_2013(11032, 960), 3);
+    add_background_object(create_mallscalecolumn1_2013(11032, 992), 3);
+    add_background_object(create_mallscalecolumn1_2013(11032, 1024), 3);
+    add_background_object(create_mallfloor1_2016(10480, 1152), 3);
+    add_background_object(create_mallfloor1_2016(10480, 1056), 3);
+    add_background_object(create_mallscalecolumn2_2014(11032, 624), 3);
+    add_background_object(create_mallfloor6_2045(10480, 1056), 3);
+    add_background_object(create_mallfloor6_2045(10480, 1104), 3);
+    add_background_object(create_mallfloor6_2045(10480, 1152), 3);
+    add_background_object(create_mallfloor6_2045(10480, 1200), 3);
+    add_background_object(create_mallfloor1_2016(10992, 1152), 3);
+    add_background_object(create_mallfloor1_2016(11120, 1056), 3);
+    add_background_object(create_mallfloor1_2016(11120, 1152), 3);
+    add_background_object(create_mallfloor1_2016(11248, 1056), 3);
+    add_background_object(create_mallfloor1_2016(11248, 1152), 3);
+    add_background_object(create_mallfloor1_2016(11376, 1056), 3);
+    add_background_object(create_mallfloor1_2016(11376, 1152), 3);
+    add_background_object(create_mallfloor1_2016(11504, 1056), 3);
+    add_background_object(create_mallfloor1_2016(11504, 1152), 3);
+    add_background_object(create_mallfloor1_2016(11632, 1056), 3);
+    add_background_object(create_mallscalecolumn1_2013(11224, 736), 3);
+    add_background_object(create_mallscalecolumn1_2013(11224, 768), 3);
+    add_background_object(create_mallscalecolumn1_2013(11224, 800), 3);
+    add_background_object(create_mallscalecolumn1_2013(11224, 832), 3);
+    add_background_object(create_mallscalecolumn1_2013(11224, 864), 3);
+    add_background_object(create_mallscalecolumn1_2013(11224, 896), 3);
+    add_background_object(create_mallscalecolumn1_2013(11224, 960), 3);
+    add_background_object(create_mallscalecolumn1_2013(11224, 992), 3);
+    add_background_object(create_mallscalecolumn1_2013(11224, 1024), 3);
+    add_background_object(create_mallscalecolumn1_2013(11672, 640), 3);
+    add_background_object(create_mallscalecolumn1_2013(11672, 672), 3);
+    add_background_object(create_mallscalecolumn1_2013(11672, 704), 3);
+    add_background_object(create_mallscalecolumn2_2014(11672, 624), 3);
+    add_background_object(create_mallscalecolumn1_2013(11480, 640), 3);
+    add_background_object(create_mallscalecolumn1_2013(11480, 672), 3);
+    add_background_object(create_mallscalecolumn1_2013(11480, 704), 3);
+    add_background_object(create_mallscalecolumn1_2013(11480, 736), 3);
+    add_background_object(create_mallscalecolumn1_2013(11480, 768), 3);
+    add_background_object(create_mallscalecolumn1_2013(11480, 800), 3);
+    add_background_object(create_mallscalecolumn1_2013(11480, 832), 3);
+    add_background_object(create_mallscalecolumn1_2013(11480, 864), 3);
+    add_background_object(create_mallscalecolumn1_2013(11480, 896), 3);
+    add_background_object(create_mallscalecolumn1_2013(11480, 928), 3);
+    add_background_object(create_mallscalecolumn1_2013(11480, 960), 3);
+    add_background_object(create_mallscalecolumn1_2013(11480, 992), 3);
+    add_background_object(create_mallscalecolumn1_2013(11480, 1024), 3);
+    add_background_object(create_mallscalecolumn2_2014(11480, 624), 3);
+    add_background_object(create_mallfloor1_2016(11552, 624), 3);
+    add_background_object(create_mallfloor6_2045(11552, 624), 3);
+    add_background_object(create_mallfloor6_2045(11552, 672), 3);
+    add_background_object(create_mallfloor6_2045(11664, 624), 3);
+    add_background_object(create_mallfloor6_2045(11664, 672), 3);
+    add_background_object(create_mallscalecolumn1_2013(11672, 736), 3);
+    add_background_object(create_mallscalecolumn1_2013(11672, 768), 3);
+    add_background_object(create_mallscalecolumn1_2013(11672, 800), 3);
+    add_background_object(create_mallscalecolumn1_2013(11672, 832), 3);
+    add_background_object(create_mallscalecolumn1_2013(11672, 864), 3);
+    add_background_object(create_mallscalecolumn1_2013(11672, 896), 3);
+    add_background_object(create_mallscalecolumn1_2013(11672, 928), 3);
+    add_background_object(create_mallscalecolumn1_2013(11672, 960), 3);
+    add_background_object(create_mallscalecolumn1_2013(11672, 992), 3);
+    add_background_object(create_mallscalecolumn1_2013(11672, 1024), 3);
+    add_background_object(create_keyboardback_2061(11088, 568), 3);
+    add_background_object(create_keyboardback_2061(11184, 568), 3);
+    add_background_object(create_keyboardback_2061(11280, 568), 3);
+    add_background_object(create_keyboardback_2061(11376, 568), 3);
+    add_background_object(create_keyboardsharpnote_2062(11120, 568), 3);
+    add_background_object(create_keyboardsharpnote_2062(11216, 568), 3);
+    add_background_object(create_keyboardsharpnote_2062(11264, 568), 3);
+    add_background_object(create_keyboardsharpnote_2062(11360, 568), 3);
+    add_background_object(create_keyboardsharpnote_2062(11408, 568), 3);
+    add_background_object(create_keyboardback_2061(9312, 1240), 3);
+    add_background_object(create_keyboardback_2061(9408, 1240), 3);
+    add_background_object(create_keyboardback_2061(9504, 1240), 3);
+    add_background_object(create_keyboardback_2061(9600, 1240), 3);
+    add_background_object(create_keyboardsharpnote_2062(9344, 1240), 3);
+    add_background_object(create_keyboardsharpnote_2062(9440, 1240), 3);
+    add_background_object(create_keyboardsharpnote_2062(9488, 1240), 3);
+    add_background_object(create_keyboardsharpnote_2062(9584, 1240), 3);
+    add_background_object(create_keyboardsharpnote_2062(9632, 1240), 3);
+    add_background_object(create_mallfloor1_2016(11488, 336), 3);
+    add_background_object(create_mallfloor1_2016(11360, 336), 3);
+    add_background_object(create_mallfloor1_2016(11232, 336), 3);
+    add_background_object(create_mallfloor1_2016(11104, 336), 3);
+    add_background_object(create_mallfloor1_2016(10976, 336), 3);
+    add_background_object(create_mallfloor1_2016(10976, 240), 3);
+    add_background_object(create_mallfloor1_2016(11488, 240), 3);
+    add_background_object(create_mallfloor1_2016(11360, 240), 3);
+    add_background_object(create_mallfloor1_2016(11232, 240), 3);
+    add_background_object(create_mallfloor1_2016(11104, 240), 3);
+    add_background_object(create_mallfloor1_2016(11488, 144), 3);
+    add_background_object(create_mallfloor1_2016(11360, 144), 3);
+    add_background_object(create_mallfloor1_2016(11232, 144), 3);
+    add_background_object(create_mallfloor1_2016(11104, 144), 3);
+    add_background_object(create_mallfloor1_2016(10976, 144), 3);
+    add_background_object(create_mallfloor1_2016(10720, 48), 3);
+    add_background_object(create_mallfloor1_2016(11488, 48), 3);
+    add_background_object(create_mallfloor1_2016(11360, 48), 3);
+    add_background_object(create_mallfloor1_2016(11232, 48), 3);
+    add_background_object(create_mallfloor1_2016(11104, 48), 3);
+    add_background_object(create_mallfloor3_2015(10720, 0), 3);
+    add_background_object(create_mallfloor3_2015(11104, 0), 3);
+    add_background_object(create_mallfloor3_2015(11232, 0), 3);
+    add_background_object(create_mallfloor3_2015(11360, 0), 3);
+    add_background_object(create_mallfloor3_2015(11488, 0), 3);
+    add_background_object(create_mallfloor6_2045(10976, 384), 3);
+    add_background_object(create_mallfloor6_2045(10976, 336), 3);
+    add_background_object(create_mallfloor6_2045(10976, 288), 3);
+    add_background_object(create_mallfloor6_2045(10976, 240), 3);
+    add_background_object(create_mallfloor6_2045(10976, 192), 3);
+    add_background_object(create_mallfloor6_2045(10976, 144), 3);
+    add_background_object(create_mallfloor6_2045(10720, 96), 3);
+    add_background_object(create_mallfloor6_2045(10720, 48), 3);
+    add_background_object(create_mallscalecolumn2_2014(10976, 432), 3);
+    add_background_object(create_mallfloor1_2016(11616, 336), 3);
+    add_background_object(create_mallfloor1_2016(11616, 240), 3);
+    add_background_object(create_mallfloor1_2016(11616, 144), 3);
+    add_background_object(create_mallfloor1_2016(11616, 48), 3);
+    add_background_object(create_mallfloor3_2015(11616, 0), 3);
+    add_background_object(create_mallscalecolumn1_2013(11504, 544), 3);
+    add_background_object(create_mallscalecolumn1_2013(11504, 512), 3);
+    add_background_object(create_mallscalecolumn1_2013(11504, 480), 3);
+    add_background_object(create_mallscalecolumn1_2013(11504, 448), 3);
+    add_background_object(create_mallscalecolumn2_2014(11504, 432), 3);
+    add_background_object(create_fnlockedbike_1936(7504, 1024), 3);
+    add_background_object(create_velvetrope_2056(7472, 1024), 3);
+    add_background_object(create_velvetrope_2056(7528, 1024), 3);
+    add_background_object(create_mallfloor3_2015(448, 912), 3);
+    add_background_object(create_mallfloor1_2016(448, 816), 3);
+    add_background_object(create_mallfloor1_2016(448, 720), 3);
+    add_background_object(create_mallfloor3_2015(448, 672), 3);
+    add_background_object(create_mallscalecolumn1_2013(6344, 96), 3);
+    add_background_object(create_mallscalecolumn1_2013(6344, 64), 3);
+    add_background_object(create_mallscalecolumn1_2013(6344, 160), 3);
+    add_background_object(create_mallscalecolumn1_2013(6344, 128), 3);
+    add_background_object(create_mallfloor3_2015(6640, 496), 3);
+    add_background_object(create_mallfloor3_2015(6896, 496), 3);
+    add_background_object(create_mallfloor3_2015(7152, 496), 3);
+    add_background_object(create_mallscalecolumn1_2013(6640, 400), 3);
+    add_background_object(create_mallscalecolumn1_2013(6640, 464), 3);
+    add_background_object(create_mallscalecolumn1_2013(6640, 432), 3);
+    add_background_object(create_mallscalecolumn1_2013(6640, 368), 3);
+    add_background_object(create_mallscalecolumn1_2013(6640, 336), 3);
+    add_background_object(create_mallscalecolumn1_2013(6640, 304), 3);
+    add_background_object(create_mosaicwall2_2012(6720, 336), 3);
+    add_background_object(create_mallscalecolumn1_2013(6640, 272), 3);
+    add_background_object(create_mallscalecolumn1_2013(6640, 240), 3);
+    add_background_object(create_mallscalecolumn1_2013(6640, 208), 3);
+    add_background_object(create_mallscalecolumn1_2013(6640, 176), 3);
+    add_background_object(create_mallscalecolumn1_2013(6640, 144), 3);
+    add_background_object(create_mallscalecolumn1_2013(6640, 112), 3);
+    add_background_object(create_mallfloor3_2015(6640, -32), 3);
+    add_background_object(create_mallscalecolumn1_2013(6640, 80), 3);
+    add_background_object(create_mallscalecolumn1_2013(6640, 48), 3);
+    add_background_object(create_mallscalecolumn1_2013(6640, 16), 3);
+    add_background_object(create_mallfloor6_2045(6896, 16), 3);
+    add_background_object(create_mallfloor6_2045(7024, 64), 3);
+    add_background_object(create_mallfloor6_2045(7152, 112), 3);
+    add_background_object(create_mallfloor6_2045(7280, 160), 3);
+    add_background_object(create_mallfloor6_2045(7408, 208), 3);
+    add_background_object(create_mallfloor6_2045(7408, 256), 3);
+    add_background_object(create_mallfloor6_2045(7408, 304), 3);
+    add_background_object(create_mallfloor6_2045(7408, 352), 3);
+    add_background_object(create_mallfloor6_2045(7408, 400), 3);
+    add_background_object(create_mallfloor6_2045(7408, 448), 3);
+    add_background_object(create_mallfloor6_2045(7408, 496), 3);
+    add_background_object(create_mallfloor6_2045(7408, 544), 3);
+    add_background_object(create_mallfloor6_2045(7408, 592), 3);
+    add_background_object(create_mallfloor6_2045(7264, 592), 3);
+    add_background_object(create_mallfloor6_2045(7264, 544), 3);
+    add_background_object(create_mallfloor6_2045(7264, 496), 3);
+    add_background_object(create_mallscalecolumn1_2013(7200, 464), 3);
+    add_background_object(create_mosaicwall2_2012(7184, 336), 3);
+    add_background_object(create_mallscalecolumn1_2013(7200, 400), 3);
+    add_background_object(create_mallscalecolumn1_2013(7200, 432), 3);
+    add_background_object(create_mallscalecolumn1_2013(7200, 368), 3);
+    add_background_object(create_mallscalecolumn1_2013(7200, 336), 3);
+    add_background_object(create_mallscalecolumn1_2013(7200, 304), 3);
+    add_background_object(create_mallscalecolumn1_2013(7200, 272), 3);
+    add_background_object(create_mallscalecolumn1_2013(7200, 240), 3);
+    add_background_object(create_mallscalecolumn1_2013(7200, 208), 3);
+    add_background_object(create_mallscalecolumn1_2013(7200, 176), 3);
+    add_background_object(create_mallscalecolumn2_2014(7200, 160), 3);
+    add_background_object(create_mallscalecolumn2_2014(6640, 16), 3);
+    add_background_object(create_gachaponbase_1974(6792, 336), 3);
+    add_background_object(create_mallscalecolumn1_2013(6344, 320), 3);
+    add_background_object(create_mallscalecolumn1_2013(6344, 288), 3);
+    add_background_object(create_mallscalecolumn1_2013(6344, 256), 3);
+    add_background_object(create_mallscalecolumn1_2013(6344, 224), 3);
+    add_background_object(create_mallscalecolumn1_2013(6344, 192), 3);
+    add_background_object(create_mallscalecolumn1_2013(6344, 352), 3);
+    add_background_object(create_mallscalecolumn1_2013(6280, 384), 3);
+    add_background_object(create_birchtree_1970(6272, 400), 3);
+    add_background_object(create_mallscalecolumn2_2014(6280, 368), 3);
+    add_background_object(create_mallfloor1_2016(10864, 1152), 3);
+    add_background_object(create_mallfloor1_2016(10864, 1056), 3);
+    add_background_object(create_mallfloor1_2016(10736, 1152), 3);
+    add_background_object(create_mallfloor1_2016(10736, 1056), 3);
+    add_background_object(create_mallfloor1_2016(10608, 1152), 3);
+    add_background_object(create_mallfloor1_2016(10608, 1056), 3);
+    add_background_object(create_mallfloor3_2015(10720, 576), 3);
+    add_background_object(create_mallfloor6_2045(10720, 576), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 640), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 672), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 704), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 736), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 768), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 800), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 832), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 864), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 896), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 928), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 960), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 992), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 1024), 3);
+    add_background_object(create_mallscalecolumn2_2014(10720, 624), 3);
+    add_background_object(create_mallscalecolumn1_2013(11224, 928), 3);
+    add_background_object(create_mallfloor1_2016(11552, 720), 3);
+    add_background_object(create_mallfloor6_2045(11552, 720), 3);
+    add_background_object(create_mallfloor6_2045(11552, 768), 3);
+    add_background_object(create_mallfloor6_2045(11664, 720), 3);
+    add_background_object(create_mallfloor6_2045(11664, 768), 3);
+    add_background_object(create_mallfloor1_2016(11552, 816), 3);
+    add_background_object(create_mallfloor6_2045(11552, 816), 3);
+    add_background_object(create_mallfloor6_2045(11552, 864), 3);
+    add_background_object(create_mallfloor6_2045(11664, 816), 3);
+    add_background_object(create_mallfloor6_2045(11664, 864), 3);
+    add_background_object(create_mallfloor1_2016(11552, 912), 3);
+    add_background_object(create_mallfloor6_2045(11552, 912), 3);
+    add_background_object(create_mallfloor6_2045(11552, 960), 3);
+    add_background_object(create_mallfloor6_2045(11664, 912), 3);
+    add_background_object(create_mallfloor6_2045(11664, 960), 3);
+    add_background_object(create_mallfloor3_2015(11552, 1008), 3);
+    add_background_object(create_mallfloor6_2045(11552, 1008), 3);
+    add_background_object(create_mallfloor6_2045(11664, 1008), 3);
+    add_background_object(create_mallfloor3_2015(10848, 576), 3);
+    add_background_object(create_mallfloor3_2015(10992, 1104), 3);
+    add_background_object(create_mallfloor8_2053(11104, 1056), 3);
+    add_background_object(create_mallfloor8_2053(11088, 1080), 3);
+    add_background_object(create_mallfloor8_2053(11056, 1080), 3);
+    add_background_object(create_mallfloor8_2053(11024, 1080), 3);
+    add_background_object(create_mallfloor8_2053(10992, 1080), 3);
+    add_background_object(create_mallfloor6_2045(10976, 1056), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 544), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 512), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 480), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 448), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 416), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 384), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 352), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 320), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 288), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 256), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 224), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 192), 3);
+    add_background_object(create_mallfloor1_2016(10848, 48), 3);
+    add_background_object(create_mallfloor3_2015(10848, 0), 3);
+    add_background_object(create_mallfloor1_2016(10976, 48), 3);
+    add_background_object(create_mallfloor3_2015(10976, 0), 3);
+    add_background_object(create_mallscalecolumn1_2013(10720, 160), 3);
+    add_background_object(create_mallscalecolumn2_2014(10720, 144), 3);
+    add_background_object(create_mallfloor6_2045(10720, 0), 3);
+    add_background_object(create_edgeoverlay_1929(816, 1056), 3);
+    add_background_object(create_edgeoverlay_1929(1392, 864), 3);
+    add_background_object(create_edgeoverlay_1929(1256, 1056), 3);
+    add_background_object(create_edgeoverlay_1929(2280, 864), 3);
+    add_background_object(create_edgeoverlay_1929(7152, 864), 3);
+    add_object(create_enemydusterarm2_2063(3883, 1226), 3);
+    add_object(create_enemydusterarm2_2063(3659, 762), 3);
+    add_object(create_enemydusterarm2_2063(7459, 842), 3);
+    add_object(create_enemydusterarm1_2064(3896, 1191), 3);
+    add_object(create_enemydusterarm1_2064(3672, 727), 3);
+    add_object(create_enemydusterarm1_2064(7472, 807), 3);
+    add_object(create_objectcrystal_296(10661, 818), 3);
+    add_object(create_objectcrystal_296(10661, 778), 3);
+    add_object(create_objectcrystal_296(10661, 738), 3);
+    add_object(create_objectcrystal_296(10661, 698), 3);
+    add_object(create_keyboard_2065(11424, 568), 3);
+    add_object(create_keyboard_2065(11376, 568), 3);
+    add_object(create_keyboard_2065(11328, 568), 3);
+    add_object(create_keyboard_2065(11280, 568), 3);
+    add_object(create_keyboard_2065(11232, 568), 3);
+    add_object(create_keyboard_2065(11184, 568), 3);
+    add_object(create_keyboard_2065(11136, 568), 3);
+    add_object(create_keyboard_2065(11088, 568), 3);
+    add_object(create_restroommen_2066(7992, 1024), 3);
+    add_object(create_restroomwomen_2067(7832, 1024), 3);
+    add_object(create_enemyroller_2068(7663, 1032), 3);
+    add_object(create_enemyroller_2068(8047, 1032), 3);
+    add_object(create_discolight_2069(0, 0), 3);
+    add_object(create_layer0loop2_1867(6306, 784), 3);
+    add_object(create_layer0loop2_1867(6258, 832), 3);
+    add_object(create_layer0loop4_2070(6210, 880), 3);
+    add_object(create_layer0loop5_2071(6128, 928), 3);
+    add_object(create_restroommen_2066(4968, 1144), 3);
+    add_object(create_restroomwomen_2067(5112, 1144), 3);
+    add_object(create_restroommen_2066(2104, 1024), 3);
+    add_object(create_restroomwomen_2067(2232, 1024), 3);
+    add_object(create_restroomwomen_2067(1080, 1216), 3);
+    add_object(create_yellowspringleft_453(4832, 1176), 3);
+    add_object(create_enemyballoon_2072(1800, 584), 3);
+    add_object(create_enemyballoon_2072(3504, 984), 3);
+    add_object(create_enemyroller_2068(4263, 1224), 3);
+    add_object(create_enemyroller_2068(4199, 1224), 3);
+    add_object(create_sign_368(11992, -51), 3);
+    add_object(create_playerstartingpoint_375(45, 1229), 3);
+    add_object(create_link_369(88, -96), 3);
+    add_object(create_objectcrystal_296(-275, 82), 3);
+    add_object(create_objectcodec_371(-295, 108), 3);
+    add_object(create_shieldearth_331(-140, 348), 3);
+    add_object(create_shieldflameback_332(-96, 344), 3);
+    add_object(create_shieldwood_330(-148, 340), 3);
+    add_object(create_shieldmagnetic_334(-132, 348), 3);
+    add_object(create_shieldwater_335(-84, 348), 3);
+    add_object(create_shieldflamefront_333(-100, 348), 3);
+    add_object(create_monitorkeystone_579(-216, 168), 3);
+    add_object(create_objectjumppad_1634(-296, 168), 3);
+    add_object(create_cameratriggerboss_441(6928, -384), 3);
+    add_object(create_objectfuel_545(-252, 1212), 3);
+    add_object(create_lamppostfront_1902(256, 1186), 3);
+    add_object(create_enemylimiter_367(-371, 1554), 3);
+    add_object(create_escalatorfront1_2074(568, 1216), 3);
+    add_object(create_escalatorfront2_2075(2504, 1024), 3);
+    add_object(create_escalatorfront1_2074(600, 1184), 3);
+    add_object(create_escalatorfront1_2074(632, 1152), 3);
+    add_object(create_escalatorfront1_2074(664, 1120), 3);
+    add_object(create_escalatorfront1_2074(696, 1088), 3);
+    add_object(create_escalatorfront1_2074(728, 1056), 3);
+    add_object(create_escalatorleft_2076(2500, 1024), 3);
+    add_object(create_escalatorfront2_2075(2472, 992), 3);
+    add_object(create_escalatorfront2_2075(2440, 960), 3);
+    add_object(create_escalatorfront2_2075(2408, 928), 3);
+    add_object(create_escalatorfront2_2075(2376, 896), 3);
+    add_object(create_escalatorfront2_2075(2344, 864), 3);
+    add_object(create_fountainfront_2077(160, 1168), 3);
+    add_object(create_fountainfront2_2078(136, 1168), 3);
+    add_object(create_fountainfront2_2078(208, 1168), 3);
+    add_object(create_laddertop_374(-340, 1199), 3);
+    add_object(create_levelwaterplatform_2079(136, 1168), 3);
+    add_object(create_fountainfront_2077(320, 1168), 3);
+    add_object(create_fountainfront2_2078(296, 1168), 3);
+    add_object(create_fountainfront2_2078(368, 1168), 3);
+    add_object(create_levelwaterplatform_2079(296, 1168), 3);
+    add_object(create_fountainfront_2077(944, 976), 3);
+    add_object(create_fountainfront2_2078(920, 976), 3);
+    add_object(create_fountainfront2_2078(992, 976), 3);
+    add_object(create_levelwaterplatform_2079(920, 976), 3);
+    add_object(create_lamppostfront_1902(96, 1186), 3);
+    add_object(create_lamppostfront_1902(416, 1186), 3);
+    add_object(create_objectcrystal_296(365, 1034), 3);
+    add_object(create_objectcrystal_296(309, 1034), 3);
+    add_object(create_objectcrystal_296(205, 1034), 3);
+    add_object(create_objectcrystal_296(149, 1034), 3);
+    add_object(create_escalatorfront2_2075(1480, 1216), 3);
+    add_object(create_escalatorleft_2076(1476, 1216), 3);
+    add_object(create_escalatorfront2_2075(1448, 1184), 3);
+    add_object(create_escalatorfront2_2075(1416, 1152), 3);
+    add_object(create_escalatorfront2_2075(1384, 1120), 3);
+    add_object(create_escalatorfront2_2075(1352, 1088), 3);
+    add_object(create_escalatorfront2_2075(1320, 1056), 3);
+    add_object(create_objectchair_1903(965, 1225), 3);
+    add_object(create_objectchair_1903(1221, 1225), 3);
+    add_object(create_objectchair_1903(2085, 841), 3);
+    add_object(create_switchwallplate_1291(1648, 1200), 3);
+    add_object(create_gimmickteetertotter_1951(8624, 1000), 3);
+    add_object(create_objectdiscoball_2080(3297, 960), 3);
+    add_object(create_objectdiscoball2_2081(3312, 1032), 3);
+    add_object(create_enemyroller_2068(1135, 1224), 3);
+    add_object(create_enemyroller_2068(2223, 840), 3);
+    add_object(create_enemyroller_2068(1711, 888), 3);
+    add_object(create_enemyroller_2068(1039, 1224), 3);
+    add_object(create_enemyroller_2068(495, 1224), 3);
+    add_object(create_enemyroller_2068(1103, 1032), 3);
+    add_object(create_enemyroller_2068(1039, 1032), 3);
+    add_object(create_enemydustermouth_2082(3913, 1230), 3);
+    add_object(create_enemyduster_2083(3868, 1232), 3);
+    add_object(create_enemylimiter_367(3837, 1234), 3);
+    add_object(create_enemylimiter_367(4181, 1234), 3);
+    add_object(create_objectcrystal_296(1005, 826), 3);
+    add_object(create_objectcrystal_296(1045, 826), 3);
+    add_object(create_objectcrystal_296(1085, 826), 3);
+    add_object(create_objectcrystal_296(885, 1234), 3);
+    add_object(create_objectcrystal_296(909, 1210), 3);
+    add_object(create_objectcrystal_296(1373, 1234), 3);
+    add_object(create_objectcrystal_296(1405, 1234), 3);
+    add_object(create_objectcrystal_296(1437, 1234), 3);
+    add_object(create_objectcrystal_296(1053, 1170), 3);
+    add_object(create_objectcrystal_296(1021, 1170), 3);
+    add_object(create_objectcrystal_296(1085, 1170), 3);
+    add_object(create_objectcrystal_296(941, 962), 3);
+    add_object(create_objectcrystal_296(981, 962), 3);
+    add_object(create_objectcrystal_296(1645, 1178), 3);
+    add_object(create_objectcrystal_296(1621, 1178), 3);
+    add_object(create_objectcrystal_296(1597, 1178), 3);
+    add_object(create_objectcrystal_296(1573, 1178), 3);
+    add_object(create_objectparasol_2084(3648, 1120), 3);
+    add_object(create_objectparasol_2084(3760, 1168), 3);
+    add_object(create_objectparasol_2084(3760, 1096), 3);
+    add_object(create_objectparasol_2084(3760, 1024), 3);
+    add_object(create_objectparasol_2084(1856, 832), 3);
+    add_object(create_objectparasol_2084(1728, 832), 3);
+    add_object(create_turningspring_2085(2848, 840), 3);
+    add_object(create_turningspring_2085(2944, 840), 3);
+    add_object(create_enemyflarecannon_1944(3460, 520), 3);
+    add_object(create_effectflareburst_1912(-328, 1104), 3);
+    add_object(create_objectpetal_319(177, 1033), 3);
+    add_object(create_objectpetal_319(337, 1033), 3);
+    add_object(create_gimmickhangingidleswitch_1381(3889, 336), 3);
+    add_object(create_gachapondoor_1982(3808, 416), 3);
+    add_object(create_gachaponfront_1983(3847, 376), 3);
+    add_object(create_gimmickhangingmovingstopper_2086(2256, 696), 3);
+    add_object(create_gimmickhangingmovingsensor_2087(1617, 757), 3);
+    add_object(create_gimmickhangingmovingbar_2088(1616, 696), 3);
+    add_object(create_gimmickhangingmovingwheel_2089(1620, 700), 3);
+    add_object(create_levelmovingplatform1_2090(4464, 1200), 3);
+    add_object(create_levelmovingplatform1_2090(4592, 1200), 3);
+    add_object(create_levelmovingplatform1_2090(4720, 1200), 3);
+    add_object(create_objectcrystal_296(4933, 954), 3);
+    add_object(create_objectcrystal_296(4957, 954), 3);
+    add_object(create_objectcrystal_296(4997, 954), 3);
+    add_object(create_objectcrystal_296(5021, 954), 3);
+    add_object(create_redspringup_457(5064, 976), 3);
+    add_object(create_gimmickhangingmovingstopper_2086(4504, 888), 3);
+    add_object(create_gimmickhangingmovingsensor_2087(3921, 949), 3);
+    add_object(create_gimmickhangingmovingbar_2088(3920, 888), 3);
+    add_object(create_gimmickhangingmovingwheel_2089(3924, 892), 3);
+    add_object(create_objectcrystal_296(2557, 194), 3);
+    add_object(create_objectcrystal_296(2589, 194), 3);
+    add_object(create_objectcrystal_296(2557, 234), 3);
+    add_object(create_objectcrystal_296(2589, 234), 3);
+    add_object(create_objectcrystal_296(2621, 194), 3);
+    add_object(create_objectcrystal_296(2653, 194), 3);
+    add_object(create_objectcrystal_296(2621, 234), 3);
+    add_object(create_objectcrystal_296(2653, 234), 3);
+    add_object(create_objectcrystal_296(2685, 194), 3);
+    add_object(create_objectcrystal_296(2717, 194), 3);
+    add_object(create_objectcrystal_296(2685, 234), 3);
+    add_object(create_objectcrystal_296(2717, 234), 3);
+    add_object(create_objectcrystal_296(2749, 194), 3);
+    add_object(create_objectcrystal_296(2781, 194), 3);
+    add_object(create_objectcrystal_296(2749, 234), 3);
+    add_object(create_objectcrystal_296(2781, 234), 3);
+    add_object(create_objectcrystal_296(2557, 274), 3);
+    add_object(create_objectcrystal_296(2589, 274), 3);
+    add_object(create_objectcrystal_296(2621, 274), 3);
+    add_object(create_objectcrystal_296(2653, 274), 3);
+    add_object(create_objectcrystal_296(2685, 274), 3);
+    add_object(create_objectcrystal_296(2717, 274), 3);
+    add_object(create_objectcrystal_296(2717, 314), 3);
+    add_object(create_objectcrystal_296(2749, 274), 3);
+    add_object(create_objectcrystal_296(2781, 274), 3);
+    add_object(create_objectcrystal_296(2749, 314), 3);
+    add_object(create_objectcrystal_296(2781, 314), 3);
+    add_object(create_objectcrystal_296(2301, 194), 3);
+    add_object(create_objectcrystal_296(2333, 194), 3);
+    add_object(create_objectcrystal_296(2301, 234), 3);
+    add_object(create_objectcrystal_296(2333, 234), 3);
+    add_object(create_objectcrystal_296(2365, 194), 3);
+    add_object(create_objectcrystal_296(2397, 194), 3);
+    add_object(create_objectcrystal_296(2365, 234), 3);
+    add_object(create_objectcrystal_296(2397, 234), 3);
+    add_object(create_objectcrystal_296(2429, 194), 3);
+    add_object(create_objectcrystal_296(2461, 194), 3);
+    add_object(create_objectcrystal_296(2429, 234), 3);
+    add_object(create_objectcrystal_296(2461, 234), 3);
+    add_object(create_objectcrystal_296(2493, 194), 3);
+    add_object(create_objectcrystal_296(2525, 194), 3);
+    add_object(create_objectcrystal_296(2493, 234), 3);
+    add_object(create_objectcrystal_296(2525, 234), 3);
+    add_object(create_objectcrystal_296(2525, 274), 3);
+    add_object(create_objectcrystal_296(2813, 194), 3);
+    add_object(create_objectcrystal_296(2845, 194), 3);
+    add_object(create_objectcrystal_296(2813, 234), 3);
+    add_object(create_objectcrystal_296(2845, 234), 3);
+    add_object(create_objectcrystal_296(2877, 194), 3);
+    add_object(create_objectcrystal_296(2909, 194), 3);
+    add_object(create_objectcrystal_296(2877, 234), 3);
+    add_object(create_objectcrystal_296(2909, 234), 3);
+    add_object(create_objectcrystal_296(2941, 234), 3);
+    add_object(create_objectcrystal_296(2973, 234), 3);
+    add_object(create_objectcrystal_296(2813, 274), 3);
+    add_object(create_objectcrystal_296(2845, 274), 3);
+    add_object(create_objectcrystal_296(2813, 314), 3);
+    add_object(create_objectcrystal_296(2845, 314), 3);
+    add_object(create_objectcrystal_296(2877, 274), 3);
+    add_object(create_objectcrystal_296(2909, 274), 3);
+    add_object(create_objectcrystal_296(2877, 314), 3);
+    add_object(create_objectcrystal_296(2909, 314), 3);
+    add_object(create_objectcrystal_296(2941, 274), 3);
+    add_object(create_objectcrystal_296(2973, 274), 3);
+    add_object(create_objectcrystal_296(2941, 314), 3);
+    add_object(create_objectcrystal_296(2973, 314), 3);
+    add_object(create_objectcrystal_296(3005, 274), 3);
+    add_object(create_objectcrystal_296(2557, 114), 3);
+    add_object(create_objectcrystal_296(2589, 114), 3);
+    add_object(create_objectcrystal_296(2557, 154), 3);
+    add_object(create_objectcrystal_296(2589, 154), 3);
+    add_object(create_objectcrystal_296(2621, 114), 3);
+    add_object(create_objectcrystal_296(2653, 114), 3);
+    add_object(create_objectcrystal_296(2621, 154), 3);
+    add_object(create_objectcrystal_296(2653, 154), 3);
+    add_object(create_objectcrystal_296(2685, 114), 3);
+    add_object(create_objectcrystal_296(2717, 114), 3);
+    add_object(create_objectcrystal_296(2685, 154), 3);
+    add_object(create_objectcrystal_296(2717, 154), 3);
+    add_object(create_objectcrystal_296(2749, 154), 3);
+    add_object(create_objectcrystal_296(2781, 154), 3);
+    add_object(create_objectcrystal_296(2301, 114), 3);
+    add_object(create_objectcrystal_296(2333, 114), 3);
+    add_object(create_objectcrystal_296(2301, 154), 3);
+    add_object(create_objectcrystal_296(2333, 154), 3);
+    add_object(create_objectcrystal_296(2365, 114), 3);
+    add_object(create_objectcrystal_296(2397, 114), 3);
+    add_object(create_objectcrystal_296(2365, 154), 3);
+    add_object(create_objectcrystal_296(2397, 154), 3);
+    add_object(create_objectcrystal_296(2429, 114), 3);
+    add_object(create_objectcrystal_296(2461, 114), 3);
+    add_object(create_objectcrystal_296(2429, 154), 3);
+    add_object(create_objectcrystal_296(2461, 154), 3);
+    add_object(create_objectcrystal_296(2493, 114), 3);
+    add_object(create_objectcrystal_296(2525, 114), 3);
+    add_object(create_objectcrystal_296(2493, 154), 3);
+    add_object(create_objectcrystal_296(2525, 154), 3);
+    add_object(create_objectcrystal_296(2813, 154), 3);
+    add_object(create_objectcrystal_296(2845, 154), 3);
+    add_object(create_objectcrystal_296(2909, 354), 3);
+    add_object(create_objectcrystal_296(2941, 354), 3);
+    add_object(create_objectcrystal_296(2109, 194), 3);
+    add_object(create_objectcrystal_296(2141, 194), 3);
+    add_object(create_objectcrystal_296(2109, 234), 3);
+    add_object(create_objectcrystal_296(2141, 234), 3);
+    add_object(create_objectcrystal_296(2173, 194), 3);
+    add_object(create_objectcrystal_296(2205, 194), 3);
+    add_object(create_objectcrystal_296(2173, 234), 3);
+    add_object(create_objectcrystal_296(2205, 234), 3);
+    add_object(create_objectcrystal_296(2237, 194), 3);
+    add_object(create_objectcrystal_296(2269, 194), 3);
+    add_object(create_objectcrystal_296(2237, 234), 3);
+    add_object(create_objectcrystal_296(2269, 234), 3);
+    add_object(create_objectcrystal_296(2109, 114), 3);
+    add_object(create_objectcrystal_296(2141, 114), 3);
+    add_object(create_objectcrystal_296(2109, 154), 3);
+    add_object(create_objectcrystal_296(2141, 154), 3);
+    add_object(create_objectcrystal_296(2173, 114), 3);
+    add_object(create_objectcrystal_296(2205, 114), 3);
+    add_object(create_objectcrystal_296(2173, 154), 3);
+    add_object(create_objectcrystal_296(2205, 154), 3);
+    add_object(create_objectcrystal_296(2237, 114), 3);
+    add_object(create_objectcrystal_296(2269, 114), 3);
+    add_object(create_objectcrystal_296(2237, 154), 3);
+    add_object(create_objectcrystal_296(2269, 154), 3);
+    add_object(create_objectcrystal_296(2877, 354), 3);
+    add_object(create_redspringupleft_456(3328, 560), 3);
+    add_object(create_objectpetal_319(4025, 953), 3);
+    add_object(create_objectpetal_319(4097, 953), 3);
+    add_object(create_objectpetal_319(4169, 953), 3);
+    add_object(create_objectpetal_319(4241, 953), 3);
+    add_object(create_levelmovingplatform1_2090(5232, 1200), 3);
+    add_object(create_enemydustermouth_2082(3689, 766), 3);
+    add_object(create_enemyduster_2083(3644, 768), 3);
+    add_object(create_enemylimiter_367(3613, 770), 3);
+    add_object(create_enemylimiter_367(3773, 770), 3);
+    add_object(create_objectpetal_319(3137, 705), 3);
+    add_object(create_objectpetal_319(3105, 729), 3);
+    add_object(create_objectcodec_371(3970, 717), 3);
+    add_object(create_redspringup_457(4128, 768), 3);
+    add_object(create_redspringup_457(4160, 768), 3);
+    add_object(create_escalatorfront1_2074(1272, 896), 3);
+    add_object(create_escalatorfront1_2074(1240, 928), 3);
+    add_object(create_escalatorfront1_2074(1208, 960), 3);
+    add_object(create_escalatorfront1_2074(1176, 992), 3);
+    add_object(create_escalatorfront1_2074(1144, 1024), 3);
+    add_object(create_escalatorfront1_2074(1304, 864), 3);
+    add_object(create_escalatorright_2091(1188, 1024), 3);
+    add_object(create_monitorcrate_426(208, 640), 3);
+    add_object(create_monitorrings_424(1584, 1072), 3);
+    add_object(create_hazardspikesup_1893(1528, 832), 3);
+    add_object(create_objectpetal_319(1793, 777), 3);
+    add_object(create_objectpetal_319(1857, 777), 3);
+    add_object(create_objectpetal_319(1921, 777), 3);
+    add_object(create_levelmovingplatform1_2090(5616, 912), 3);
+    add_object(create_gimmickhangingidleswitch_1381(6017, 848), 3);
+    add_object(create_gachapondoor_1982(5936, 928), 3);
+    add_object(create_gachaponfront_1983(5975, 888), 3);
+    add_object(create_fountainfront_2077(5152, 560), 3);
+    add_object(create_fountainfront2_2078(5128, 560), 3);
+    add_object(create_fountainfront2_2078(5200, 560), 3);
+    add_object(create_levelwaterplatform_2079(5128, 560), 3);
+    add_object(create_enemycoilpiece1_1875(5936, 638), 3);
+    add_object(create_enemycoilpiece3_1876(5935, 638), 3);
+    add_object(create_enemycoilpiece2_1877(5936, 638), 3);
+    add_object(create_enemycoilpiece4_1878(5935, 638), 3);
+    add_object(create_enemycoil_1879(5936, 638), 3);
+    add_object(create_enemylimiter_367(5805, 626), 3);
+    add_object(create_enemylimiter_367(5829, 626), 3);
+    add_object(create_enemylimiter_367(6093, 626), 3);
+    add_object(create_enemylimiter_367(6069, 626), 3);
+    add_object(create_enemysuperturretus_1952(2395, 1008), 3);
+    add_object(create_enemycoilflip_1880(-280, 1008), 3);
+    add_object(create_monitorwatershield_344(2152, 1024), 3);
+    add_object(create_gimmicklanternbridge1_1851(4376, 448), 3);
+    add_object(create_gimmicklanternbridge2_1852(4376, 416), 3);
+    add_object(create_gimmicklanternbridge3_1853(4384, 416), 3);
+    add_object(create_gimmicklanternbridge4_1854(4392, 416), 3);
+    add_object(create_gimmicklanternbridge5_1855(4400, 416), 3);
+    add_object(create_gimmicklanternbridge6_1856(4408, 416), 3);
+    add_object(create_gimmicklanternbridge7_1857(4416, 416), 3);
+    add_object(create_gimmicklanternbridge8_1858(4424, 416), 3);
+    add_object(create_levelmovingplatform2_2092(4048, 208), 3);
+    add_object(create_layer0loop3_1981(6352, 712), 3);
+    add_object(create_layer1loop2_1868(6208, 760), 3);
+    add_object(create_layer1loop2_1868(6256, 808), 3);
+    add_object(create_layer1loop2_1868(6304, 856), 3);
+    add_object(create_layerchangeswitch_421(6152, 632), 3);
+    add_object(create_layerchangeswitch_421(6152, 568), 3);
+    add_object(create_layerchangeswitch2_1363(6480, 760), 3);
+    add_object(create_layerchangeswitch2_1363(6104, 896), 3);
+    add_object(create_layerchangeswitch2_1363(6104, 832), 3);
+    add_object(create_layerchangeswitch2_1363(6104, 768), 3);
+    add_object(create_layerchangeswitch_421(6480, 984), 3);
+    add_object(create_objectcrystal_296(5837, 754), 3);
+    add_object(create_objectcrystal_296(6037, 754), 3);
+    add_object(create_objectcrystal_296(5901, 754), 3);
+    add_object(create_objectcrystal_296(5973, 754), 3);
+    add_object(create_objectcrystal_296(5869, 754), 3);
+    add_object(create_objectcrystal_296(6005, 754), 3);
+    add_object(create_objectparasol_2084(6448, 1072), 3);
+    add_object(create_objectparasol_2084(6576, 1072), 3);
+    add_object(create_objectparasol_2084(6320, 1072), 3);
+    add_object(create_objectdiscoball_2080(4961, 88), 3);
+    add_object(create_objectdiscoball2_2081(4976, 160), 3);
+    add_object(create_escalatorfront1_2074(6872, 1056), 3);
+    add_object(create_escalatorfront1_2074(6840, 1088), 3);
+    add_object(create_escalatorfront1_2074(6808, 1120), 3);
+    add_object(create_escalatorright_2091(6852, 1120), 3);
+    add_object(create_escalatorfront1_2074(7064, 864), 3);
+    add_object(create_escalatorfront1_2074(6904, 1024), 3);
+    add_object(create_layerchangeswitch_421(6480, 1040), 3);
+    add_object(create_layerchangeswitch_421(6480, 1096), 3);
+    add_object(create_enemysuperturretus_1952(6251, 1112), 3);
+    add_object(create_escalatorfront1_2074(7032, 896), 3);
+    add_object(create_escalatorfront1_2074(6936, 992), 3);
+    add_object(create_escalatorfront1_2074(6968, 960), 3);
+    add_object(create_escalatorfront1_2074(7000, 928), 3);
+    add_object(create_objectcodec_371(7127, 1125), 3);
+    add_object(create_objectdiscoball_2080(5305, 192), 3);
+    add_object(create_objectdiscoball2_2081(5320, 264), 3);
+    add_object(create_objectcrystal_296(6141, 1026), 3);
+    add_object(create_objectcrystal_296(6181, 1018), 3);
+    add_object(create_objectcrystal_296(6221, 994), 3);
+    add_object(create_objectcrystal_296(6261, 962), 3);
+    add_object(create_objectcrystal_296(6301, 922), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheelpiece_1844(5552, 464), 3);
+    add_object(create_levelferriswheel1_1889(5552, 464), 3);
+    add_object(create_levelferriswheel2_1890(5552, 464), 3);
+    add_object(create_levelferriswheel3_1891(5552, 464), 3);
+    add_object(create_levelferriswheel4_1892(5552, 464), 3);
+    add_object(create_objectpetal_319(5153, 545), 3);
+    add_object(create_objectpetal_319(5185, 545), 3);
+    add_object(create_enemysuperturretus_1952(7051, 808), 3);
+    add_object(create_enemysuperturretus_1952(7203, 760), 3);
+    add_object(create_yellowspringupleft_449(4880, 200), 3);
+    add_object(create_levelmovingplatform2_2092(4544, 216), 3);
+    add_object(create_yellowspringup_451(4472, 456), 3);
+    add_object(create_yellowspringup_451(4504, 456), 3);
+    add_object(create_yellowspringup_451(4536, 456), 3);
+    add_object(create_yellowspringup_451(4568, 456), 3);
+    add_object(create_yellowspringdown_454(4376, 496), 3);
+    add_object(create_yellowspringdown_454(4408, 496), 3);
+    add_object(create_yellowspringdown_454(4440, 496), 3);
+    add_object(create_yellowspringdown_454(4472, 496), 3);
+    add_object(create_yellowspringdown_454(4504, 496), 3);
+    add_object(create_yellowspringdown_454(4536, 496), 3);
+    add_object(create_yellowspringdown_454(4568, 496), 3);
+    add_object(create_levelmovingplatform2_2092(4736, 216), 3);
+    add_object(create_objectcrystal_296(4509, 170), 3);
+    add_object(create_objectcrystal_296(4581, 170), 3);
+    add_object(create_objectcrystal_296(4533, 170), 3);
+    add_object(create_objectcrystal_296(4557, 170), 3);
+    add_object(create_levelmovingplatform2_2092(4352, 216), 3);
+    add_object(create_objectparasol_2084(6704, 1072), 3);
+    add_object(create_objectparasol_2084(6704, 1000), 3);
+    add_object(create_enemysuperturretus_1952(4259, 128), 3);
+    add_object(create_enemydustermouth_2082(7489, 846), 3);
+    add_object(create_enemyduster_2083(7444, 848), 3);
+    add_object(create_enemylimiter_367(7413, 850), 3);
+    add_object(create_enemylimiter_367(7573, 850), 3);
+    add_object(create_laddertop_374(7736, 887), 3);
+    add_object(create_objectcrystal_296(5013, 450), 3);
+    add_object(create_objectcrystal_296(4973, 450), 3);
+    add_object(create_objectcrystal_296(5013, 410), 3);
+    add_object(create_objectcrystal_296(4973, 410), 3);
+    add_object(create_objectcrystal_296(5013, 370), 3);
+    add_object(create_objectcrystal_296(4973, 370), 3);
+    add_object(create_objectcrystal_296(5013, 330), 3);
+    add_object(create_objectcrystal_296(4973, 330), 3);
+    add_object(create_objectcrystal_296(4933, 450), 3);
+    add_object(create_objectcrystal_296(4893, 450), 3);
+    add_object(create_objectcrystal_296(4933, 410), 3);
+    add_object(create_objectcrystal_296(4893, 410), 3);
+    add_object(create_objectcrystal_296(4933, 370), 3);
+    add_object(create_objectcrystal_296(4893, 370), 3);
+    add_object(create_objectcrystal_296(4933, 330), 3);
+    add_object(create_objectcrystal_296(4893, 330), 3);
+    add_object(create_objectcrystal_296(4853, 450), 3);
+    add_object(create_objectcrystal_296(4813, 450), 3);
+    add_object(create_objectcrystal_296(4853, 410), 3);
+    add_object(create_objectcrystal_296(4813, 410), 3);
+    add_object(create_objectcrystal_296(4853, 370), 3);
+    add_object(create_objectcrystal_296(4813, 370), 3);
+    add_object(create_objectcrystal_296(4853, 330), 3);
+    add_object(create_objectcrystal_296(4813, 330), 3);
+    add_object(create_objectcrystal_296(4773, 450), 3);
+    add_object(create_objectcrystal_296(4733, 450), 3);
+    add_object(create_objectcrystal_296(4773, 410), 3);
+    add_object(create_objectcrystal_296(4733, 410), 3);
+    add_object(create_objectcrystal_296(4773, 370), 3);
+    add_object(create_objectcrystal_296(4733, 370), 3);
+    add_object(create_objectcrystal_296(4773, 330), 3);
+    add_object(create_objectcrystal_296(4733, 330), 3);
+    add_object(create_objectcrystal_296(5013, 490), 3);
+    add_object(create_objectcrystal_296(4973, 490), 3);
+    add_object(create_objectcrystal_296(4933, 490), 3);
+    add_object(create_objectcrystal_296(4893, 490), 3);
+    add_object(create_objectcrystal_296(4853, 490), 3);
+    add_object(create_objectcrystal_296(4813, 490), 3);
+    add_object(create_objectcrystal_296(4773, 490), 3);
+    add_object(create_objectcrystal_296(4733, 490), 3);
+    add_object(create_objectcrystal_296(5013, 530), 3);
+    add_object(create_objectcrystal_296(4973, 530), 3);
+    add_object(create_objectcrystal_296(4933, 530), 3);
+    add_object(create_objectcrystal_296(4893, 530), 3);
+    add_object(create_objectcrystal_296(4853, 530), 3);
+    add_object(create_objectcrystal_296(4813, 530), 3);
+    add_object(create_objectcrystal_296(4773, 530), 3);
+    add_object(create_objectcrystal_296(4733, 530), 3);
+    add_object(create_objectcrystal_296(5013, 570), 3);
+    add_object(create_objectcrystal_296(4973, 570), 3);
+    add_object(create_objectcrystal_296(4933, 570), 3);
+    add_object(create_objectcrystal_296(4893, 570), 3);
+    add_object(create_objectcrystal_296(4853, 570), 3);
+    add_object(create_objectcrystal_296(4813, 570), 3);
+    add_object(create_objectcrystal_296(4773, 570), 3);
+    add_object(create_objectcrystal_296(4733, 570), 3);
+    add_object(create_objectcrystal_296(5053, 450), 3);
+    add_object(create_objectcrystal_296(5053, 410), 3);
+    add_object(create_objectcrystal_296(5053, 370), 3);
+    add_object(create_objectcrystal_296(5053, 330), 3);
+    add_object(create_objectcrystal_296(5053, 490), 3);
+    add_object(create_objectcrystal_296(5053, 530), 3);
+    add_object(create_objectcrystal_296(5053, 570), 3);
+    add_object(create_objectcrystal_296(4693, 450), 3);
+    add_object(create_objectcrystal_296(4693, 410), 3);
+    add_object(create_objectcrystal_296(4693, 370), 3);
+    add_object(create_objectcrystal_296(4693, 330), 3);
+    add_object(create_objectcrystal_296(4693, 490), 3);
+    add_object(create_objectcrystal_296(4693, 530), 3);
+    add_object(create_objectcrystal_296(4693, 570), 3);
+    add_object(create_objectcrystal_296(4653, 450), 3);
+    add_object(create_objectcrystal_296(4653, 410), 3);
+    add_object(create_objectcrystal_296(4653, 370), 3);
+    add_object(create_objectcrystal_296(4653, 330), 3);
+    add_object(create_objectcrystal_296(4653, 490), 3);
+    add_object(create_objectcrystal_296(4653, 530), 3);
+    add_object(create_objectcrystal_296(4653, 570), 3);
+    add_object(create_gimmickhangingmovingstopper_2086(9136, 728), 3);
+    add_object(create_gimmickhangingmovingsensor_2087(8233, 789), 3);
+    add_object(create_gimmickhangingmovingbar_2088(8232, 728), 3);
+    add_object(create_gimmickhangingmovingwheel_2089(8236, 732), 3);
+    add_object(create_layerchangeto0_422(8400, 928), 3);
+    add_object(create_layerchangeto0_422(8400, 992), 3);
+    add_object(create_layer0loop6_2094(8816, 768), 3);
+    add_object(create_layer0loop6_2094(8816, 672), 3);
+    add_object(create_layerchangeswitch2_1363(8400, 808), 3);
+    add_object(create_layerchangeswitch2_1363(8400, 744), 3);
+    add_object(create_layerchangeswitch2_1363(8400, 680), 3);
+    add_object(create_gimmickhangingmovingsensor_2087(8369, 549), 3);
+    add_object(create_gimmickhangingmovingbar_2088(8368, 488), 3);
+    add_object(create_gimmickhangingmovingwheel_2089(8372, 492), 3);
+    add_object(create_gimmickhangingmovingstopper_2086(9136, 488), 3);
+    add_object(create_yellowspringup_451(8944, 848), 3);
+    add_object(create_gimmickhangingidleswitch_1381(7145, 384), 3);
+    add_object(create_gachapondoor_1982(7064, 464), 3);
+    add_object(create_yellowspringup_451(6480, 528), 3);
+    add_object(create_yellowspringup_451(6448, 528), 3);
+    add_object(create_turningspring_2085(9936, 552), 3);
+    add_object(create_levelmovingplatform2_2092(9840, 712), 3);
+    add_object(create_levelmovingplatform2_2092(10240, 616), 3);
+    add_object(create_turningspring_2085(10400, 576), 3);
+    add_object(create_levelmovingplatform2_2092(9704, 784), 3);
+    add_object(create_levelmovingplatform2_2092(9936, 712), 3);
+    add_object(create_objectcrystal_296(8461, 562), 3);
+    add_object(create_objectcrystal_296(8525, 562), 3);
+    add_object(create_objectcrystal_296(8589, 562), 3);
+    add_object(create_objectcrystal_296(8653, 562), 3);
+    add_object(create_objectcrystal_296(8717, 562), 3);
+    add_object(create_objectcrystal_296(8781, 562), 3);
+    add_object(create_objectcrystal_296(8845, 562), 3);
+    add_object(create_objectcrystal_296(8909, 562), 3);
+    add_object(create_objectcrystal_296(9773, 186), 3);
+    add_object(create_objectcrystal_296(9733, 186), 3);
+    add_object(create_objectcrystal_296(9773, 146), 3);
+    add_object(create_objectcrystal_296(9733, 146), 3);
+    add_object(create_objectcrystal_296(9773, 106), 3);
+    add_object(create_objectcrystal_296(9733, 106), 3);
+    add_object(create_objectcrystal_296(9773, 66), 3);
+    add_object(create_objectcrystal_296(9733, 66), 3);
+    add_object(create_objectcrystal_296(9693, 186), 3);
+    add_object(create_objectcrystal_296(9653, 186), 3);
+    add_object(create_objectcrystal_296(9693, 146), 3);
+    add_object(create_objectcrystal_296(9653, 146), 3);
+    add_object(create_objectcrystal_296(9693, 106), 3);
+    add_object(create_objectcrystal_296(9653, 106), 3);
+    add_object(create_objectcrystal_296(9693, 66), 3);
+    add_object(create_objectcrystal_296(9653, 66), 3);
+    add_object(create_objectcrystal_296(9613, 186), 3);
+    add_object(create_objectcrystal_296(9573, 186), 3);
+    add_object(create_objectcrystal_296(9613, 146), 3);
+    add_object(create_objectcrystal_296(9573, 146), 3);
+    add_object(create_objectcrystal_296(9613, 106), 3);
+    add_object(create_objectcrystal_296(9573, 106), 3);
+    add_object(create_objectcrystal_296(9613, 66), 3);
+    add_object(create_objectcrystal_296(9573, 66), 3);
+    add_object(create_objectcrystal_296(9533, 186), 3);
+    add_object(create_objectcrystal_296(9493, 186), 3);
+    add_object(create_objectcrystal_296(9533, 146), 3);
+    add_object(create_objectcrystal_296(9493, 146), 3);
+    add_object(create_objectcrystal_296(9533, 106), 3);
+    add_object(create_objectcrystal_296(9493, 106), 3);
+    add_object(create_objectcrystal_296(9533, 66), 3);
+    add_object(create_objectcrystal_296(9493, 66), 3);
+    add_object(create_objectcrystal_296(9773, 226), 3);
+    add_object(create_objectcrystal_296(9733, 226), 3);
+    add_object(create_objectcrystal_296(9693, 226), 3);
+    add_object(create_objectcrystal_296(9653, 226), 3);
+    add_object(create_objectcrystal_296(9613, 226), 3);
+    add_object(create_objectcrystal_296(9573, 226), 3);
+    add_object(create_objectcrystal_296(9533, 226), 3);
+    add_object(create_objectcrystal_296(9493, 226), 3);
+    add_object(create_objectcrystal_296(9773, 266), 3);
+    add_object(create_objectcrystal_296(9733, 266), 3);
+    add_object(create_objectcrystal_296(9693, 266), 3);
+    add_object(create_objectcrystal_296(9653, 266), 3);
+    add_object(create_objectcrystal_296(9613, 266), 3);
+    add_object(create_objectcrystal_296(9573, 266), 3);
+    add_object(create_objectcrystal_296(9533, 266), 3);
+    add_object(create_objectcrystal_296(9493, 266), 3);
+    add_object(create_objectcrystal_296(9773, 306), 3);
+    add_object(create_objectcrystal_296(9733, 306), 3);
+    add_object(create_objectcrystal_296(9693, 306), 3);
+    add_object(create_objectcrystal_296(9653, 306), 3);
+    add_object(create_objectcrystal_296(9613, 306), 3);
+    add_object(create_objectcrystal_296(9573, 306), 3);
+    add_object(create_objectcrystal_296(9533, 306), 3);
+    add_object(create_objectcrystal_296(9493, 306), 3);
+    add_object(create_objectcrystal_296(9813, 186), 3);
+    add_object(create_objectcrystal_296(9813, 146), 3);
+    add_object(create_objectcrystal_296(9813, 106), 3);
+    add_object(create_objectcrystal_296(9813, 66), 3);
+    add_object(create_objectcrystal_296(9813, 226), 3);
+    add_object(create_objectcrystal_296(9813, 266), 3);
+    add_object(create_objectcrystal_296(9813, 306), 3);
+    add_object(create_objectcrystal_296(9453, 186), 3);
+    add_object(create_objectcrystal_296(9453, 146), 3);
+    add_object(create_objectcrystal_296(9453, 106), 3);
+    add_object(create_objectcrystal_296(9453, 66), 3);
+    add_object(create_objectcrystal_296(9453, 226), 3);
+    add_object(create_objectcrystal_296(9453, 266), 3);
+    add_object(create_objectcrystal_296(9453, 306), 3);
+    add_object(create_objectcrystal_296(9413, 186), 3);
+    add_object(create_objectcrystal_296(9413, 146), 3);
+    add_object(create_objectcrystal_296(9413, 106), 3);
+    add_object(create_objectcrystal_296(9413, 66), 3);
+    add_object(create_objectcrystal_296(9413, 226), 3);
+    add_object(create_objectcrystal_296(9413, 266), 3);
+    add_object(create_objectcrystal_296(9413, 306), 3);
+    add_object(create_layerchangeswitch_421(8976, 608), 3);
+    add_object(create_layerchangeswitch_421(8976, 672), 3);
+    add_object(create_layerchangeswitch_421(8976, 736), 3);
+    add_object(create_layerchangeswitch_421(8976, 800), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheelpiece_1844(5936, 384), 3);
+    add_object(create_levelferriswheel1_1889(5936, 384), 3);
+    add_object(create_levelferriswheel2_1890(5936, 384), 3);
+    add_object(create_levelferriswheel3_1891(5936, 384), 3);
+    add_object(create_levelferriswheel4_1892(5936, 384), 3);
+    add_object(create_objectdiscoball_2080(5537, 440), 3);
+    add_object(create_objectdiscoball_2080(5921, 360), 3);
+    add_object(create_keyboard_2065(9648, 1240), 3);
+    add_object(create_keyboard_2065(9600, 1240), 3);
+    add_object(create_keyboard_2065(9552, 1240), 3);
+    add_object(create_keyboard_2065(9504, 1240), 3);
+    add_object(create_keyboard_2065(9456, 1240), 3);
+    add_object(create_keyboard_2065(9408, 1240), 3);
+    add_object(create_keyboard_2065(9360, 1240), 3);
+    add_object(create_keyboard_2065(9312, 1240), 3);
+    add_object(create_monitorcrate_426(8912, 1024), 3);
+    add_object(create_levelmovingplatform2_2092(10032, 712), 3);
+    add_object(create_levelmovingplatform2_2092(10144, 616), 3);
+    add_object(create_gimmickclothesline_2095(1720, 692), 3);
+    add_object(create_gimmickhanginglongsensor2_1865(2160, 700), 3);
+    add_object(create_gimmickhanginglongsensor2_1865(1640, 700), 3);
+    add_object(create_gimmickclothesline_2095(1792, 692), 3);
+    add_object(create_gimmickclothesline_2095(1864, 692), 3);
+    add_object(create_gimmickclothesline_2095(1936, 692), 3);
+    add_object(create_gimmickclothesline_2095(2008, 692), 3);
+    add_object(create_gimmickclothesline_2095(2080, 692), 3);
+    add_object(create_gimmickclothesline_2095(2152, 692), 3);
+    add_object(create_gimmickhanginglongsensor2_1865(4480, 892), 3);
+    add_object(create_gimmickhanginglongsensor2_1865(3960, 892), 3);
+    add_object(create_gimmickclothesline_2095(4040, 884), 3);
+    add_object(create_gimmickclothesline_2095(4112, 884), 3);
+    add_object(create_gimmickclothesline_2095(4184, 884), 3);
+    add_object(create_gimmickclothesline_2095(4256, 884), 3);
+    add_object(create_gimmickclothesline_2095(4328, 884), 3);
+    add_object(create_gimmickclothesline_2095(4400, 884), 3);
+    add_object(create_gimmickclothesline_2095(4472, 884), 3);
+    add_object(create_gimmickhanginglongsensor2_1865(8800, 732), 3);
+    add_object(create_gimmickhanginglongsensor2_1865(8280, 732), 3);
+    add_object(create_gimmickclothesline_2095(8360, 724), 3);
+    add_object(create_gimmickclothesline_2095(8432, 724), 3);
+    add_object(create_gimmickclothesline_2095(8504, 724), 3);
+    add_object(create_gimmickclothesline_2095(8576, 724), 3);
+    add_object(create_gimmickclothesline_2095(8648, 724), 3);
+    add_object(create_gimmickclothesline_2095(8720, 724), 3);
+    add_object(create_gimmickclothesline_2095(8792, 724), 3);
+    add_object(create_gimmickhanginglongsensor2_1865(9040, 492), 3);
+    add_object(create_gimmickhanginglongsensor2_1865(8392, 492), 3);
+    add_object(create_gimmickclothesline_2095(8672, 484), 3);
+    add_object(create_gimmickclothesline_2095(8744, 484), 3);
+    add_object(create_gimmickclothesline_2095(8816, 484), 3);
+    add_object(create_gimmickclothesline_2095(8888, 484), 3);
+    add_object(create_gimmickclothesline_2095(8960, 484), 3);
+    add_object(create_gimmickclothesline_2095(9032, 484), 3);
+    add_object(create_gimmickclothesline_2095(8472, 484), 3);
+    add_object(create_gimmickclothesline_2095(8528, 484), 3);
+    add_object(create_gimmickclothesline_2095(8600, 484), 3);
+    add_object(create_gimmickhanginglongsensor2_1865(8952, 732), 3);
+    add_object(create_gimmickclothesline_2095(9032, 724), 3);
+    add_object(create_gimmickhanginglongsensor2_1865(9040, 732), 3);
+    add_object(create_objectcrystal_296(9373, 186), 3);
+    add_object(create_objectcrystal_296(9373, 146), 3);
+    add_object(create_objectcrystal_296(9373, 106), 3);
+    add_object(create_objectcrystal_296(9373, 66), 3);
+    add_object(create_objectcrystal_296(9333, 186), 3);
+    add_object(create_objectcrystal_296(9293, 186), 3);
+    add_object(create_objectcrystal_296(9333, 146), 3);
+    add_object(create_objectcrystal_296(9293, 146), 3);
+    add_object(create_objectcrystal_296(9333, 106), 3);
+    add_object(create_objectcrystal_296(9293, 106), 3);
+    add_object(create_objectcrystal_296(9333, 66), 3);
+    add_object(create_objectcrystal_296(9293, 66), 3);
+    add_object(create_objectcrystal_296(9373, 226), 3);
+    add_object(create_objectcrystal_296(9333, 226), 3);
+    add_object(create_objectcrystal_296(9293, 226), 3);
+    add_object(create_objectcrystal_296(9373, 266), 3);
+    add_object(create_objectcrystal_296(9333, 266), 3);
+    add_object(create_objectcrystal_296(9293, 266), 3);
+    add_object(create_objectcrystal_296(9373, 306), 3);
+    add_object(create_objectcrystal_296(9333, 306), 3);
+    add_object(create_objectcrystal_296(9293, 306), 3);
+    add_object(create_objectcrystal_296(9253, 186), 3);
+    add_object(create_objectcrystal_296(9253, 146), 3);
+    add_object(create_objectcrystal_296(9253, 106), 3);
+    add_object(create_objectcrystal_296(9253, 66), 3);
+    add_object(create_objectcrystal_296(9253, 226), 3);
+    add_object(create_objectcrystal_296(9253, 266), 3);
+    add_object(create_objectcrystal_296(9253, 306), 3);
+    add_object(create_objectcrystal_296(9213, 186), 3);
+    add_object(create_objectcrystal_296(9213, 146), 3);
+    add_object(create_objectcrystal_296(9213, 106), 3);
+    add_object(create_objectcrystal_296(9213, 66), 3);
+    add_object(create_objectcrystal_296(9213, 226), 3);
+    add_object(create_objectcrystal_296(9213, 266), 3);
+    add_object(create_objectcrystal_296(9213, 306), 3);
+    add_object(create_enemyghettoshell_2096(8303, 1040), 3);
+    add_object(create_enemyghettoshell_2096(1007, 1040), 3);
+    add_object(create_enemyghettoshell_2096(1263, 1232), 3);
+    add_object(create_enemyghettoshell_2096(6559, 1136), 3);
+    add_object(create_enemyghettoshell_2096(11279, 560), 3);
+    add_object(create_objectfuel_545(7444, 1044), 3);
+    add_object(create_monitorearthshield_343(496, 640), 3);
+    add_object(create_gimmickhangingidleswitch_1381(6937, 384), 3);
+    add_object(create_gachapondoor_1982(6856, 464), 3);
+    add_object(create_levelmovingplatform2_2092(6320, 376), 3);
+    add_object(create_levelmovingplatform2_2092(6528, 312), 3);
+    add_object(create_levelmovingplatform2_2092(6856, 248), 3);
+    add_object(create_levelmovingplatform2_2092(7072, 248), 3);
+    add_object(create_objectpetal_319(6833, 201), 3);
+    add_object(create_objectpetal_319(6881, 201), 3);
+    add_object(create_objectpetal_319(7049, 201), 3);
+    add_object(create_objectpetal_319(7097, 201), 3);
+    add_object(create_objectjumppad_1634(7344, 208), 3);
+    add_object(create_objectjumppad_1634(7200, 496), 3);
+    add_object(create_gimmickairballoon_2097(10656, 896), 3);
+    add_object(create_gimmickhangingidleballoon_2098(10657, 944), 3);
+    add_object(create_monitorkeystone_579(11376, 1024), 3);
+    add_object(create_gimmickairballoon_2097(10208, 1096), 3);
+    add_object(create_gimmickhangingidleballoon_2098(10209, 1144), 3);
+    add_object(create_arrowlight_2021(10744, 976), 3);
+    add_object(create_arrowlight_2021(10744, 912), 3);
+    add_object(create_arrowlight_2021(10744, 848), 3);
+    add_object(create_arrowlight_2021(10744, 784), 3);
+    add_object(create_arrowlight_2021(10744, 720), 3);
+    add_object(create_arrowlight_2021(10744, 656), 3);
+    add_object(create_yellowspringupleft_449(11072, 1048), 3);
+    add_object(create_monitorcrate_426(240, 640), 3);
+    add_object(create_monitorcrate_426(272, 640), 3);
+    add_object(create_monitorinvincibility_425(176, 640), 3);
+    add_object(create_monitorcrate_426(8880, 1024), 3);
+    add_object(create_escalatorright_2091(644, 1184), 3);
+    add_object(create_escalatorright_2091(676, 1152), 3);
+    add_object(create_escalatorright_2091(708, 1120), 3);
+    add_object(create_escalatorright_2091(740, 1088), 3);
+    add_object(create_escalatorright_2091(772, 1056), 3);
+    add_object(create_escalatorright_2091(612, 1216), 3);
+    add_object(create_escalatorright_2091(1220, 992), 3);
+    add_object(create_escalatorright_2091(1252, 960), 3);
+    add_object(create_escalatorright_2091(1284, 928), 3);
+    add_object(create_escalatorright_2091(1316, 896), 3);
+    add_object(create_escalatorright_2091(1348, 864), 3);
+    add_object(create_escalatorleft_2076(1444, 1184), 3);
+    add_object(create_escalatorleft_2076(1412, 1152), 3);
+    add_object(create_escalatorleft_2076(1380, 1120), 3);
+    add_object(create_escalatorleft_2076(1348, 1088), 3);
+    add_object(create_escalatorleft_2076(1316, 1056), 3);
+    add_object(create_escalatorleft_2076(2468, 992), 3);
+    add_object(create_escalatorleft_2076(2436, 960), 3);
+    add_object(create_escalatorleft_2076(2404, 928), 3);
+    add_object(create_escalatorleft_2076(2372, 896), 3);
+    add_object(create_escalatorleft_2076(2340, 864), 3);
+    add_object(create_escalatorright_2091(6884, 1088), 3);
+    add_object(create_escalatorright_2091(6916, 1056), 3);
+    add_object(create_escalatorright_2091(6948, 1024), 3);
+    add_object(create_escalatorright_2091(6980, 992), 3);
+    add_object(create_escalatorright_2091(7012, 960), 3);
+    add_object(create_escalatorright_2091(7044, 928), 3);
+    add_object(create_escalatorright_2091(7076, 896), 3);
+    add_object(create_escalatorright_2091(7108, 864), 3);
+    add_object(create_objecttaostone_549(5939, 1106), 3);
+    add_object(create_enemycoilhead_1906(5936, 598), 3);
+    add_object(create_savedata_28(-104, 16), 3);
+    add_object(create_mapdata2_32(-432, 240), 3);
+    add_background_object(create_escalatorback1_2036(592, 1216), 4);
+    add_background_object(create_escalatorback1_2036(1168, 1024), 4);
+    add_background_object(create_escalatorback4_2040(2480, 1024), 4);
+    add_background_object(create_escalatorback2_2037(624, 1184), 4);
+    add_background_object(create_escalatorback2_2037(656, 1152), 4);
+    add_background_object(create_escalatorback2_2037(688, 1120), 4);
+    add_background_object(create_escalatorback5_2041(2448, 992), 4);
+    add_background_object(create_escalatorback2_2037(720, 1088), 4);
+    add_background_object(create_escalatorback2_2037(752, 1056), 4);
+    add_background_object(create_escalatorback2_2037(1328, 864), 4);
+    add_background_object(create_escalatorback2_2037(1296, 896), 4);
+    add_background_object(create_escalatorback2_2037(1264, 928), 4);
+    add_background_object(create_escalatorback2_2037(1232, 960), 4);
+    add_background_object(create_escalatorback2_2037(1200, 992), 4);
+    add_background_object(create_escalatorback3_2039(784, 1032), 4);
+    add_background_object(create_escalatorback3_2039(1360, 840), 4);
+    add_background_object(create_escalatorback6_2042(2296, 840), 4);
+    add_background_object(create_escalatorback5_2041(2416, 960), 4);
+    add_background_object(create_escalatorback5_2041(2384, 928), 4);
+    add_background_object(create_escalatorback5_2041(2352, 896), 4);
+    add_background_object(create_escalatorback5_2041(2320, 864), 4);
+    add_background_object(create_escalatorback4_2040(1456, 1216), 4);
+    add_background_object(create_escalatorback5_2041(1424, 1184), 4);
+    add_background_object(create_escalatorback6_2042(1272, 1032), 4);
+    add_background_object(create_escalatorback5_2041(1392, 1152), 4);
+    add_background_object(create_escalatorback5_2041(1360, 1120), 4);
+    add_background_object(create_escalatorback5_2041(1328, 1088), 4);
+    add_background_object(create_escalatorback5_2041(1296, 1056), 4);
+    add_background_object(create_fnstonetreebase_2023(624, 1232), 4);
+    add_background_object(create_birchtree_1970(608, 1104), 4);
+    add_background_object(create_teetertotteraxle_841(8608, 984), 4);
+    add_background_object(create_hamstertunnel2_2099(4848, 912), 4);
+    add_background_object(create_hamstertunnel6_2100(5040, 912), 4);
+    add_background_object(create_hamstertunnel5_2101(4912, 920), 4);
+    add_background_object(create_hamstertunnel5_2101(4976, 920), 4);
+    add_background_object(create_hamstertunnel7_2102(5048, 848), 4);
+    add_background_object(create_hamstertunnel7_2102(5048, 784), 4);
+    add_background_object(create_hamstertunnel2_2099(5744, 624), 4);
+    add_background_object(create_hamstertunnel5_2101(5808, 632), 4);
+    add_background_object(create_hamstertunnel2_2099(6064, 624), 4);
+    add_background_object(create_hamstertunnel5_2101(6000, 632), 4);
+    add_background_object(create_hamstertunnel5_2101(5872, 632), 4);
+    add_background_object(create_hamstertunnel5_2101(5936, 632), 4);
+    add_background_object(create_dragonslope1_1826(6208, 760), 4);
+    add_background_object(create_dragonslope1_1826(6256, 808), 4);
+    add_background_object(create_dragonslope1_1826(6304, 856), 4);
+    add_background_object(create_hamstertunnel5_2101(6064, 1096), 4);
+    add_background_object(create_hamstertunnel5_2101(6000, 1096), 4);
+    add_background_object(create_escalatorback1_2036(6832, 1120), 4);
+    add_background_object(create_escalatorback2_2037(6896, 1056), 4);
+    add_background_object(create_escalatorback2_2037(6864, 1088), 4);
+    add_background_object(create_escalatorback2_2037(7088, 864), 4);
+    add_background_object(create_escalatorback2_2037(7056, 896), 4);
+    add_background_object(create_escalatorback2_2037(7024, 928), 4);
+    add_background_object(create_escalatorback2_2037(6992, 960), 4);
+    add_background_object(create_escalatorback2_2037(6960, 992), 4);
+    add_background_object(create_escalatorback2_2037(6928, 1024), 4);
+    add_background_object(create_escalatorback3_2039(7120, 840), 4);
+    add_background_object(create_hamstertunnel6_2100(7088, 1088), 4);
+    add_background_object(create_hamstertunnel5_2101(7024, 1096), 4);
+    add_background_object(create_hamstertunnel7_2102(7096, 1024), 4);
+    add_background_object(create_mallfloor3_2015(4848, 976), 4);
+    add_background_object(create_mallfloor3_2015(4976, 976), 4);
+    add_background_object(create_knightstatue_2103(6384, 472), 4);
+    add_background_object(create_knightstatue_2103(7776, 792), 4);
+    add_background_object(create_mallfloor1_2016(8816, 768), 4);
+    add_background_object(create_mallfloor1_2016(8816, 672), 4);
+    add_background_object(create_mallfloor6_2045(8816, 816), 4);
+    add_background_object(create_mallfloor6_2045(8816, 768), 4);
+    add_background_object(create_mallfloor6_2045(8816, 720), 4);
+    add_background_object(create_mallfloor6_2045(8816, 672), 4);
+    add_background_object(create_mallfloor6_2045(8928, 816), 4);
+    add_background_object(create_mallfloor6_2045(8928, 768), 4);
+    add_background_object(create_mallfloor6_2045(8928, 720), 4);
+    add_background_object(create_mallfloor6_2045(8928, 672), 4);
+    add_background_object(create_mallfloor3_2015(11104, 1008), 4);
+    add_background_object(create_mallfloor1_2016(11104, 912), 4);
+    add_background_object(create_mallfloor6_2045(11104, 912), 4);
+    add_background_object(create_mallfloor6_2045(11216, 912), 4);
+    add_background_object(create_mallfloor6_2045(11104, 960), 4);
+    add_background_object(create_mallfloor6_2045(11216, 960), 4);
+    add_background_object(create_mallfloor1_2016(11120, 1056), 4);
+    add_background_object(create_mallfloor6_2045(11104, 1008), 4);
+    add_background_object(create_mallfloor6_2045(11216, 1008), 4);
+    add_background_object(create_mallfloor1_2016(11104, 816), 4);
+    add_background_object(create_mallfloor6_2045(11104, 816), 4);
+    add_background_object(create_mallfloor6_2045(11216, 816), 4);
+    add_background_object(create_mallfloor6_2045(11104, 864), 4);
+    add_background_object(create_mallfloor6_2045(11216, 864), 4);
+    add_background_object(create_mallfloor1_2016(11104, 720), 4);
+    add_background_object(create_mallfloor6_2045(11104, 720), 4);
+    add_background_object(create_mallfloor6_2045(11216, 720), 4);
+    add_background_object(create_mallfloor6_2045(11104, 768), 4);
+    add_background_object(create_mallfloor6_2045(11216, 768), 4);
+    add_background_object(create_mallfloor1_2016(11104, 624), 4);
+    add_background_object(create_mallfloor6_2045(11104, 624), 4);
+    add_background_object(create_mallfloor6_2045(11216, 624), 4);
+    add_background_object(create_mallfloor6_2045(11104, 672), 4);
+    add_background_object(create_mallfloor6_2045(11216, 672), 4);
+    add_background_object(create_separatormasterobjects_389(-176, -32), 5);
+    add_background_object(create_separatormasterobjects2_12(-480, 152), 5);
+    add_background_object(create_separatorplayerobjects_390(-176, 112), 5);
+    add_background_object(create_separatorlayerchange_391(-320, -32), 5);
+    add_background_object(create_separatorsprings_392(-344, 152), 5);
+    add_background_object(create_separatoreffects_393(-544, -32), 5);
+    add_background_object(create_separatorwater_394(-593, 352), 5);
+    add_background_object(create_separatormonitors_395(-248, -32), 5);
+    add_background_object(create_separatorrings_396(-312, 56), 5);
+    add_background_object(create_separatorspikes_573(-216, 376), 5);
+    add_object(create_addtimebonus_397(-288, -72), 5);
+    add_object(create_playerskinmillatail_398(-83, 273), 5);
+    add_object(create_playerskincarolbike_399(-112, 264), 5);
+    add_object(create_playerskinmilla_463(-83, 273), 5);
+    add_object(create_playerskincaroltail_461(-112, 273), 5);
+    add_object(create_playerskincarol_462(-108, 273), 5);
+    add_object(create_playerskinspade_436(-130, 273), 5);
+    add_object(create_playercharactersensor_400(-155, 188), 5);
+    add_object(create_mastergroupsa_401(-168, -8), 5);
+    add_object(create_mastergroupsb_402(-152, -8), 5);
+    add_object(create_generalanglechanger75_403(-168, 48), 5);
+    add_object(create_playermovementvalues_257(-168, 136), 5);
+    add_object(create_playeractionvaluesa_404(-144, 136), 5);
+    add_object(create_playeractionvaluesb_405(-144, 144), 5);
+    add_object(create_playerothers_131(-120, 136), 5);
+    add_object(create_playerinput_19(-440, 176), 5);
+    add_object(create_player_406(-123, 213), 5);
+    add_object(create_playersensorleft_407(-116, 172), 5);
+    add_object(create_playersensorleftbig_408(-107, 173), 5);
+    add_object(create_playersensorright_409(-92, 172), 5);
+    add_object(create_playersensorrightbig_410(-83, 173), 5);
+    add_object(create_playersensortop_411(-116, 188), 5);
+    add_object(create_playersensortopbig_412(-107, 189), 5);
+    add_object(create_playersensorbottom_413(-92, 188), 5);
+    add_object(create_playersensorbottombig_414(-83, 189), 5);
+    add_object(create_playersensorslopes_415(-67, 173), 5);
+    add_object(create_playersensorplatform_416(-67, 189), 5);
+    add_object(create_playersensorleftangle_417(-159, 241), 5);
+    add_object(create_playersensorrightangle_418(-151, 241), 5);
+    add_object(create_playersensorleftedge_419(-159, 209), 5);
+    add_object(create_playersensorrightedge_420(-151, 209), 5);
+    add_object(create_layerchangeswitch_421(-312, -8), 5);
+    add_object(create_layerchangeto0_422(-296, -8), 5);
+    add_object(create_layerchangeto1_423(-280, -8), 5);
+    add_object(create_objectpetal_319(-295, 81), 5);
+    add_object(create_monitorbroken_347(-248, -16), 5);
+    add_object(create_monitorrings_424(-248, 16), 5);
+    add_object(create_monitorcrystals_341(-248, 48), 5);
+    add_object(create_monitorfireshield_345(-248, 80), 5);
+    add_object(create_monitormetalshield_346(-248, 112), 5);
+    add_object(create_monitorwatershield_344(-248, 144), 5);
+    add_object(create_monitorinvincibility_425(-248, 176), 5);
+    add_object(create_monitoricon_348(-248, -13), 5);
+    add_object(create_monitorcrate_426(-248, 208), 5);
+    add_object(create_monitor1up_427(-248, 240), 5);
+    add_object(create_monitorbomb_580(-248, 272), 5);
+    add_object(create_effectsdust01_349(-383, 25), 5);
+    add_object(create_hazardspikesup_1893(-208, 392), 5);
+    add_object(create_hazardspikesdown_1050(-168, 392), 5);
+    add_object(create_hazardspikesleft_1017(-128, 392), 5);
+    add_object(create_hazardspikesright_1051(-88, 392), 5);
+    add_object(create_playergimmickactions_430(-96, 136), 5);
+    add_object(create_generalwater_431(-585, 384), 5);
+    add_object(create_generalwaterhorizon_432(-585, 383), 5);
+    add_object(create_effectswatersplash_433(-360, 25), 5);
+    add_object(create_playerskinsashhair_434(-145, 273), 5);
+    add_object(create_playerskinsash_435(-147, 275), 5);
+    add_object(create_cameralimitbossbottom_437(7232, -113), 5);
+    add_object(create_cameralimitbossleft_438(7032, -248), 5);
+    add_object(create_cameralimitbossright_439(7383, -248), 5);
+    add_object(create_cameralimitbosstop_440(7216, -368), 5);
+    add_object(create_scorevalues_442(-376, -72), 5);
+    add_object(create_obj1up_354(-528, 45), 5);
+    add_object(create_obj200pts_355(-512, 45), 5);
+    add_object(create_obj500pts_443(-488, 45), 5);
+    add_object(create_ringsparkle_147(-433, 50), 5);
+    add_object(create_sparkle1_317(-433, 103), 5);
+    add_object(create_sparkle5_353(-433, 134), 5);
+    add_object(create_sparkle2_350(-401, 103), 5);
+    add_object(create_sparkle3_351(-369, 103), 5);
+    add_object(create_sparkle4_352(-337, 103), 5);
+    add_object(create_controllermusic_136(-192, -88), 5);
+    add_object(create_stringparser_444(-72, -88), 5);
+    add_object(create_bubblenumbers_446(-464, 87), 5);
+    add_object(create_mastercamera_447(-136, -8), 5);
+    add_object(create_masterinput_20(-464, 176), 5);
+    add_object(create_masterlevel_37(-120, -8), 5);
+    add_object(create_masterringloss_448(-104, -8), 5);
+    add_object(create_thunderspark_356(-400, 40), 5);
+    add_object(create_yellowspringupleft_449(-296, 304), 5);
+    add_object(create_yellowspringupright_450(-296, 264), 5);
+    add_object(create_yellowspringup_451(-296, 184), 5);
+    add_object(create_yellowspringright_452(-280, 224), 5);
+    add_object(create_yellowspringleft_453(-296, 224), 5);
+    add_object(create_yellowspringdown_454(-296, 200), 5);
+    add_object(create_redspringupright_455(-336, 264), 5);
+    add_object(create_redspringupleft_456(-336, 304), 5);
+    add_object(create_redspringup_457(-336, 184), 5);
+    add_object(create_redspringright_458(-320, 224), 5);
+    add_object(create_redspringleft_459(-336, 224), 5);
+    add_object(create_redspringdown_460(-336, 200), 5);
+    add_object(create_monitorwoodshield_342(-216, 112), 5);
+    add_object(create_monitorearthshield_343(-216, 144), 5);
+    add_object(create_inputsp1_21(-416, 176), 5);
+    add_object(create_globalinputdata_22(-392, 176), 5);
+    add_object(create_layerchangeswitch2_1363(-328, -8), 5);
+    add_object(create_objectbike_339(-216, 320), 5);
+    add_object(create_playerreflect_464(-64, 232), 5);
+    add_object(create_playerdig_465(-56, 242), 5);
+    add_object(create_enemylimiter_367(2389, 850), 5);
+    add_object(create_playerskintorquearm_466(-88, 224), 5);
+    add_object(create_playerskintorque_467(-68, 273), 5);
+    add_object(create_functionmusic_243(-152, -88), 5);
+    add_object(create_queuemusic_244(-112, -88), 5);
+    add_object(create_mapdata_30(-432, 232), 5);
+    add_object(create_windowcontrol_27(-432, 200), 5);
+    add_object(create_recorddata_34(-432, 248), 5);
+    add_object(create_guiicon_469(135, 12), 6);
+    add_object(create_guiscoretimerings_468(8, 8), 6);
+    add_object(create_guiweaponslot_472(304, -96), 6);
+    add_object(create_guienergy_132(16, 10), 6);
+    add_object(create_guitimermilli_377(309, 19), 6);
+    add_object(create_guicrystal_128(206, 19), 6);
+    add_object(create_guitimermilli2_378(299, 19), 6);
+    add_object(create_guitimers_379(283, 19), 6);
+    add_object(create_guitimers2_380(273, 19), 6);
+    add_object(create_guitimerm_381(257, 19), 6);
+    add_object(create_guitimerm2_382(247, 19), 6);
+    add_object(create_guirings_130(8, 19), 6);
+    add_object(create_guilives_471(164, 19), 6);
+    add_object(create_guipause_470(0, 101), 6);
+    add_object(create_guiweaponslot_472(288, -96), 6);
+    add_object(create_guiweaponslot_472(272, -96), 6);
+    add_object(create_guiweaponslot_472(256, -96), 6);
+    add_object(create_guiweaponslot_472(240, -96), 6);
+    add_object(create_crystal_473(-53, 141), 6);
+    add_object(create_guipowercard_474(91, 7), 6);
+    add_object(create_guipowercard_474(75, 7), 6);
+    add_object(create_guipowercard_474(59, 7), 6);
+    add_object(create_guipowercard_474(43, 7), 6);
+    add_object(create_guipowercard_474(27, 7), 6);
+    add_object(create_guitimer_581(216, 0), 6);
+    add_object(create_timebonustotal_477(-256, -72), 7);
+    add_object(create_levelcardfade_478(0, 0), 7);
+    add_object(create_levelcardfade2_24(-328, -336), 7);
+    add_object(create_levelcardintro1_481(16, -240), 7);
+    add_object(create_levelcardintro2_778(0, 248), 7);
+    add_object(create_levelcardintro3_777(0, 248), 7);
+    add_object(create_levelcardgameover_479(0, 256), 7);
+    add_object(create_guilifebasemeter_133(0, 0), 7);
+    loop_itm_running = false;
+    loop_itm_index = 0;
+    loop_sound_kick1_running = false;
+    loop_sound_kick1_index = 0;
+    loop_sound_kick0_running = false;
+    loop_sound_kick0_index = 0;
+    loop_sound_kick2_running = false;
+    loop_sound_kick2_index = 0;
+    loop_sound_idle3_running = false;
+    loop_sound_idle3_index = 0;
+    loop_sound_idle5_running = false;
+    loop_sound_idle5_index = 0;
+    loop_sound_idle7_running = false;
+    loop_sound_idle7_index = 0;
+    loop_spawn_rings_running = false;
+    loop_spawn_rings_index = 0;
+    loop_player01slopesup_running = false;
+    loop_player01slopesup_index = 0;
+    loop_iterate_pushables_running = false;
+    loop_iterate_pushables_index = 0;
+    loop_death_running = false;
+    loop_death_index = 0;
+    loop_lamp_running = false;
+    loop_lamp_index = 0;
+    loop_cutscene_end_running = false;
+    loop_cutscene_end_index = 0;
+    loop_player01slopesdown_running = false;
+    loop_player01slopesdown_index = 0;
+    loop_player01detectsensoredges_running = false;
+    loop_player01detectsensoredges_index = 0;
+    loop_gui_shiftdown_running = false;
+    loop_gui_shiftdown_index = 0;
+    loop_rings_ringloss_step_running = false;
+    loop_rings_ringloss_step_index = 0;
+    loop_return_running = false;
+    loop_return_index = 0;
+    loop_p3_running = false;
+    loop_p3_index = 0;
+    loop_rise_running = false;
+    loop_rise_index = 0;
+    loop_p0_running = false;
+    loop_p0_index = 0;
+    loop_play_music_3_running = false;
+    loop_play_music_3_index = 0;
+    loop_p6_running = false;
+    loop_p6_index = 0;
+    loop_restart_running = false;
+    loop_restart_index = 0;
+    loop_p7_running = false;
+    loop_p7_index = 0;
+    loop_p4_running = false;
+    loop_p4_index = 0;
+    loop_p5_running = false;
+    loop_p5_index = 0;
+    loop_process_call_unlock_music_running = false;
+    loop_process_call_unlock_music_index = 0;
+    loop_player01detectsensorbottom_running = false;
+    loop_player01detectsensorbottom_index = 0;
+    loop_monitorsunstuckfromceiling_running = false;
+    loop_monitorsunstuckfromceiling_index = 0;
+    loop_spawndebris_running = false;
+    loop_spawndebris_index = 0;
+    loop_process_call_fadeout_music_running = false;
+    loop_process_call_fadeout_music_index = 0;
+    loop_sound_help_running = false;
+    loop_sound_help_index = 0;
+    loop_process_call_reset_music_running = false;
+    loop_process_call_reset_music_index = 0;
+    loop_petal_loss_running = false;
+    loop_petal_loss_index = 0;
+    loop_player01_interruption_action_running = false;
+    loop_player01_interruption_action_index = 0;
+    loop_dig_crystals_running = false;
+    loop_dig_crystals_index = 0;
+    loop_collect_item_running = false;
+    loop_collect_item_index = 0;
+    loop_iterate_query_me_stop_running = false;
+    loop_iterate_query_me_stop_index = 0;
+    loop_record_inputs_running = false;
+    loop_record_inputs_index = 0;
+    loop_reposition_skin_running = false;
+    loop_reposition_skin_index = 0;
+    loop_sound_explode8_running = false;
+    loop_sound_explode8_index = 0;
+    loop_sink_running = false;
+    loop_sink_index = 0;
+    loop_bs_running = false;
+    loop_bs_index = 0;
+    loop_sound_pounce_running = false;
+    loop_sound_pounce_index = 0;
+    loop_process_call_fadein_music_running = false;
+    loop_process_call_fadein_music_index = 0;
+    loop_process_call_lock_music_running = false;
+    loop_process_call_lock_music_index = 0;
+    loop_process_call_unqueue_music_running = false;
+    loop_process_call_unqueue_music_index = 0;
+    loop_p2_running = false;
+    loop_p2_index = 0;
+    loop_sound_cyclone0_running = false;
+    loop_sound_cyclone0_index = 0;
+    loop_sound_hurt3_running = false;
+    loop_sound_hurt3_index = 0;
+    loop_player01detectsensortop_running = false;
+    loop_player01detectsensortop_index = 0;
+    loop_sound_explode1_running = false;
+    loop_sound_explode1_index = 0;
+    loop_sound_hurt1_running = false;
+    loop_sound_hurt1_index = 0;
+    loop_process_call_play_music_running = false;
+    loop_process_call_play_music_index = 0;
+    loop_stop_voices_running = false;
+    loop_stop_voices_index = 0;
+    loop_sound_stoppush_running = false;
+    loop_sound_stoppush_index = 0;
+    loop_sound_jump_running = false;
+    loop_sound_jump_index = 0;
+    loop_cp_running = false;
+    loop_cp_index = 0;
+    loop_player01detectcharactersensor_running = false;
+    loop_player01detectcharactersensor_index = 0;
+    loop_player01detectangle_running = false;
+    loop_player01detectangle_index = 0;
+    loop_sound_explode3_running = false;
+    loop_sound_explode3_index = 0;
+    loop_sound_explode2_running = false;
+    loop_sound_explode2_index = 0;
+    loop_import_deadzones_running = false;
+    loop_import_deadzones_index = 0;
+    loop_sound_explode0_running = false;
+    loop_sound_explode0_index = 0;
+    loop_sound_explode7_running = false;
+    loop_sound_explode7_index = 0;
+    loop_sound_explode6_running = false;
+    loop_sound_explode6_index = 0;
+    loop_sound_explode5_running = false;
+    loop_sound_explode5_index = 0;
+    loop_sound_explode4_running = false;
+    loop_sound_explode4_index = 0;
+    loop_sound_die_running = false;
+    loop_sound_die_index = 0;
+    loop_player01allsensors_running = false;
+    loop_player01allsensors_index = 0;
+    loop_sound_cantmoveit_running = false;
+    loop_sound_cantmoveit_index = 0;
+    loop_create_links_1_running = false;
+    loop_create_links_1_index = 0;
+    loop_sound_hurt2_running = false;
+    loop_sound_hurt2_index = 0;
+    loop_player01detectsensormain_running = false;
+    loop_player01detectsensormain_index = 0;
+    loop_sound_attack1_running = false;
+    loop_sound_attack1_index = 0;
+    loop_sound_attack0_running = false;
+    loop_sound_attack0_index = 0;
+    loop_sound_attack3_running = false;
+    loop_sound_attack3_index = 0;
+    loop_sound_attack2_running = false;
+    loop_sound_attack2_index = 0;
+    loop_link_objects_1_running = false;
+    loop_link_objects_1_index = 0;
+    loop_rings_ringloss_running = false;
+    loop_rings_ringloss_index = 0;
+    loop_play_music_0_running = false;
+    loop_play_music_0_index = 0;
+    loop_play_music_1_running = false;
+    loop_play_music_1_index = 0;
+    loop_play_music_2_running = false;
+    loop_play_music_2_index = 0;
+    loop_p1_running = false;
+    loop_p1_index = 0;
+    loop_play_music_4_running = false;
+    loop_play_music_4_index = 0;
+    loop_play_music_5_running = false;
+    loop_play_music_5_index = 0;
+    loop_play_music_6_running = false;
+    loop_play_music_6_index = 0;
+    loop_play_music_7_running = false;
+    loop_play_music_7_index = 0;
+    loop_play_music_8_running = false;
+    loop_play_music_8_index = 0;
+    loop_process_call_me_running = false;
+    loop_process_call_me_index = 0;
+    loop_player01detectsensorangles_running = false;
+    loop_player01detectsensorangles_index = 0;
+    loop_iterate_query_me_reset_running = false;
+    loop_iterate_query_me_reset_index = 0;
+    loop_sound_hurt0_running = false;
+    loop_sound_hurt0_index = 0;
+    loop_player01_interruption_control_running = false;
+    loop_player01_interruption_control_index = 0;
+    loop_color_dots_running = false;
+    loop_color_dots_index = 0;
+    loop_player01up_running = false;
+    loop_player01up_index = 0;
+    loop_process_call_resume_music_running = false;
+    loop_process_call_resume_music_index = 0;
+    loop_sound_dig2_running = false;
+    loop_sound_dig2_index = 0;
+    loop_sound_dig3_running = false;
+    loop_sound_dig3_index = 0;
+    loop_sound_dig0_running = false;
+    loop_sound_dig0_index = 0;
+    loop_sound_dig1_running = false;
+    loop_sound_dig1_index = 0;
+    loop_spawn_crystals_running = false;
+    loop_spawn_crystals_index = 0;
+    loop_player01detectsensorslope_running = false;
+    loop_player01detectsensorslope_index = 0;
+    loop_start_player_running = false;
+    loop_start_player_index = 0;
+    loop_cutscene_start_running = false;
+    loop_cutscene_start_index = 0;
+    loop_player01down_running = false;
+    loop_player01down_index = 0;
+    loop_camera_mode2_running = false;
+    loop_camera_mode2_index = 0;
+    loop_camera_mode1_running = false;
+    loop_camera_mode1_index = 0;
+    loop_camera_mode0_running = false;
+    loop_camera_mode0_index = 0;
+    loop_toolsanglecalculator_running = false;
+    loop_toolsanglecalculator_index = 0;
+    loop_monitorsunstuckfromground_running = false;
+    loop_monitorsunstuckfromground_index = 0;
+    loop_player01detectsensorleft_running = false;
+    loop_player01detectsensorleft_index = 0;
+    loop_action_land_running = false;
+    loop_action_land_index = 0;
+    loop_check_death_running = false;
+    loop_check_death_index = 0;
+    loop_plaftorms_updateposition_running = false;
+    loop_plaftorms_updateposition_index = 0;
+    loop_shift_query_me_running = false;
+    loop_shift_query_me_index = 0;
+    loop_extralife_floor_running = false;
+    loop_extralife_floor_index = 0;
+    loop_stop_player_running = false;
+    loop_stop_player_index = 0;
+    loop_gui_shiftup_running = false;
+    loop_gui_shiftup_index = 0;
+    loop_player01wallcollision_running = false;
+    loop_player01wallcollision_index = 0;
+    loop_rings_ringloss_creation_running = false;
+    loop_rings_ringloss_creation_index = 0;
+    loop_sound_uppercut3_running = false;
+    loop_sound_uppercut3_index = 0;
+    loop_sound_uppercut1_running = false;
+    loop_sound_uppercut1_index = 0;
+    loop_sound_uppercut0_running = false;
+    loop_sound_uppercut0_index = 0;
+    loop_sound_go0_running = false;
+    loop_sound_go0_index = 0;
+    loop_weapon_running = false;
+    loop_weapon_index = 0;
+    loop_player01detectsensorright_running = false;
+    loop_player01detectsensorright_index = 0;
+    loop_process_call_stop_music_running = false;
+    loop_process_call_stop_music_index = 0;
+    static DynamicLoops frame_loops;
+    loops = &frame_loops;
+    static bool loops_initialized = false;
+    if (!loops_initialized) {
+        frame_loops[std::string("sound_explode0", 14)].set(&loop_wrapper_sound_explode0_32, &loop_sound_explode0_running, &loop_sound_explode0_index);
+        frame_loops[std::string("sound_kick1", 11)].set(&loop_wrapper_sound_kick1_32, &loop_sound_kick1_running, &loop_sound_kick1_index);
+        frame_loops[std::string("sound_kick0", 11)].set(&loop_wrapper_sound_kick0_32, &loop_sound_kick0_running, &loop_sound_kick0_index);
+        frame_loops[std::string("sound_kick2", 11)].set(&loop_wrapper_sound_kick2_32, &loop_sound_kick2_running, &loop_sound_kick2_index);
+        frame_loops[std::string("sound_idle3", 11)].set(&loop_wrapper_sound_idle3_32, &loop_sound_idle3_running, &loop_sound_idle3_index);
+        frame_loops[std::string("sound_idle5", 11)].set(&loop_wrapper_sound_idle5_32, &loop_sound_idle5_running, &loop_sound_idle5_index);
+        frame_loops[std::string("sound_explode2", 14)].set(&loop_wrapper_sound_explode2_32, &loop_sound_explode2_running, &loop_sound_explode2_index);
+        frame_loops[std::string("sound_idle7", 11)].set(&loop_wrapper_sound_idle7_32, &loop_sound_idle7_running, &loop_sound_idle7_index);
+        frame_loops[std::string("camera_mode2", 12)].set(&loop_wrapper_camera_mode2_32, &loop_camera_mode2_running, &loop_camera_mode2_index);
+        frame_loops[std::string("camera_mode0", 12)].set(&loop_wrapper_camera_mode0_32, &loop_camera_mode0_running, &loop_camera_mode0_index);
+        frame_loops[std::string("cp", 2)].set(&loop_wrapper_cp_32, &loop_cp_running, &loop_cp_index);
+        frame_loops[std::string("Player01_Interruption_Action", 28)].set(&loop_wrapper_player01_interruption_action_32, &loop_player01_interruption_action_running, &loop_player01_interruption_action_index);
+        frame_loops[std::string("process_call.play_music", 23)].set(&loop_wrapper_process_call_play_music_32, &loop_process_call_play_music_running, &loop_process_call_play_music_index);
+        frame_loops[std::string("play_music.3", 12)].set(&loop_wrapper_play_music_3_32, &loop_play_music_3_running, &loop_play_music_3_index);
+        frame_loops[std::string("iterate.pushables", 17)].set(&loop_wrapper_iterate_pushables_32, &loop_iterate_pushables_running, &loop_iterate_pushables_index);
+        frame_loops[std::string("Player01DetectAngle", 19)].set(&loop_wrapper_player01detectangle_32, &loop_player01detectangle_running, &loop_player01detectangle_index);
+        frame_loops[std::string("sound_hurt2", 11)].set(&loop_wrapper_sound_hurt2_32, &loop_sound_hurt2_running, &loop_sound_hurt2_index);
+        frame_loops[std::string("sound_hurt3", 11)].set(&loop_wrapper_sound_hurt3_32, &loop_sound_hurt3_running, &loop_sound_hurt3_index);
+        frame_loops[std::string("sound_hurt0", 11)].set(&loop_wrapper_sound_hurt0_32, &loop_sound_hurt0_running, &loop_sound_hurt0_index);
+        frame_loops[std::string("sound_hurt1", 11)].set(&loop_wrapper_sound_hurt1_32, &loop_sound_hurt1_running, &loop_sound_hurt1_index);
+        frame_loops[std::string("sound_explode7", 14)].set(&loop_wrapper_sound_explode7_32, &loop_sound_explode7_running, &loop_sound_explode7_index);
+        frame_loops[std::string("sound_explode6", 14)].set(&loop_wrapper_sound_explode6_32, &loop_sound_explode6_running, &loop_sound_explode6_index);
+        frame_loops[std::string("sound_explode5", 14)].set(&loop_wrapper_sound_explode5_32, &loop_sound_explode5_running, &loop_sound_explode5_index);
+        frame_loops[std::string("sound_explode4", 14)].set(&loop_wrapper_sound_explode4_32, &loop_sound_explode4_running, &loop_sound_explode4_index);
+        frame_loops[std::string("Player01SlopesDown", 18)].set(&loop_wrapper_player01slopesdown_32, &loop_player01slopesdown_running, &loop_player01slopesdown_index);
+        frame_loops[std::string("Player01AllSensors", 18)].set(&loop_wrapper_player01allsensors_32, &loop_player01allsensors_running, &loop_player01allsensors_index);
+        frame_loops[std::string("import.deadzones", 16)].set(&loop_wrapper_import_deadzones_32, &loop_import_deadzones_running, &loop_import_deadzones_index);
+        frame_loops[std::string("sound_stoppush", 14)].set(&loop_wrapper_sound_stoppush_32, &loop_sound_stoppush_running, &loop_sound_stoppush_index);
+        frame_loops[std::string("stop_voices", 11)].set(&loop_wrapper_stop_voices_32, &loop_stop_voices_running, &loop_stop_voices_index);
+        frame_loops[std::string("Rings_RingLoss_Step", 19)].set(&loop_wrapper_rings_ringloss_step_32, &loop_rings_ringloss_step_running, &loop_rings_ringloss_step_index);
+        frame_loops[std::string("p3", 2)].set(&loop_wrapper_p3_32, &loop_p3_running, &loop_p3_index);
+        frame_loops[std::string("sound_pounce", 12)].set(&loop_wrapper_sound_pounce_32, &loop_sound_pounce_running, &loop_sound_pounce_index);
+        frame_loops[std::string("p0", 2)].set(&loop_wrapper_p0_32, &loop_p0_running, &loop_p0_index);
+        frame_loops[std::string("Player01DetectSensorMain", 24)].set(&loop_wrapper_player01detectsensormain_32, &loop_player01detectsensormain_running, &loop_player01detectsensormain_index);
+        frame_loops[std::string("sound_attack1", 13)].set(&loop_wrapper_sound_attack1_32, &loop_sound_attack1_running, &loop_sound_attack1_index);
+        frame_loops[std::string("sound_attack0", 13)].set(&loop_wrapper_sound_attack0_32, &loop_sound_attack0_running, &loop_sound_attack0_index);
+        frame_loops[std::string("sound_attack3", 13)].set(&loop_wrapper_sound_attack3_32, &loop_sound_attack3_running, &loop_sound_attack3_index);
+        frame_loops[std::string("sound_attack2", 13)].set(&loop_wrapper_sound_attack2_32, &loop_sound_attack2_running, &loop_sound_attack2_index);
+        frame_loops[std::string("sound_jump", 10)].set(&loop_wrapper_sound_jump_32, &loop_sound_jump_running, &loop_sound_jump_index);
+        frame_loops[std::string("p6", 2)].set(&loop_wrapper_p6_32, &loop_p6_running, &loop_p6_index);
+        frame_loops[std::string("p7", 2)].set(&loop_wrapper_p7_32, &loop_p7_running, &loop_p7_index);
+        frame_loops[std::string("play_music.0", 12)].set(&loop_wrapper_play_music_0_32, &loop_play_music_0_running, &loop_play_music_0_index);
+        frame_loops[std::string("play_music.1", 12)].set(&loop_wrapper_play_music_1_32, &loop_play_music_1_running, &loop_play_music_1_index);
+        frame_loops[std::string("play_music.2", 12)].set(&loop_wrapper_play_music_2_32, &loop_play_music_2_running, &loop_play_music_2_index);
+        frame_loops[std::string("p1", 2)].set(&loop_wrapper_p1_32, &loop_p1_running, &loop_p1_index);
+        frame_loops[std::string("play_music.4", 12)].set(&loop_wrapper_play_music_4_32, &loop_play_music_4_running, &loop_play_music_4_index);
+        frame_loops[std::string("play_music.5", 12)].set(&loop_wrapper_play_music_5_32, &loop_play_music_5_running, &loop_play_music_5_index);
+        frame_loops[std::string("play_music.6", 12)].set(&loop_wrapper_play_music_6_32, &loop_play_music_6_running, &loop_play_music_6_index);
+        frame_loops[std::string("p5", 2)].set(&loop_wrapper_p5_32, &loop_p5_running, &loop_p5_index);
+        frame_loops[std::string("play_music.8", 12)].set(&loop_wrapper_play_music_8_32, &loop_play_music_8_running, &loop_play_music_8_index);
+        frame_loops[std::string("process_call.ME", 15)].set(&loop_wrapper_process_call_me_32, &loop_process_call_me_running, &loop_process_call_me_index);
+        frame_loops[std::string("Player01DetectSensorAngles", 26)].set(&loop_wrapper_player01detectsensorangles_32, &loop_player01detectsensorangles_running, &loop_player01detectsensorangles_index);
+        frame_loops[std::string("GUI_shiftup", 11)].set(&loop_wrapper_gui_shiftup_32, &loop_gui_shiftup_running, &loop_gui_shiftup_index);
+        frame_loops[std::string("process_call.unqueue_music", 26)].set(&loop_wrapper_process_call_unqueue_music_32, &loop_process_call_unqueue_music_running, &loop_process_call_unqueue_music_index);
+        frame_loops[std::string("play_music.7", 12)].set(&loop_wrapper_play_music_7_32, &loop_play_music_7_running, &loop_play_music_7_index);
+        frame_loops[std::string("Player01_Interruption_Control", 29)].set(&loop_wrapper_player01_interruption_control_32, &loop_player01_interruption_control_running, &loop_player01_interruption_control_index);
+        frame_loops[std::string("process_call.unlock_music", 25)].set(&loop_wrapper_process_call_unlock_music_32, &loop_process_call_unlock_music_running, &loop_process_call_unlock_music_index);
+        frame_loops[std::string("Player01Up", 10)].set(&loop_wrapper_player01up_32, &loop_player01up_running, &loop_player01up_index);
+        frame_loops[std::string("sound_dig2", 10)].set(&loop_wrapper_sound_dig2_32, &loop_sound_dig2_running, &loop_sound_dig2_index);
+        frame_loops[std::string("sound_dig3", 10)].set(&loop_wrapper_sound_dig3_32, &loop_sound_dig3_running, &loop_sound_dig3_index);
+        frame_loops[std::string("sound_dig0", 10)].set(&loop_wrapper_sound_dig0_32, &loop_sound_dig0_running, &loop_sound_dig0_index);
+        frame_loops[std::string("sound_dig1", 10)].set(&loop_wrapper_sound_dig1_32, &loop_sound_dig1_running, &loop_sound_dig1_index);
+        frame_loops[std::string("spawn.crystals", 14)].set(&loop_wrapper_spawn_crystals_32, &loop_spawn_crystals_running, &loop_spawn_crystals_index);
+        frame_loops[std::string("SpawnDebris", 11)].set(&loop_wrapper_spawndebris_32, &loop_spawndebris_running, &loop_spawndebris_index);
+        frame_loops[std::string("Player01DetectSensorSlope", 25)].set(&loop_wrapper_player01detectsensorslope_32, &loop_player01detectsensorslope_running, &loop_player01detectsensorslope_index);
+        frame_loops[std::string("start_player", 12)].set(&loop_wrapper_start_player_32, &loop_start_player_running, &loop_start_player_index);
+        frame_loops[std::string("sound_help", 10)].set(&loop_wrapper_sound_help_32, &loop_sound_help_running, &loop_sound_help_index);
+        frame_loops[std::string("process_call.reset_music", 24)].set(&loop_wrapper_process_call_reset_music_32, &loop_process_call_reset_music_running, &loop_process_call_reset_music_index);
+        frame_loops[std::string("petal_loss", 10)].set(&loop_wrapper_petal_loss_32, &loop_petal_loss_running, &loop_petal_loss_index);
+        frame_loops[std::string("Player01Down", 12)].set(&loop_wrapper_player01down_32, &loop_player01down_running, &loop_player01down_index);
+        frame_loops[std::string("spawn.rings", 11)].set(&loop_wrapper_spawn_rings_32, &loop_spawn_rings_running, &loop_spawn_rings_index);
+        frame_loops[std::string("camera_mode1", 12)].set(&loop_wrapper_camera_mode1_32, &loop_camera_mode1_running, &loop_camera_mode1_index);
+        frame_loops[std::string("Player01SlopesUp", 16)].set(&loop_wrapper_player01slopesup_32, &loop_player01slopesup_running, &loop_player01slopesup_index);
+        frame_loops[std::string("lamp", 4)].set(&loop_wrapper_lamp_32, &loop_lamp_running, &loop_lamp_index);
+        frame_loops[std::string("Player01DetectSensorEdges", 25)].set(&loop_wrapper_player01detectsensoredges_32, &loop_player01detectsensoredges_running, &loop_player01detectsensoredges_index);
+        frame_loops[std::string("Player01DetectSensorBottom", 26)].set(&loop_wrapper_player01detectsensorbottom_32, &loop_player01detectsensorbottom_running, &loop_player01detectsensorbottom_index);
+        frame_loops[std::string("Player01DetectSensorLeft", 24)].set(&loop_wrapper_player01detectsensorleft_32, &loop_player01detectsensorleft_running, &loop_player01detectsensorleft_index);
+        frame_loops[std::string("iterate.query.ME.stop", 21)].set(&loop_wrapper_iterate_query_me_stop_32, &loop_iterate_query_me_stop_running, &loop_iterate_query_me_stop_index);
+        frame_loops[std::string("Plaftorms_UpdatePosition", 24)].set(&loop_wrapper_plaftorms_updateposition_32, &loop_plaftorms_updateposition_running, &loop_plaftorms_updateposition_index);
+        frame_loops[std::string("process_call.fadeout_music", 26)].set(&loop_wrapper_process_call_fadeout_music_32, &loop_process_call_fadeout_music_running, &loop_process_call_fadeout_music_index);
+        frame_loops[std::string("record.inputs", 13)].set(&loop_wrapper_record_inputs_32, &loop_record_inputs_running, &loop_record_inputs_index);
+        frame_loops[std::string("stop_player", 11)].set(&loop_wrapper_stop_player_32, &loop_stop_player_running, &loop_stop_player_index);
+        frame_loops[std::string("reposition.skin", 15)].set(&loop_wrapper_reposition_skin_32, &loop_reposition_skin_running, &loop_reposition_skin_index);
+        frame_loops[std::string("sound_explode8", 14)].set(&loop_wrapper_sound_explode8_32, &loop_sound_explode8_running, &loop_sound_explode8_index);
+        frame_loops[std::string("sound_uppercut3", 15)].set(&loop_wrapper_sound_uppercut3_32, &loop_sound_uppercut3_running, &loop_sound_uppercut3_index);
+        frame_loops[std::string("sound_uppercut1", 15)].set(&loop_wrapper_sound_uppercut1_32, &loop_sound_uppercut1_running, &loop_sound_uppercut1_index);
+        frame_loops[std::string("sound_uppercut0", 15)].set(&loop_wrapper_sound_uppercut0_32, &loop_sound_uppercut0_running, &loop_sound_uppercut0_index);
+        frame_loops[std::string("process_call.fadein_music", 25)].set(&loop_wrapper_process_call_fadein_music_32, &loop_process_call_fadein_music_running, &loop_process_call_fadein_music_index);
+        frame_loops[std::string("process_call.lock_music", 23)].set(&loop_wrapper_process_call_lock_music_32, &loop_process_call_lock_music_running, &loop_process_call_lock_music_index);
+        frame_loops[std::string("sound_go0", 9)].set(&loop_wrapper_sound_go0_32, &loop_sound_go0_running, &loop_sound_go0_index);
+        frame_loops[std::string("process_call.resume_music", 25)].set(&loop_wrapper_process_call_resume_music_32, &loop_process_call_resume_music_running, &loop_process_call_resume_music_index);
+        frame_loops[std::string("weapon", 6)].set(&loop_wrapper_weapon_32, &loop_weapon_running, &loop_weapon_index);
+        frame_loops[std::string("Player01WallCollision", 21)].set(&loop_wrapper_player01wallcollision_32, &loop_player01wallcollision_running, &loop_player01wallcollision_index);
+        frame_loops[std::string("sound_explode3", 14)].set(&loop_wrapper_sound_explode3_32, &loop_sound_explode3_running, &loop_sound_explode3_index);
+        frame_loops[std::string("Player01DetectCharacterSensor", 29)].set(&loop_wrapper_player01detectcharactersensor_32, &loop_player01detectcharactersensor_running, &loop_player01detectcharactersensor_index);
+        frame_loops[std::string("p2", 2)].set(&loop_wrapper_p2_32, &loop_p2_running, &loop_p2_index);
+        frame_loops[std::string("sound_cyclone0", 14)].set(&loop_wrapper_sound_cyclone0_32, &loop_sound_cyclone0_running, &loop_sound_cyclone0_index);
+        frame_loops[std::string("Player01DetectSensorRight", 25)].set(&loop_wrapper_player01detectsensorright_32, &loop_player01detectsensorright_running, &loop_player01detectsensorright_index);
+        frame_loops[std::string("p4", 2)].set(&loop_wrapper_p4_32, &loop_p4_running, &loop_p4_index);
+        frame_loops[std::string("Player01DetectSensorTop", 23)].set(&loop_wrapper_player01detectsensortop_32, &loop_player01detectsensortop_running, &loop_player01detectsensortop_index);
+        frame_loops[std::string("sound_explode1", 14)].set(&loop_wrapper_sound_explode1_32, &loop_sound_explode1_running, &loop_sound_explode1_index);
+        frame_loops[std::string("process_call.stop_music", 23)].set(&loop_wrapper_process_call_stop_music_32, &loop_process_call_stop_music_running, &loop_process_call_stop_music_index);
+        loops_initialized = true;
+    }
+    not_always_1467_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_00_common_1 = false;
+    group_main_engine_global_methods_player_player_control_actions_carol_actions_carol_s_bike_driving_1 = false;
+    not_always_791_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_46_ladder_1 = false;
+    not_always_44_13 = loop_count;
+    not_always_121_0 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_20_summon_block_1 = false;
+    group_main_engine_global_methods_player_player_control_actions_torque_actions_actions_37_torque_s_form_switch_1 = false;
+    not_always_541_13 = loop_count;
+    not_always_1459_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_38_wall_running_1 = false;
+    not_always_179_8 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_spade_actions_power_cards_1 = false;
+    group_sound_events_spade_1 = false;
+    not_always_1465_13 = loop_count;
+    not_always_168_0 = loop_count;
+    not_always_1424_32 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_39_sitting_1 = false;
+    group_main_engine_global_methods_common_objects_collectables_tao_stone_1 = true;
+    not_always_747_13 = loop_count;
+    not_always_449_13 = loop_count;
+    not_always_97_0 = loop_count;
+    not_always_1839_16 = loop_count;
+    not_always_542_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_charge_attack_1 = false;
+    not_always_1557_16 = loop_count;
+    group_pc_controls_input_management_record_input_record_input_keyboard_mouse_1 = false;
+    not_always_502_13 = loop_count;
+    group_main_engine_global_methods_player_player_movement_1 = true;
+    once_condition_138_0 = false;
+    not_always_68_13 = loop_count;
+    not_always_602_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_spade_actions_actions_21_flash_jump_1 = false;
+    group_main_engine_global_methods_player_player_control_actions_milla_actions_milla_s_abilities_1 = false;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_03_crouch_down_1 = false;
+    once_condition_36_13 = false;
+    not_always_1156_14 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_death_actions_actions_09_die_1 = false;
+    group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_26_dragon_cyclone_1 = false;
+    not_always_1541_13 = loop_count;
+    not_always_100_0 = loop_count;
+    not_always_43_13 = loop_count;
+    not_always_1155_14 = loop_count;
+    not_always_677_13 = loop_count;
+    not_always_102_0 = loop_count;
+    not_always_828_13 = loop_count;
+    not_always_40_13 = loop_count;
+    not_always_934_13 = loop_count;
+    not_always_1042_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_21_rising_slash_1 = false;
+    not_always_1111_13 = loop_count;
+    not_always_817_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_04_skidding_1 = false;
+    not_always_1302_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_19_dive_kick_1 = false;
+    not_always_1262_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_50_cutscene_poses_1 = false;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_11_pushing_1 = false;
+    group_main_engine_global_methods_player_player_movement_initial_movement_1 = false;
+    not_always_1040_13 = loop_count;
+    not_always_96_0 = loop_count;
+    not_always_130_0 = loop_count;
+    not_always_95_0 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_32_air_boost_1 = false;
+    group_main_engine_global_methods_player_player_control_actions_spade_actions_actions_20_card_throw_1 = false;
+    not_always_308_13 = loop_count;
+    group_sound_events_milla_1 = false;
+    group_main_engine_global_methods_player_player_control_actions_torque_actions_1 = true;
+    group_main_engine_global_methods_player_player_control_actions_death_actions_actions_10_drown_1 = false;
+    not_always_46_13 = loop_count;
+    group_main_engine_global_methods_common_objects_shields_1_wood_shield_1 = false;
+    not_always_1580_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_48_jump_pads_1 = false;
+    group_main_engine_interface_and_post_processing_methods_ccs_classic_camera_system_1 = true;
+    not_always_53_13 = loop_count;
+    not_always_98_0 = loop_count;
+    once_condition_63_0 = false;
+    group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_27_digging_pick_up_1 = false;
+    once_condition_1587_32 = false;
+    not_always_1451_32 = loop_count;
+    every_822_13 = 0.0f;
+    not_always_1412_21 = loop_count;
+    group_main_engine_global_methods_common_objects_shields_5_earth_shield_1 = false;
+    group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_05_dragon_boost_1 = false;
+    not_always_52_13 = loop_count;
+    not_always_101_0 = loop_count;
+    not_always_1464_13 = loop_count;
+    not_always_746_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_20_punch_combo_1 = false;
+    not_always_65_0 = loop_count;
+    not_always_422_13 = loop_count;
+    once_condition_540_13 = false;
+    once_condition_64_13 = false;
+    not_always_818_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_control_1 = true;
+    not_always_816_13 = loop_count;
+    once_condition_57_14 = false;
+    group_main_engine_global_methods_player_player_control_invincibility_and_speed_sneakers_1 = true;
+    once_condition_38_13 = false;
+    group_main_engine_global_methods_player_player_control_actions_lilac_actions_actions_20_hair_whip_1 = false;
+    not_always_1458_13 = loop_count;
+    group_sound_events_torque_1 = false;
+    not_always_51_13 = loop_count;
+    not_always_524_13 = loop_count;
+    not_always_1466_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_25_pull_up_from_ladder_1 = false;
+    group_debug_mode_debugging_1 = false;
+    once_condition_1586_32 = false;
+    not_always_1537_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_lilac_actions_1 = true;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_08_hurt_1 = false;
+    group_main_engine_global_methods_common_objects_shields_4_water_shield_1 = false;
+    not_always_45_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_41_hanging_1 = false;
+    not_always_57_13 = loop_count;
+    not_always_1433_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_45_halfpipe_1 = false;
+    once_condition_1835_16 = false;
+    not_always_450_13 = loop_count;
+    not_always_39_13 = loop_count;
+    not_always_1476_32 = loop_count;
+    group_sound_events_lilac_1 = false;
+    group_main_engine_global_methods_player_player_control_check_for_being_hurt_1 = true;
+    not_always_235_13 = loop_count;
+    not_always_555_13 = loop_count;
+    not_always_556_13 = loop_count;
+    not_always_1456_13 = loop_count;
+    not_always_99_0 = loop_count;
+    group_mac_controls_1 = false;
+    once_condition_47_13 = false;
+    group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_28_wild_slash_unused_1 = false;
+    group_main_engine_global_methods_player_player_control_actions_carol_actions_1 = true;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_1 = true;
+    not_always_1736_32 = loop_count;
+    not_always_58_13 = loop_count;
+    not_always_587_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_22_float_1 = false;
+    not_always_234_13 = loop_count;
+    not_always_1397_13 = loop_count;
+    not_always_140_0 = loop_count;
+    not_always_150_0 = loop_count;
+    not_always_177_8 = loop_count;
+    not_always_64_0 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_40_springs_1 = false;
+    once_condition_49_13 = false;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_12_stunned_1 = false;
+    group_main_engine_level_specific_methods_cutscenes_from_previous_frame_1 = false;
+    group_pause_1 = false;
+    not_always_176_8 = loop_count;
+    not_always_41_13 = loop_count;
+    not_always_240_14 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_43_forced_ball_mode_1 = false;
+    group_pc_controls_input_management_record_input_1 = false;
+    not_always_1457_13 = loop_count;
+    not_always_1579_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_06_rolling_1 = false;
+    once_condition_559_13 = false;
+    not_always_70_13 = loop_count;
+    not_always_811_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_spade_actions_1 = true;
+    group_pc_controls_input_management_record_input_record_input_controller_1 = false;
+    not_always_1431_13 = loop_count;
+    once_condition_63_13 = false;
+    group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_44_kick_combo_1 = false;
+    group_main_engine_global_methods_common_objects_shields_3_magnetic_shield_1 = false;
+    not_always_1043_13 = loop_count;
+    not_always_1400_13 = loop_count;
+    once_condition_66_13 = false;
+    group_main_engine_level_specific_methods_gimmicks_and_special_objects_dimensionwarped_basic_hanging_bar_s2_sky_fortress_zone_1 = true;
+    group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_31_reflection_shield_1 = false;
+    not_always_69_13 = loop_count;
+    not_always_178_8 = loop_count;
+    not_always_1039_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_milla_actions_actions_30_carry_object_1 = false;
+    once_condition_59_14 = false;
+    once_condition_48_13 = false;
+    not_always_1434_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_02_stand_up_1 = false;
+    group_sound_events_carol_1 = false;
+    group_main_engine_global_methods_common_objects_shields_2_flame_shield_1 = false;
+    once_condition_58_14 = false;
+    group_main_engine_interface_and_post_processing_methods_timer_1 = false;
+    not_always_1456_32 = loop_count;
+    group_main_engine_1 = true;
+    group_main_engine_global_methods_player_player_control_actions_carol_actions_actions_47_wall_cling_1 = false;
+    not_always_42_13 = loop_count;
+    not_always_1041_13 = loop_count;
+    not_always_1038_13 = loop_count;
+    not_always_180_8 = loop_count;
+    not_always_236_13 = loop_count;
+    group_debug_mode_1 = false;
+    not_always_1044_13 = loop_count;
+    not_always_829_13 = loop_count;
+    not_always_103_0 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_common_actions_actions_01_jump_1 = false;
+    group_main_engine_interface_and_post_processing_methods_titlecard_1 = true;
+    not_always_66_0 = loop_count;
+    not_always_1429_13 = loop_count;
+    once_condition_50_13 = false;
+    once_condition_37_13 = false;
+    group_main_engine_global_methods_player_player_control_actions_torque_actions_torque_weapon_system_1 = false;
+    not_always_560_13 = loop_count;
+    not_always_1838_16 = loop_count;
+    not_always_1430_13 = loop_count;
+    once_condition_35_13 = false;
+    group_main_engine_global_methods_player_player_control_actions_spade_actions_actions_42_dual_crash_1 = false;
+    not_always_67_13 = loop_count;
+    group_main_engine_global_methods_player_1 = true;
+    once_condition_65_13 = false;
+    not_always_59_13 = loop_count;
+    group_main_engine_global_methods_player_player_control_actions_torque_actions_torque_weapon_system_weapon_update_1 = false;
+    not_always_1058_13 = loop_count;
+    not_always_1538_13 = loop_count;
+}
+void Frames::loop_wrapper_sound_explode0_33(void * frame)
+{
+    ((Frames*)frame)->loop_sound_explode3_0();
+}
+void Frames::loop_wrapper_sound_kick1_33(void * frame)
+{
+    ((Frames*)frame)->loop_sound_kick1_0();
+}
+void Frames::loop_wrapper_sound_kick0_33(void * frame)
 {
     ((Frames*)frame)->loop_sound_kick0_0();
 }
-void Frames::loop_wrapper_sound_kick2_34(void * frame)
+void Frames::loop_wrapper_sound_kick2_33(void * frame)
 {
     ((Frames*)frame)->loop_sound_kick2_0();
 }
-void Frames::loop_wrapper_sound_idle3_34(void * frame)
+void Frames::loop_wrapper_sound_idle3_33(void * frame)
 {
     ((Frames*)frame)->loop_sound_idle3_0();
 }
-void Frames::loop_wrapper_sound_idle5_34(void * frame)
+void Frames::loop_wrapper_sound_idle5_33(void * frame)
 {
     ((Frames*)frame)->loop_sound_idle5_0();
 }
-void Frames::loop_wrapper_process_call_resume_music_34(void * frame)
-{
-    ((Frames*)frame)->loop_process_call_resume_music_13();
-}
-void Frames::loop_wrapper_sound_idle7_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_idle7_0();
-}
-void Frames::loop_wrapper_camera_mode2_34(void * frame)
-{
-    ((Frames*)frame)->loop_camera_mode2_13();
-}
-void Frames::loop_wrapper_sound_dig2_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_dig2_0();
-}
-void Frames::loop_wrapper_sound_dig3_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_dig3_0();
-}
-void Frames::loop_wrapper_sound_dig0_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_dig0_0();
-}
-void Frames::loop_wrapper_sound_dig1_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_dig1_0();
-}
-void Frames::loop_wrapper_sound_explode5_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_explode5_0();
-}
-void Frames::loop_wrapper_sound_explode4_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_explode4_0();
-}
-void Frames::loop_wrapper_process_call_unlock_music_34(void * frame)
-{
-    ((Frames*)frame)->loop_process_call_unlock_music_13();
-}
-void Frames::loop_wrapper_process_call_fadeout_music_34(void * frame)
-{
-    ((Frames*)frame)->loop_process_call_fadeout_music_13();
-}
-void Frames::loop_wrapper_sound_explode8_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_explode8_0();
-}
-void Frames::loop_wrapper_process_call_reset_music_34(void * frame)
-{
-    ((Frames*)frame)->loop_process_call_reset_music_13();
-}
-void Frames::loop_wrapper_sound_hurt2_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_hurt2_8();
-}
-void Frames::loop_wrapper_sound_hurt3_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_hurt3_8();
-}
-void Frames::loop_wrapper_sound_hurt0_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_hurt0_8();
-}
-void Frames::loop_wrapper_sound_explode0_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_explode3_0();
-}
-void Frames::loop_wrapper_sound_explode7_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_explode7_0();
-}
-void Frames::loop_wrapper_sound_explode6_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_explode6_0();
-}
-void Frames::loop_wrapper_camera_mode1_34(void * frame)
-{
-    ((Frames*)frame)->loop_camera_mode1_13();
-}
-void Frames::loop_wrapper_camera_mode0_34(void * frame)
-{
-    ((Frames*)frame)->loop_camera_mode0_13();
-}
-void Frames::loop_wrapper_process_call_play_music_34(void * frame)
-{
-    ((Frames*)frame)->loop_process_call_play_music_13();
-}
-void Frames::loop_wrapper_sound_attack1_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_attack1_8();
-}
-void Frames::loop_wrapper_sound_attack0_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_attack0_8();
-}
-void Frames::loop_wrapper_sound_attack3_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_attack3_0();
-}
-void Frames::loop_wrapper_sound_attack2_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_attack2_0();
-}
-void Frames::loop_wrapper_play_music_8_34(void * frame)
-{
-    ((Frames*)frame)->loop_play_music_8_13();
-}
-void Frames::loop_wrapper_sound_uppercut3_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_uppercut3_0();
-}
-void Frames::loop_wrapper_sound_uppercut1_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_uppercut1_0();
-}
-void Frames::loop_wrapper_sound_uppercut0_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_uppercut0_0();
-}
-void Frames::loop_wrapper_process_call_fadein_music_34(void * frame)
-{
-    ((Frames*)frame)->loop_process_call_fadein_music_13();
-}
-void Frames::loop_wrapper_play_music_0_34(void * frame)
-{
-    ((Frames*)frame)->loop_play_music_0_13();
-}
-void Frames::loop_wrapper_play_music_1_34(void * frame)
-{
-    ((Frames*)frame)->loop_play_music_1_13();
-}
-void Frames::loop_wrapper_process_call_lock_music_34(void * frame)
-{
-    ((Frames*)frame)->loop_process_call_lock_music_13();
-}
-void Frames::loop_wrapper_play_music_3_34(void * frame)
-{
-    ((Frames*)frame)->loop_play_music_3_13();
-}
-void Frames::loop_wrapper_play_music_4_34(void * frame)
-{
-    ((Frames*)frame)->loop_play_music_4_23();
-}
-void Frames::loop_wrapper_play_music_5_34(void * frame)
-{
-    ((Frames*)frame)->loop_play_music_4_23();
-}
-void Frames::loop_wrapper_play_music_6_34(void * frame)
-{
-    ((Frames*)frame)->loop_play_music_4_23();
-}
-void Frames::loop_wrapper_sound_go0_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_go0_0();
-}
-void Frames::loop_wrapper_process_call_unqueue_music_34(void * frame)
-{
-    ((Frames*)frame)->loop_process_call_unqueue_music_13();
-}
-void Frames::loop_wrapper_process_call_me_34(void * frame)
-{
-    ((Frames*)frame)->loop_process_call_me_13();
-}
-void Frames::loop_wrapper_play_music_7_34(void * frame)
-{
-    ((Frames*)frame)->loop_play_music_4_23();
-}
-void Frames::loop_wrapper_sound_explode3_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_explode3_0();
-}
-void Frames::loop_wrapper_sound_cyclone0_34(void * frame)
-{
-    ((Frames*)frame)->loop_sound_cyclone0_0();
-}
-void Frames::loop_wrapper_sound_explode2_34(void * frame)
+void Frames::loop_wrapper_sound_explode2_33(void * frame)
 {
     ((Frames*)frame)->loop_sound_explode2_0();
 }
-void Frames::loop_wrapper_sound_explode1_34(void * frame)
+void Frames::loop_wrapper_sound_idle7_33(void * frame)
 {
-    ((Frames*)frame)->loop_sound_explode1_0();
+    ((Frames*)frame)->loop_sound_idle7_0();
 }
-void Frames::loop_wrapper_process_call_stop_music_34(void * frame)
+void Frames::loop_wrapper_camera_mode2_33(void * frame)
 {
-    ((Frames*)frame)->loop_process_call_stop_music_13();
+    ((Frames*)frame)->loop_camera_mode2_13();
 }
-void Frames::event_func_7900()
+void Frames::loop_wrapper_camera_mode0_33(void * frame)
 {
-    // event 1619_34
-    {
-        if (!(group_main_engine_1)) goto event_1619_34_end;
-        if (!check_not_overlap(((Active*)col_instance_2), playerreflect_447_instances)) goto event_1619_34_end;
-        media.play_id(SOUND_METALHIT_45, -1, 1);
-        FrameObject * single_instance_1619_34_0; single_instance_1619_34_0 = NULL;
-        // select single: true false false
-        {
-            FrameObject * new_obj;
-            new_obj = add_object(create_effectsexplosion02_411(((Active*)col_instance_2)->x + 0, ((Active*)col_instance_2)->y + 0), ((Active*)col_instance_2)->layer);
-            if (single_instance_1619_34_0 == NULL)
-                single_instance_1619_34_0 = new_obj;
-        }
-        ((Active*)((Active*)col_instance_2))->destroy();
-        ((Active*)((Active*)single_instance_1619_34_0))->set_angle(randrange(4)*90, 0);
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(17, 1);
-        ((Active*)get_instance(playerothers_123_instances))->alterables->values.set(3, 0);
-        ((Active*)get_instance(bosspantherrider_1989_instances))->alterables->flags.enable(8);
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(6, 0);
-        ((Active*)((Active*)single_instance_1619_34_0))->set_layer(((Active*)col_instance_1)->layer->index+1-1);
-        ((Active*)((Active*)single_instance_1619_34_0))->force_speed(50);
-        ((Active*)get_instance(guilifebasemeter_125_instances))->alterables->values.add(1, 1);
-        ((Active*)get_instance(guilifebasemeter_125_instances))->alterables->values.set(2, 1);
-    }
-    event_1619_34_end: ;
+    ((Frames*)frame)->loop_camera_mode0_13();
 }
-void Frames::col_0_34()
+void Frames::loop_wrapper_cp_33(void * frame)
 {
-    event_func_7900();
+    ((Frames*)frame)->loop_cp_16();
 }
-void Frames::event_func_7901()
+void Frames::loop_wrapper_player01_interruption_action_33(void * frame)
 {
-    // event 1637_34
-    {
-        if (!(group_main_engine_1)) goto event_1637_34_end;
-        if (!(((Active*)col_instance_2)->alterables->flags.is_off(6))) goto event_1637_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(0)) >= (4))) goto event_1637_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(0)) <= (5))) goto event_1637_34_end;
-        ((Active*)((Active*)col_instance_2))->alterables->flags.enable(6);
-        media.play_id(SOUND_COMMON_EXPLODE1_38, -1, 1);
-        media.stop_sample(SOUND_COMMON_MISSILE_195);
-    }
-    event_1637_34_end: ;
+    ((Frames*)frame)->loop_player01_interruption_action_13();
 }
-void Frames::col_1_34()
+void Frames::loop_wrapper_process_call_play_music_33(void * frame)
 {
-    event_func_7901();
+    ((Frames*)frame)->loop_process_call_play_music_13();
 }
-void Frames::event_func_7902()
+void Frames::loop_wrapper_play_music_3_33(void * frame)
 {
-    // event 1698_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_assistance_1 && group_main_engine_level_specific_methods_bosses_boss_assistance_milla_s_items_1)) goto event_1698_34_end;
-        ((Active*)((Active*)col_instance_1))->alterables->flags.enable(6);
-    }
-    event_1698_34_end: ;
+    ((Frames*)frame)->loop_play_music_3_13();
 }
-void Frames::col_5_34()
+void Frames::loop_wrapper_iterate_pushables_33(void * frame)
 {
-    event_func_7902();
+    ((Frames*)frame)->loop_iterate_pushables_13();
 }
-void Frames::event_func_7903()
+void Frames::loop_wrapper_player01detectangle_33(void * frame)
 {
-    // event 1627_34
-    {
-        if (!(group_main_engine_1)) goto event_1627_34_end;
-        if (!check_not_overlap(((Active*)col_instance_2), playerreflect_447_instances)) goto event_1627_34_end;
-        if (!((((Active*)get_instance(playerothers_123_instances))->alterables->values.get(4)) <= (0))) goto event_1627_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(17)) == (0))) goto event_1627_34_end;
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(17, 1);
-        ((Active*)get_instance(playerothers_123_instances))->alterables->values.set(3, 0);
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(6, 0);
-        ((Active*)get_instance(guilifebasemeter_125_instances))->alterables->values.add(1, 5);
-        ((Active*)get_instance(guilifebasemeter_125_instances))->alterables->values.set(2, 1);
-    }
-    event_1627_34_end: ;
+    ((Frames*)frame)->loop_player01detectangle_13();
 }
-void Frames::event_func_7904()
+void Frames::loop_wrapper_sound_hurt2_33(void * frame)
 {
-    // event 1628_34
-    {
-        if (!(group_main_engine_1)) goto event_1628_34_end;
-        if (!check_not_overlap(((Active*)col_instance_2), playerreflect_447_instances)) goto event_1628_34_end;
-        ((Active*)((Active*)col_instance_2))->destroy();
-        FrameObject * single_instance_1628_34_0; single_instance_1628_34_0 = NULL;
-        // select single: true false false
-        {
-            FrameObject * new_obj;
-            new_obj = add_object(create_effectsexplosion02_411(((Active*)col_instance_2)->x + 0, ((Active*)col_instance_2)->y + 0), ((Active*)col_instance_2)->layer);
-            if (single_instance_1628_34_0 == NULL)
-                single_instance_1628_34_0 = new_obj;
-        }
-        ((Active*)((Active*)single_instance_1628_34_0))->set_angle(randrange(4)*90, 0);
-        ((Active*)((Active*)single_instance_1628_34_0))->force_speed(100);
-    }
-    event_1628_34_end: ;
+    ((Frames*)frame)->loop_sound_hurt2_8();
 }
-void Frames::col_7_34()
+void Frames::loop_wrapper_sound_hurt3_33(void * frame)
 {
-    event_func_7903();
-    event_func_7904();
+    ((Frames*)frame)->loop_sound_hurt3_8();
 }
-void Frames::event_func_7905()
+void Frames::loop_wrapper_sound_hurt0_33(void * frame)
 {
-    // event 1624_34
-    {
-        if (!(group_main_engine_1)) goto event_1624_34_end;
-        ((Active*)((Active*)col_instance_2))->destroy();
-        FrameObject * single_instance_1624_34_0; single_instance_1624_34_0 = NULL;
-        // select single: true false false
-        {
-            FrameObject * new_obj;
-            new_obj = add_object(create_effectsexplosion02_411(((Active*)col_instance_2)->x + 0, ((Active*)col_instance_2)->y + 0), ((Active*)col_instance_2)->layer);
-            if (single_instance_1624_34_0 == NULL)
-                single_instance_1624_34_0 = new_obj;
-        }
-        ((Active*)((Active*)single_instance_1624_34_0))->set_angle(randrange(4)*90, 0);
-        ((Active*)((Active*)single_instance_1624_34_0))->force_speed(100);
-    }
-    event_1624_34_end: ;
+    ((Frames*)frame)->loop_sound_hurt0_8();
 }
-void Frames::col_8_34()
+void Frames::loop_wrapper_sound_hurt1_33(void * frame)
 {
-    event_func_7905();
+    ((Frames*)frame)->loop_sound_hurt1_8();
 }
-void Frames::event_func_7906()
+void Frames::loop_wrapper_sound_explode7_33(void * frame)
 {
-    // event 1625_34
-    {
-        if (!(group_main_engine_1)) goto event_1625_34_end;
-        if (!(((Active*)col_instance_1)->flags & VISIBLE)) goto event_1625_34_end;
-        ((Active*)((Active*)col_instance_2))->destroy();
-        FrameObject * single_instance_1625_34_0; single_instance_1625_34_0 = NULL;
-        // select single: true false false
-        {
-            FrameObject * new_obj;
-            new_obj = add_object(create_effectsexplosion02_411(((Active*)col_instance_2)->x + 0, ((Active*)col_instance_2)->y + 0), ((Active*)col_instance_2)->layer);
-            if (single_instance_1625_34_0 == NULL)
-                single_instance_1625_34_0 = new_obj;
-        }
-        ((Active*)((Active*)single_instance_1625_34_0))->set_angle(randrange(4)*90, 0);
-        ((Active*)((Active*)single_instance_1625_34_0))->force_speed(100);
-    }
-    event_1625_34_end: ;
+    ((Frames*)frame)->loop_sound_explode7_0();
 }
-void Frames::col_9_34()
+void Frames::loop_wrapper_sound_explode6_33(void * frame)
 {
-    event_func_7906();
+    ((Frames*)frame)->loop_sound_explode6_0();
 }
-void Frames::event_func_7907()
+void Frames::loop_wrapper_sound_explode5_33(void * frame)
 {
-    // event 1626_34
-    {
-        if (!(group_main_engine_1)) goto event_1626_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(0)) >= (4))) goto event_1626_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(0)) <= (5))) goto event_1626_34_end;
-        ((Active*)((Active*)col_instance_1))->destroy();
-        FrameObject * single_instance_1626_34_0; single_instance_1626_34_0 = NULL;
-        // select single: true false false
-        {
-            FrameObject * new_obj;
-            new_obj = add_object(create_effectsexplosion02_411(((Active*)col_instance_1)->x + 0, ((Active*)col_instance_1)->y + 0), ((Active*)col_instance_1)->layer);
-            if (single_instance_1626_34_0 == NULL)
-                single_instance_1626_34_0 = new_obj;
-        }
-        ((Active*)((Active*)single_instance_1626_34_0))->set_angle(randrange(4)*90, 0);
-        ((Active*)((Active*)single_instance_1626_34_0))->force_speed(100);
-    }
-    event_1626_34_end: ;
+    ((Frames*)frame)->loop_sound_explode5_0();
 }
-void Frames::col_13_34()
+void Frames::loop_wrapper_sound_explode4_33(void * frame)
 {
-    event_func_7907();
+    ((Frames*)frame)->loop_sound_explode4_0();
 }
-void Frames::event_func_7908()
+void Frames::loop_wrapper_player01slopesdown_33(void * frame)
 {
-    // event 1635_34
-    {
-        if (!(group_main_engine_1)) goto event_1635_34_end;
-        if (!(((Active*)col_instance_2)->alterables->flags.is_off(6))) goto event_1635_34_end;
-        ((Active*)((Active*)col_instance_2))->alterables->flags.enable(6);
-        media.play_id(SOUND_COMMON_EXPLODE1_38, -1, 1);
-        media.stop_sample(SOUND_COMMON_MISSILE_195);
-    }
-    event_1635_34_end: ;
+    ((Frames*)frame)->loop_player01slopesdown_13();
 }
-void Frames::col_14_34()
+void Frames::loop_wrapper_player01allsensors_33(void * frame)
 {
-    event_func_7908();
+    ((Frames*)frame)->loop_player01allsensors_13();
 }
-void Frames::event_func_7909()
+void Frames::loop_wrapper_import_deadzones_33(void * frame)
 {
-    // event 1636_34
-    {
-        if (!(group_main_engine_1)) goto event_1636_34_end;
-        if (!(((Active*)col_instance_1)->flags & VISIBLE)) goto event_1636_34_end;
-        ((Active*)((Active*)col_instance_2))->get_movement()->bounce(true);
-        media.play_id(SOUND_MILLA_REFLECT_219, -1, 1);
-        ((Active*)((Active*)col_instance_2))->get_movement()->set_speed(100);
-    }
-    event_1636_34_end: ;
+    ((Frames*)frame)->loop_import_deadzones_0();
 }
-void Frames::col_16_34()
+void Frames::loop_wrapper_sound_stoppush_33(void * frame)
 {
-    event_func_7909();
+    ((Frames*)frame)->loop_sound_stoppush_0();
 }
-void Frames::event_func_7910()
+void Frames::loop_wrapper_stop_voices_33(void * frame)
 {
-    // event 1620_34
-    {
-        if (!(group_main_engine_1)) goto event_1620_34_end;
-        if (!(((Active*)col_instance_1)->flags & VISIBLE)) goto event_1620_34_end;
-        media.play_id(SOUND_METALHIT_45, -1, 1);
-        FrameObject * single_instance_1620_34_0; single_instance_1620_34_0 = NULL;
-        // select single: true false false
-        {
-            FrameObject * new_obj;
-            new_obj = add_object(create_effectsexplosion02_411(((Active*)col_instance_2)->x + 0, ((Active*)col_instance_2)->y + 0), ((Active*)col_instance_2)->layer);
-            if (single_instance_1620_34_0 == NULL)
-                single_instance_1620_34_0 = new_obj;
-        }
-        ((Active*)((Active*)col_instance_2))->destroy();
-    }
-    event_1620_34_end: ;
+    ((Frames*)frame)->loop_stop_voices_8();
 }
-void Frames::col_17_34()
+void Frames::loop_wrapper_rings_ringloss_step_33(void * frame)
 {
-    event_func_7910();
+    ((Frames*)frame)->loop_rings_ringloss_step_13();
 }
-void Frames::event_func_7911()
+void Frames::loop_wrapper_p3_33(void * frame)
 {
-    // event 1707_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_boss_assistance_1 && group_main_engine_level_specific_methods_bosses_boss_assistance_block_physics_1)) goto event_1707_34_end;
-        if (!((((Active*)col_instance_2)->alterables->values.get(0)) == (2))) goto event_1707_34_end;
-        ((Active*)((Active*)col_instance_2))->alterables->values.set(0, 3);
-        FrameObject * single_instance_1707_34_0; single_instance_1707_34_0 = NULL;
-        // select single: true false false
-        {
-            FrameObject * new_obj;
-            new_obj = add_object(create_effectswhiteburst_5(((Active*)col_instance_2)->x + 0, ((Active*)col_instance_2)->y + 0), ((Active*)col_instance_2)->layer);
-            if (single_instance_1707_34_0 == NULL)
-                single_instance_1707_34_0 = new_obj;
-        }
-    }
-    event_1707_34_end: ;
+    ((Frames*)frame)->loop_p3_32();
 }
-void Frames::col_19_34()
+void Frames::loop_wrapper_sound_pounce_33(void * frame)
 {
-    event_func_1336();
-    event_func_7911();
+    ((Frames*)frame)->loop_sound_pounce_13();
 }
-void Frames::test_collisions_34()
+void Frames::loop_wrapper_p0_33(void * frame)
 {
-    test_collisions(player_389_instances, bossrapidbullet_1834_instances, 1, 1, (EventFunction)&Frames::col_0_34);
-    test_collisions(player_389_instances, bossmissile_2023_instances, 2, 1, (EventFunction)&Frames::col_1_34);
-    test_collisions(qualifier_19, qualifier_19, 2147483648, 2147483648, (EventFunction)&Frames::col_0_13);
-    test_collisions(qualifier_7, objectcrystal_279_instances, 1073741824, 1, (EventFunction)&Frames::col_1_13);
-    test_collisions(qualifier_20, objectcrystal_279_instances, 2147483648, 2, (EventFunction)&Frames::col_2_13);
-    test_collisions(qualifier_19, scrollingfloor_2021_instances, 536870912, 1, (EventFunction)&Frames::col_5_34);
-    test_collisions(qualifier_8, effectsdebris_319_instances, 536870912, 1, (EventFunction)&Frames::col_3_13);
-    test_collisions(player_389_instances, bossplasmashot_2022_instances, 4, 1, (EventFunction)&Frames::col_7_34);
-    test_collisions(qualifier_7, bossplasmashot_2022_instances, 268435456, 2, (EventFunction)&Frames::col_8_34);
-    test_collisions(playerreflect_447_instances, bossplasmashot_2022_instances, 1, 4, (EventFunction)&Frames::col_9_34);
-    test_collisions(qualifier_7, playerprojectile_320_instances, 134217728, 1, (EventFunction)&Frames::col_6_13);
-    test_collisions(qualifier_20, playerprojectile_320_instances, 67108864, 2, (EventFunction)&Frames::col_7_13);
-    test_collisions(qualifier_7, effectsdebris_319_instances, 33554432, 2, (EventFunction)&Frames::col_3_13);
-    test_collisions(bossplasmashot_2022_instances, bosspanthertarget_2035_instances, 8, 1, (EventFunction)&Frames::col_13_34);
-    test_collisions(qualifier_7, bossmissile_2023_instances, 16777216, 2, (EventFunction)&Frames::col_14_34);
-    test_collisions(qualifier_8, playerreflect_447_instances, 8388608, 2, (EventFunction)&Frames::col_5_13);
-    test_collisions_save(playerreflect_447_instances, bossmissile_2023_instances, 4, 4, (EventFunction)&Frames::col_16_34);
-    test_collisions(playerreflect_447_instances, bossrapidbullet_1834_instances, 8, 2, (EventFunction)&Frames::col_17_34);
-    test_collisions(monitoricon_331_instances, player_389_instances, 1, 8, (EventFunction)&Frames::col_8_13);
-    test_collisions(qualifier_7, playerreflect_447_instances, 4194304, 16, (EventFunction)&Frames::col_19_34);
-    test_collisions(qualifier_8, objectcrystal_279_instances, 2097152, 4, (EventFunction)&Frames::col_1_13);
-    ObjectList::iterator it1, it2;
-    for (it1 = playerreflect_447_instances.begin(); it1 != playerreflect_447_instances.end(); ++it1) {
-        col_instance_1 = it1->obj;
-        if (!col_instance_1->overlaps_background()) {
-            col_instance_1->flags &= ~REPEAT_BACK_COLLISION;
-            continue;
-        }
-        if (col_instance_1->flags & REPEAT_BACK_COLLISION) continue;
-        col_instance_1->flags |= REPEAT_BACK_COLLISION;
-        col_14_13();
-    }
-    for (it1 = objectcrystal_279_instances.begin(); it1 != objectcrystal_279_instances.end(); ++it1) {
-        col_instance_1 = it1->obj;
-        if (!col_instance_1->overlaps_background()) {
-            col_instance_1->flags &= ~REPEAT_BACK_COLLISION;
-            continue;
-        }
-        if (col_instance_1->flags & REPEAT_BACK_COLLISION) continue;
-        col_instance_1->flags |= REPEAT_BACK_COLLISION;
-        col_12_13();
-    }
-    for (it1 = playerprojectile_320_instances.begin(); it1 != playerprojectile_320_instances.end(); ++it1) {
-        col_instance_1 = it1->obj;
-        if (!col_instance_1->overlaps_background()) {
-            col_instance_1->flags &= ~REPEAT_BACK_COLLISION;
-            continue;
-        }
-        if (col_instance_1->flags & REPEAT_BACK_COLLISION) continue;
-        col_instance_1->flags |= REPEAT_BACK_COLLISION;
-        col_13_13();
-    }
-    for (it1 = effectsdebris_319_instances.begin(); it1 != effectsdebris_319_instances.end(); ++it1) {
-        col_instance_1 = it1->obj;
-        if (!col_instance_1->overlaps_background()) {
-            col_instance_1->flags &= ~REPEAT_BACK_COLLISION;
-            continue;
-        }
-        if (col_instance_1->flags & REPEAT_BACK_COLLISION) continue;
-        col_instance_1->flags |= REPEAT_BACK_COLLISION;
-        col_11_13();
-    }
+    ((Frames*)frame)->loop_p0_32();
 }
-void Frames::event_func_7912()
+void Frames::loop_wrapper_player01detectsensormain_33(void * frame)
 {
-    // event 1639_34
-    {
-        if (!(group_main_engine_1)) goto event_1639_34_end;
-        if (!(((Active*)foreach_instance_m)->alterables->flags.is_on(6))) goto event_1639_34_end;
-        if (!((((Active*)foreach_instance_m)->alterables->values.get(4)) < (45))) goto event_1639_34_end;
-        FrameObject * single_instance_1639_34_0; single_instance_1639_34_0 = NULL;
-        // select single: true false false
-        {
-            FrameObject * new_obj;
-            new_obj = add_object(create_effectsexplosion06_312(((Active*)foreach_instance_m)->x + 0, ((Active*)foreach_instance_m)->y + 0), ((Active*)foreach_instance_m)->layer);
-            if (single_instance_1639_34_0 == NULL)
-                single_instance_1639_34_0 = new_obj;
-        }
-        ((Active*)((Active*)single_instance_1639_34_0))->set_x(((Active*)foreach_instance_m)->get_x()+sin_deg(((Active*)foreach_instance_m)->alterables->values.get(4)*132)*(8+sin_deg(((Active*)foreach_instance_m)->alterables->values.get(4)*2)*40));
-        ((Active*)((Active*)single_instance_1639_34_0))->set_y(((Active*)foreach_instance_m)->get_y()-sin_deg(((Active*)foreach_instance_m)->alterables->values.get(4)*5)*80);
-        ((Active*)((Active*)single_instance_1639_34_0))->force_speed(30+cos_deg(((Active*)foreach_instance_m)->alterables->values.get(4)*143)*10);
-        ((Active*)((Active*)foreach_instance_m))->alterables->values.add(4, 1);
-        ((Active*)((Active*)foreach_instance_m))->set_visible(false);
-        ((Active*)((Active*)foreach_instance_m))->force_animation(8);
-        ((Active*)((Active*)foreach_instance_m))->get_movement()->stop(false);
-        ((Active*)((Active*)foreach_instance_m))->set_x(((Active*)foreach_instance_m)->get_x()-10);
-    }
-    event_1639_34_end: ;
+    ((Frames*)frame)->loop_player01detectsensormain_13();
 }
-void Frames::foreach_m_34()
+void Frames::loop_wrapper_sound_attack1_33(void * frame)
 {
-    event_func_7912();
+    ((Frames*)frame)->loop_sound_attack1_8();
 }
-void Frames::event_func_7913()
+void Frames::loop_wrapper_sound_attack0_33(void * frame)
 {
-    // event 6_34
-    {
-        if (!(group_main_engine_1)) goto event_6_34_end;
-        qualifier_19.clear_selection();
-        qualifier_20.clear_selection();
-        if (!check_overlap(qualifier_19, qualifier_20)) goto event_6_34_end;
-        for (QualifierIterator it(qualifier_19); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) == (2))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(6))) { it.deselect(); continue; }
-        }
-        if (!qualifier_19.has_selection()) goto event_6_34_end;
-        for (QualifierIterator it(qualifier_20); !it.end(); ++it) {
-            if (!(((Active*)(*it))->alterables->flags.is_off(5))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(6))) { it.deselect(); continue; }
-        }
-        if (!qualifier_20.has_selection()) goto event_6_34_end;
-        ((Active*)get_instance(bosspantherrider_1989_instances))->alterables->values.set(0, 3);
-    }
-    event_6_34_end: ;
+    ((Frames*)frame)->loop_sound_attack0_8();
 }
-void Frames::event_func_7914()
+void Frames::loop_wrapper_sound_attack3_33(void * frame)
 {
-    // event 7_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_lilac_and_carol_1)) goto event_7_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(0)) == (3))) goto event_7_34_end;
-        if (!((((Active*)get_instance(playerothers_123_instances))->alterables->values.get(5)) != (2))) goto event_7_34_end;
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(4, 0.074);
-    }
-    event_7_34_end: ;
+    ((Frames*)frame)->loop_sound_attack3_0();
 }
-void Frames::event_func_7915()
+void Frames::loop_wrapper_sound_attack2_33(void * frame)
 {
-    // event 8_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_lilac_and_carol_1)) goto event_8_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(11)) == (0))) goto event_8_34_end;
-        if (!(((Active*)get_instance(bosspanthervalues_2003_instances))->alterables->flags.is_off(0))) goto event_8_34_end;
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.sub(1, 10);
-        ((Active*)get_instance(bosspanthervalues_2003_instances))->alterables->flags.toggle(0);
-    }
-    event_8_34_end: ;
+    ((Frames*)frame)->loop_sound_attack2_0();
 }
-void Frames::event_func_7916()
+void Frames::loop_wrapper_sound_jump_33(void * frame)
 {
-    // event 9_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_lilac_and_carol_1)) goto event_9_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(11)) == (1))) goto event_9_34_end;
-        if (!(((Active*)get_instance(bosspanthervalues_2003_instances))->alterables->flags.is_on(0))) goto event_9_34_end;
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.add(1, 10);
-        ((Active*)get_instance(bosspanthervalues_2003_instances))->alterables->flags.toggle(0);
-    }
-    event_9_34_end: ;
+    ((Frames*)frame)->loop_sound_jump_13();
 }
-void Frames::event_func_7917()
+void Frames::loop_wrapper_p6_33(void * frame)
 {
-    // event 10_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_lilac_and_carol_1)) goto event_10_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(11)) == (0))) goto event_10_34_end;
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(18, 1);
-    }
-    event_10_34_end: ;
+    ((Frames*)frame)->loop_p6_32();
 }
-void Frames::event_func_7918()
+void Frames::loop_wrapper_p7_33(void * frame)
 {
-    // event 11_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_lilac_and_carol_1)) goto event_11_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(11)) == (0))) goto event_11_34_end;
-        playerskincarolbike_382_instances.clear_selection();
-        for (ObjectIterator it(playerskincarolbike_382_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) < (10))) { it.deselect(); continue; }
-        }
-        if (!playerskincarolbike_382_instances.has_selection()) goto event_11_34_end;
-        for (ObjectIterator it(playerskincarolbike_382_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(0, get_min(((Active*)*it)->alterables->values.get(0)+0.2, 10));
-        }
-    }
-    event_11_34_end: ;
+    ((Frames*)frame)->loop_p7_32();
 }
-void Frames::event_func_7919()
+void Frames::loop_wrapper_play_music_0_33(void * frame)
 {
-    // event 12_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_lilac_and_carol_1)) goto event_12_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(12)) != (9))) goto event_12_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(23)) < (frame_left()+16))) goto event_12_34_end;
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(23, frame_left()+16);
-    }
-    event_12_34_end: ;
+    ((Frames*)frame)->loop_play_music_0_13();
 }
-void Frames::event_func_7920()
+void Frames::loop_wrapper_play_music_1_33(void * frame)
 {
-    // event 13_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_lilac_and_carol_1)) goto event_13_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(11)) == (1))) goto event_13_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(12)) == (5))) goto event_13_34_end;
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(23, ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(23)+10);
-    }
-    event_13_34_end: ;
+    ((Frames*)frame)->loop_play_music_1_13();
 }
-void Frames::event_func_7921()
+void Frames::loop_wrapper_play_music_2_33(void * frame)
 {
-    // event 14_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_lilac_and_carol_1)) goto event_14_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(11)) == (1))) goto event_14_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(12)) == (5))) goto event_14_34_end;
-        if (!((((Active*)get_instance(playerothers_123_instances))->alterables->values.get(13)) < (30))) goto event_14_34_end;
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(23, get_max(((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(23)-10, frame_left()));
-    }
-    event_14_34_end: ;
+    ((Frames*)frame)->loop_play_music_2_13();
 }
-void Frames::event_func_7922()
+void Frames::loop_wrapper_p1_33(void * frame)
 {
-    // event 15_34
-    bool or_result_15_34 = false;
-    bool or_temp_result_15_34_0 = false;
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_lilac_and_carol_1)) goto or_event_15_34_0_end;
-        playermovementvalues_245_instances.clear_selection();
-        for (ObjectIterator it(playermovementvalues_245_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(11)) == (1))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(12)) != (5))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(12)) != (9))) { it.deselect(); continue; }
-        }
-        if (!playermovementvalues_245_instances.has_selection()) goto or_event_15_34_0_end;
-        playerinput_19_instances.clear_selection();
-        for (ObjectIterator it(playerinput_19_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(2)) == (1))) { it.deselect(); continue; }
-        }
-        if (!playerinput_19_instances.has_selection()) goto or_event_15_34_0_end;
-        or_result_15_34 = true;
-        or_temp_result_15_34_0 = true;
-    }
-    or_event_15_34_0_end: ;
-    playerinput_19_instances.clear_saved_selection();
-    playermovementvalues_245_instances.clear_saved_selection();
-    if (or_temp_result_15_34_0) {
-        playerinput_19_instances.save_selection();
-        playermovementvalues_245_instances.save_selection();
-    }
-    // event 15_34
-    bool or_temp_result_15_34_1 = false;
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_lilac_and_carol_1)) goto or_event_15_34_1_end;
-        playermovementvalues_245_instances.clear_selection();
-        for (ObjectIterator it(playermovementvalues_245_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(11)) == (1))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(12)) != (5))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(12)) != (9))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(1)) > (10))) { it.deselect(); continue; }
-        }
-        if (!playermovementvalues_245_instances.has_selection()) goto or_event_15_34_1_end;
-        playerinput_19_instances.clear_selection();
-        for (ObjectIterator it(playerinput_19_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(3)) == (0))) { it.deselect(); continue; }
-        }
-        if (!playerinput_19_instances.has_selection()) goto or_event_15_34_1_end;
-        or_result_15_34 = true;
-        or_temp_result_15_34_1 = true;
-        or_event_15_34_1_end: ;
-        if (or_temp_result_15_34_1) {
-            playerinput_19_instances.save_selection();
-            playermovementvalues_245_instances.save_selection();
-        }
-        if (!or_result_15_34) goto or_final_or_event_15_34_1_end;
-        playermovementvalues_245_instances.empty_selection();
-        playerinput_19_instances.empty_selection();
-        if (or_temp_result_15_34_0 || or_temp_result_15_34_1) {
-            playerinput_19_instances.restore_selection();
-        }
-        if (or_temp_result_15_34_0 || or_temp_result_15_34_1) {
-            playermovementvalues_245_instances.restore_selection();
-        }
-        for (ObjectIterator it(playermovementvalues_245_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(1, get_max(((Active*)*it)->alterables->values.get(1), 5.05));
-            ((Active*)*it)->alterables->values.sub(1, 0.2);
-        }
-    }
-    or_final_or_event_15_34_1_end: ;
+    ((Frames*)frame)->loop_p1_32();
 }
-void Frames::event_func_7923()
+void Frames::loop_wrapper_play_music_4_33(void * frame)
 {
-    // event 16_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_lilac_and_carol_1)) goto event_16_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(11)) == (1))) goto event_16_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(12)) != (5))) goto event_16_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(12)) != (9))) goto event_16_34_end;
-        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(2)) == (0))) goto event_16_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(1)) < (10))) goto event_16_34_end;
-        ((Active*)get_instance(playerinput_19_instances))->alterables->values.set(3, 1);
-    }
-    event_16_34_end: ;
+    ((Frames*)frame)->loop_play_music_4_23();
 }
-void Frames::event_func_7924()
+void Frames::loop_wrapper_play_music_5_33(void * frame)
 {
-    // event 17_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_lilac_and_carol_1)) goto event_17_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(11)) == (1))) goto event_17_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(12)) != (5))) goto event_17_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(12)) != (9))) goto event_17_34_end;
-        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(3)) == (1))) goto event_17_34_end;
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.add(1, 0.2);
-    }
-    event_17_34_end: ;
+    ((Frames*)frame)->loop_play_music_5_32();
 }
-void Frames::event_func_7925()
+void Frames::loop_wrapper_play_music_6_33(void * frame)
 {
-    // event 18_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_lilac_and_carol_1)) goto event_18_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(11)) == (1))) goto event_18_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(12)) != (8))) goto event_18_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(12)) != (9))) goto event_18_34_end;
-        if (!((((Active*)get_instance(playerothers_123_instances))->alterables->values.get(10)) <= (0))) goto event_18_34_end;
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(23, ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(23)-10);
-    }
-    event_18_34_end: ;
+    ((Frames*)frame)->loop_play_music_5_32();
 }
-void Frames::event_func_7926()
+void Frames::loop_wrapper_p5_33(void * frame)
 {
-    // event 19_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_lilac_and_carol_1)) goto event_19_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(12)) == (4))) goto event_19_34_end;
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(12, 0);
-    }
-    event_19_34_end: ;
+    ((Frames*)frame)->loop_p5_32();
 }
-void Frames::event_func_7927()
+void Frames::loop_wrapper_play_music_8_33(void * frame)
 {
-    // event 20_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_lilac_and_carol_1)) goto event_20_34_end;
-        ((Active*)get_instance(bosspanthervalues_2003_instances))->alterables->values.add(14, 15);
-        scrollingfloor_2021_instances.clear_selection();
-        for (ObjectIterator it(scrollingfloor_2021_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(0, 15);
-            ((Active*)*it)->set_x(((Active*)get_instance(bosspanthervalues_2003_instances))->get_x()-cos_deg(0)*((Active*)*it)->alterables->values.get(0));
-            ((Active*)*it)->set_y(((Active*)get_instance(bosspanthervalues_2003_instances))->get_y()+sin_deg(0)*((Active*)*it)->alterables->values.get(0));
-            ((Active*)*it)->move_back();
-        }
-    }
-    event_20_34_end: ;
+    ((Frames*)frame)->loop_play_music_8_13();
 }
-void Frames::event_func_7928()
+void Frames::loop_wrapper_process_call_me_33(void * frame)
 {
-    // event 21_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_lilac_and_carol_1)) goto event_21_34_end;
-        if (!((((Active*)get_instance(bosspanthervalues_2003_instances))->alterables->values.get(14)) >= (128))) goto event_21_34_end;
-        ((Active*)get_instance(bosspanthervalues_2003_instances))->alterables->values.sub(14, 128);
-        FrameObject * single_instance_21_34_0; single_instance_21_34_0 = NULL;
-        // select single: true false false
-        {
-            FrameObject * parent = ((Active*)get_instance(bosspanthervalues_2003_instances));
-            {
-                FrameObject * new_obj;
-                new_obj = add_object(create_scrollingfloor_2021(parent->x + 0, parent->y + 0), parent->layer);
-                if (single_instance_21_34_0 == NULL)
-                    single_instance_21_34_0 = new_obj;
-            }
-        }
-        ((Active*)((Active*)single_instance_21_34_0))->alterables->values.set(0, ((Active*)get_instance(bosspanthervalues_2003_instances))->alterables->values.get(14));
-    }
-    event_21_34_end: ;
+    ((Frames*)frame)->loop_process_call_me_13();
 }
-void Frames::event_func_7929()
+void Frames::loop_wrapper_player01detectsensorangles_33(void * frame)
 {
-    // event 22_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_lilac_and_carol_1)) goto event_22_34_end;
-        scrollingfloor_2021_instances.clear_selection();
-        for (ObjectIterator it(scrollingfloor_2021_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) > (800))) { it.deselect(); continue; }
-        }
-        if (!scrollingfloor_2021_instances.has_selection()) goto event_22_34_end;
-        for (ObjectIterator it(scrollingfloor_2021_instances); !it.end(); ++it) {
-            ((Active*)*it)->destroy();
-        }
-    }
-    event_22_34_end: ;
+    ((Frames*)frame)->loop_player01detectsensorangles_13();
 }
-void Frames::event_func_7930()
+void Frames::loop_wrapper_gui_shiftup_33(void * frame)
 {
-    // event 23_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_lilac_and_carol_1)) goto event_23_34_end;
-        if (!((((Active*)get_instance(playerothers_123_instances))->alterables->values.get(24)) == (7))) goto event_23_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(1)) < (0))) goto event_23_34_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(23)) <= (((Active*)get_instance(mastercamera_430_instances))->alterables->values.get(2)+18))) goto event_23_34_end;
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(1, -1);
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(23, ((Active*)get_instance(mastercamera_430_instances))->alterables->values.get(2)+18);
-    }
-    event_23_34_end: ;
+    ((Frames*)frame)->loop_gui_shiftup_14();
 }
-void Frames::event_func_7931()
+void Frames::loop_wrapper_process_call_unqueue_music_33(void * frame)
 {
-    // event 24_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_milla_and_torque_1)) goto event_24_34_end;
-        if (!((global_values->get(3)) < (4))) goto event_24_34_end;
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(24, 170);
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(23, 520);
-        playerassist_2028_instances.clear_selection();
-        for (ObjectIterator it(playerassist_2028_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(0, 520);
-            ((Active*)*it)->alterables->values.set(1, 200);
-        }
-    }
-    event_24_34_end: ;
+    ((Frames*)frame)->loop_process_call_unqueue_music_13();
 }
-void Frames::event_func_7932()
+void Frames::loop_wrapper_play_music_7_33(void * frame)
 {
-    // event 25_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_milla_and_torque_1)) goto event_25_34_end;
-        playerassist_2028_instances.clear_selection();
-        for (ObjectIterator it(playerassist_2028_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(0, ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(23));
-            ((Active*)*it)->set_x(((Active*)*it)->alterables->values.get(0));
-            ((Active*)*it)->set_y(((Active*)*it)->alterables->values.get(1)+cos_deg(((Active*)*it)->alterables->values.get(2)*2+90)*8);
-            ((Active*)*it)->alterables->values.set(2, (((Active*)*it)->alterables->values.get(2)+0.7)%math_helper%360);
-        }
-        ((Active*)get_instance(planeplatform_2038_instances))->alterables->values.set(8, ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(23));
-        ((Active*)get_instance(planeplatform_2038_instances))->alterables->values.set(9, ((Active*)get_single(playerassist_2028_instances, default_active_instance))->get_y());
-        ((Active*)get_instance(planeplatform_2038_instances))->set_x(((Active*)get_instance(planeplatform_2038_instances))->alterables->values.get(8));
-        ((Active*)get_instance(planeplatform_2038_instances))->set_y(((Active*)get_instance(planeplatform_2038_instances))->alterables->values.get(9));
-        ((Active*)get_instance(mastercamera_430_instances))->alterables->values.set(7, 100-(((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(24)*0.5));
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(23, get_min(((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(23), width));
-    }
-    event_25_34_end: ;
+    ((Frames*)frame)->loop_play_music_5_32();
 }
-void Frames::event_func_7933()
+void Frames::loop_wrapper_player01_interruption_control_33(void * frame)
 {
-    // event 26_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_milla_and_torque_1)) goto event_26_34_end;
-        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(0)) == (1))) goto event_26_34_end;
-        playerassist_2028_instances.clear_selection();
-        for (ObjectIterator it(playerassist_2028_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(1, get_max(((Active*)*it)->alterables->values.get(1)-2, 70));
-        }
-    }
-    event_26_34_end: ;
+    ((Frames*)frame)->loop_player01_interruption_control_32();
 }
-void Frames::event_func_7934()
+void Frames::loop_wrapper_process_call_unlock_music_33(void * frame)
 {
-    // event 27_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_milla_and_torque_1)) goto event_27_34_end;
-        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(1)) == (1))) goto event_27_34_end;
-        playerassist_2028_instances.clear_selection();
-        for (ObjectIterator it(playerassist_2028_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(1, get_min(((Active*)*it)->alterables->values.get(1)+2, 230));
-        }
-    }
-    event_27_34_end: ;
+    ((Frames*)frame)->loop_process_call_unlock_music_13();
 }
-void Frames::event_func_7935()
+void Frames::loop_wrapper_player01up_33(void * frame)
 {
-    // event 28_34
-    {
-        if (!(group_main_engine_1 && group_main_engine_scrolling_floor_milla_and_torque_1)) goto event_28_34_end;
-        if (not_always_28_34 > loop_count) {
-            not_always_28_34 = loop_count + 2;
-            goto event_28_34_end;
-        }
-        not_always_28_34 = loop_count + 2;
-            group_main_engine_level_specific_methods_bosses_boss_assistance_torque_s_plane_1 = false;
-    
-            group_main_engine_level_specific_methods_bosses_boss_assistance_milla_s_items_1 = false;
-    
-            group_main_engine_level_specific_methods_bosses_boss_assistance_block_physics_1 = false;
-    
-    }
-    event_28_34_end: ;
+    ((Frames*)frame)->loop_player01up_13();
+}
+void Frames::loop_wrapper_sound_dig2_33(void * frame)
+{
+    ((Frames*)frame)->loop_sound_dig2_0();
+}
+void Frames::loop_wrapper_sound_dig3_33(void * frame)
+{
+    ((Frames*)frame)->loop_sound_dig3_0();
+}
+void Frames::loop_wrapper_sound_dig0_33(void * frame)
+{
+    ((Frames*)frame)->loop_sound_dig0_0();
+}
+void Frames::loop_wrapper_sound_dig1_33(void * frame)
+{
+    ((Frames*)frame)->loop_sound_dig1_0();
+}
+void Frames::loop_wrapper_spawn_crystals_33(void * frame)
+{
+    ((Frames*)frame)->loop_spawn_crystals_13();
+}
+void Frames::loop_wrapper_spawndebris_33(void * frame)
+{
+    ((Frames*)frame)->loop_spawndebris_32();
+}
+void Frames::loop_wrapper_player01detectsensorslope_33(void * frame)
+{
+    ((Frames*)frame)->loop_player01detectsensorslope_13();
+}
+void Frames::loop_wrapper_start_player_33(void * frame)
+{
+    ((Frames*)frame)->loop_start_player_13();
+}
+void Frames::loop_wrapper_sound_help_33(void * frame)
+{
+    ((Frames*)frame)->loop_sound_help_0();
+}
+void Frames::loop_wrapper_process_call_reset_music_33(void * frame)
+{
+    ((Frames*)frame)->loop_process_call_reset_music_13();
+}
+void Frames::loop_wrapper_petal_loss_33(void * frame)
+{
+    ((Frames*)frame)->loop_petal_loss_13();
+}
+void Frames::loop_wrapper_player01down_33(void * frame)
+{
+    ((Frames*)frame)->loop_player01down_13();
+}
+void Frames::loop_wrapper_spawn_rings_33(void * frame)
+{
+    ((Frames*)frame)->loop_spawn_rings_13();
+}
+void Frames::loop_wrapper_camera_mode1_33(void * frame)
+{
+    ((Frames*)frame)->loop_camera_mode1_13();
+}
+void Frames::loop_wrapper_player01slopesup_33(void * frame)
+{
+    ((Frames*)frame)->loop_player01slopesup_13();
+}
+void Frames::loop_wrapper_lamp_33(void * frame)
+{
+    ((Frames*)frame)->loop_lamp_29();
+}
+void Frames::loop_wrapper_player01detectsensoredges_33(void * frame)
+{
+    ((Frames*)frame)->loop_player01detectsensoredges_13();
+}
+void Frames::loop_wrapper_player01detectsensorbottom_33(void * frame)
+{
+    ((Frames*)frame)->loop_player01detectsensorbottom_13();
+}
+void Frames::loop_wrapper_player01detectsensorleft_33(void * frame)
+{
+    ((Frames*)frame)->loop_player01detectsensorleft_13();
 }

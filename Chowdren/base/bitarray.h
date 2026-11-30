@@ -9,15 +9,13 @@
 #define alloca _alloca
 #endif
 
-#elif defined(CHOWDREN_IS_DESKTOP)
+#elif defined(CHOWDREN_IS_DESKTOP) || defined(CHOWDREN_IS_WIIU)
 #include <alloca.h>
 #else
 #include <stdlib.h>
 #endif
 
 #include <string.h>
-
-#include <iostream>
 
 class BaseBitArray
 {
@@ -36,18 +34,34 @@ public:
 
     unsigned long get(int index)
     {
-        return data[index / WORD_SIZE] & (1 << (index % WORD_SIZE));
+        return data[index / WORD_SIZE] & (1UL << (index % WORD_SIZE));
     }
 
     void set(int index)
     {
-        data[index / WORD_SIZE] |= 1 << (index % WORD_SIZE);
+        data[index / WORD_SIZE] |= 1UL << (index % WORD_SIZE);
+    }
+
+    void unset(int index)
+    {
+        data[index / WORD_SIZE] &= ~(1UL << (index % WORD_SIZE));
     }
 };
 
-#define GET_BITARRAY_ITEMS(N) ((N) / BaseBitArray::WORD_SIZE + 1)
+#define GET_BITARRAY_PAD(N) ((((N) % BaseBitArray::WORD_SIZE) == 0) ? 0 : 1)
+#define GET_BITARRAY_ITEMS(N) ((N) / BaseBitArray::WORD_SIZE +\
+                               GET_BITARRAY_PAD(N))
 #define GET_BITARRAY_SIZE(N) (sizeof(BaseBitArray::word_t) *\
                               GET_BITARRAY_ITEMS(N))
+
+class BitArray : public BaseBitArray
+{
+public:
+    BitArray()
+    : BaseBitArray(NULL)
+    {
+    }
+};
 
 class StackBitArray : public BaseBitArray
 {

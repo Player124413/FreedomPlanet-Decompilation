@@ -17,8 +17,12 @@ public:
         MONOCHROME,
         ZOOMOFFSET,
         PIXELOUTLINE,
+        FONTOUTLINE,
         COLDIRBLUR,
         CHANNELBLUR,
+        CHANNELBLURADD,
+        BLUR,
+        BLURADD,
         ROTATESUB,
         SUBPX,
         SIMPLEMASK,
@@ -43,12 +47,16 @@ public:
         ADDITIVE,
         OFFSET,
         MIXER,
+        DISPLAY,
+        LINEARBURN,
+        LINEARDODGE,
 
         // internal effects
         SURFACESUBTRACT,
         LAYERCOLOR,
         PERSPECTIVE,
-        PIXELSCALE
+        PIXELSCALE,
+        FONT
     };
 
     static int offset[2];
@@ -99,9 +107,12 @@ public:
 
     // textures
     static Texture create_tex(void * pixels, Format f, int width, int height);
+    static void delete_tex(Texture tex);
     static void set_filter(Texture tex, bool linear);
 
 #ifdef CHOWDREN_IS_3DS
+    static void set_storage(bool vram);
+    static bool is_vram_full();
     static void set_global_depth(float depth);
     static void set_depth(float depth);
 #endif

@@ -1,8 +1,10 @@
 .vs/
 .vscode/
 .vs_code/
+build/
+image_cache/
 out/
 Output*/
-Assets.dat
-Assets2.dat
+Assets*.dat
 CMakeLists2.txt
+RCa04828

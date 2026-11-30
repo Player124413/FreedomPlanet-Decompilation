@@ -77,6 +77,8 @@ void Frames::event_func_151()
                 loop_record_inputs_index++;
             }
         }
+        // {}
+        // {}
     }
     event_67_0_end: ;
 }
@@ -321,7 +323,7 @@ void Frames::event_func_168()
     {
         // group: - Analog Factors
         if (!((((Active*)get_instance(inputsp1_21_instances))->alterables->values.get(8)) > (0))) goto event_105_0_end;
-        ((Active*)get_instance(inputsp1_21_instances))->alterables->values.set(16, (((Active*)get_instance(inputsp1_21_instances))->alterables->values.get(0)-((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(9))/math_helper/(1000.0-((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(9)));
+        ((Active*)get_instance(inputsp1_21_instances))->alterables->values.set(16, (((Active*)get_instance(inputsp1_21_instances))->alterables->values.get(0)-((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(9))/MathHelper()/(1000.0-((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(9)));
     }
     event_105_0_end: ;
 }
@@ -331,7 +333,7 @@ void Frames::event_func_169()
     {
         // group: - Analog Factors
         if (!((((Active*)get_instance(inputsp1_21_instances))->alterables->values.get(9)) > (0))) goto event_106_0_end;
-        ((Active*)get_instance(inputsp1_21_instances))->alterables->values.set(17, (((Active*)get_instance(inputsp1_21_instances))->alterables->values.get(1)-((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(9))/math_helper/(1000.0-((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(9)));
+        ((Active*)get_instance(inputsp1_21_instances))->alterables->values.set(17, (((Active*)get_instance(inputsp1_21_instances))->alterables->values.get(1)-((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(9))/MathHelper()/(1000.0-((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(9)));
     }
     event_106_0_end: ;
 }
@@ -341,7 +343,7 @@ void Frames::event_func_170()
     {
         // group: - Analog Factors
         if (!((((Active*)get_instance(inputsp1_21_instances))->alterables->values.get(10)) > (0))) goto event_107_0_end;
-        ((Active*)get_instance(inputsp1_21_instances))->alterables->values.set(18, (((Active*)get_instance(inputsp1_21_instances))->alterables->values.get(2)-((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(8))/math_helper/(1000.0-((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(8)));
+        ((Active*)get_instance(inputsp1_21_instances))->alterables->values.set(18, (((Active*)get_instance(inputsp1_21_instances))->alterables->values.get(2)-((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(8))/MathHelper()/(1000.0-((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(8)));
     }
     event_107_0_end: ;
 }
@@ -351,7 +353,7 @@ void Frames::event_func_171()
     {
         // group: - Analog Factors
         if (!((((Active*)get_instance(inputsp1_21_instances))->alterables->values.get(11)) > (0))) goto event_108_0_end;
-        ((Active*)get_instance(inputsp1_21_instances))->alterables->values.set(19, (((Active*)get_instance(inputsp1_21_instances))->alterables->values.get(3)-((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(8))/math_helper/(1000.0-((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(8)));
+        ((Active*)get_instance(inputsp1_21_instances))->alterables->values.set(19, (((Active*)get_instance(inputsp1_21_instances))->alterables->values.get(3)-((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(8))/MathHelper()/(1000.0-((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(8)));
     }
     event_108_0_end: ;
 }
@@ -542,7 +544,7 @@ void Frames::event_func_185()
     {
         // group: - Unpack and assign
         if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(0)) == (0))) goto event_122_0_end;
-        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&math_helper&1) == (1))) goto event_122_0_end;
+        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&MathHelper()&1) == (1))) goto event_122_0_end;
         ((Active*)get_instance(playerinput_19_instances))->alterables->values.set(6, 1);
     }
     event_122_0_end: ;
@@ -553,7 +555,7 @@ void Frames::event_func_186()
     {
         // group: - Unpack and assign
         if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(1)) == (0))) goto event_123_0_end;
-        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&math_helper&2) == (2))) goto event_123_0_end;
+        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&MathHelper()&2) == (2))) goto event_123_0_end;
         ((Active*)get_instance(playerinput_19_instances))->alterables->values.set(7, 1);
     }
     event_123_0_end: ;
@@ -564,7 +566,7 @@ void Frames::event_func_187()
     {
         // group: - Unpack and assign
         if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(2)) == (0))) goto event_124_0_end;
-        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&math_helper&4) == (4))) goto event_124_0_end;
+        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&MathHelper()&4) == (4))) goto event_124_0_end;
         ((Active*)get_instance(playerinput_19_instances))->alterables->values.set(8, 1);
     }
     event_124_0_end: ;
@@ -575,7 +577,7 @@ void Frames::event_func_188()
     {
         // group: - Unpack and assign
         if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(3)) == (0))) goto event_125_0_end;
-        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&math_helper&8) == (8))) goto event_125_0_end;
+        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&MathHelper()&8) == (8))) goto event_125_0_end;
         ((Active*)get_instance(playerinput_19_instances))->alterables->values.set(9, 1);
     }
     event_125_0_end: ;
@@ -586,7 +588,7 @@ void Frames::event_func_189()
     {
         // group: - Unpack and assign
         if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(4)) == (0))) goto event_126_0_end;
-        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&math_helper&16) == (16))) goto event_126_0_end;
+        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&MathHelper()&16) == (16))) goto event_126_0_end;
         ((Active*)get_instance(playerinput_19_instances))->alterables->values.set(10, 1);
     }
     event_126_0_end: ;
@@ -597,7 +599,7 @@ void Frames::event_func_190()
     {
         // group: - Unpack and assign
         if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(5)) == (0))) goto event_127_0_end;
-        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&math_helper&32) == (32))) goto event_127_0_end;
+        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&MathHelper()&32) == (32))) goto event_127_0_end;
         ((Active*)get_instance(playerinput_19_instances))->alterables->values.set(11, 1);
     }
     event_127_0_end: ;
@@ -608,7 +610,7 @@ void Frames::event_func_191()
     {
         // group: - Unpack and assign
         if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(13)) == (0))) goto event_128_0_end;
-        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&math_helper&64) == (64))) goto event_128_0_end;
+        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&MathHelper()&64) == (64))) goto event_128_0_end;
         ((Active*)get_instance(playerinput_19_instances))->alterables->values.set(14, 1);
     }
     event_128_0_end: ;
@@ -653,7 +655,7 @@ void Frames::event_func_194()
     // event 131_0
     {
         // group: - Unpack and assign
-        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&math_helper&1) == (1))) goto event_131_0_end;
+        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&MathHelper()&1) == (1))) goto event_131_0_end;
         ((Active*)get_instance(playerinput_19_instances))->alterables->values.set(0, 1);
     }
     event_131_0_end: ;
@@ -663,7 +665,7 @@ void Frames::event_func_195()
     // event 132_0
     {
         // group: - Unpack and assign
-        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&math_helper&2) == (2))) goto event_132_0_end;
+        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&MathHelper()&2) == (2))) goto event_132_0_end;
         ((Active*)get_instance(playerinput_19_instances))->alterables->values.set(1, 1);
     }
     event_132_0_end: ;
@@ -673,7 +675,7 @@ void Frames::event_func_196()
     // event 133_0
     {
         // group: - Unpack and assign
-        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&math_helper&4) == (4))) goto event_133_0_end;
+        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&MathHelper()&4) == (4))) goto event_133_0_end;
         ((Active*)get_instance(playerinput_19_instances))->alterables->values.set(2, 1);
     }
     event_133_0_end: ;
@@ -683,7 +685,7 @@ void Frames::event_func_197()
     // event 134_0
     {
         // group: - Unpack and assign
-        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&math_helper&8) == (8))) goto event_134_0_end;
+        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&MathHelper()&8) == (8))) goto event_134_0_end;
         ((Active*)get_instance(playerinput_19_instances))->alterables->values.set(3, 1);
     }
     event_134_0_end: ;
@@ -693,7 +695,7 @@ void Frames::event_func_198()
     // event 135_0
     {
         // group: - Unpack and assign
-        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&math_helper&16) == (16))) goto event_135_0_end;
+        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&MathHelper()&16) == (16))) goto event_135_0_end;
         ((Active*)get_instance(playerinput_19_instances))->alterables->values.set(4, 1);
     }
     event_135_0_end: ;
@@ -703,7 +705,7 @@ void Frames::event_func_199()
     // event 136_0
     {
         // group: - Unpack and assign
-        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&math_helper&32) == (32))) goto event_136_0_end;
+        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&MathHelper()&32) == (32))) goto event_136_0_end;
         ((Active*)get_instance(playerinput_19_instances))->alterables->values.set(5, 1);
     }
     event_136_0_end: ;
@@ -713,7 +715,7 @@ void Frames::event_func_200()
     // event 137_0
     {
         // group: - Unpack and assign
-        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&math_helper&64) == (64))) goto event_137_0_end;
+        if (!((((Active*)get_instance(masterinput_20_instances))->alterables->values.get(0)&MathHelper()&64) == (64))) goto event_137_0_end;
         ((Active*)get_instance(playerinput_19_instances))->alterables->values.set(13, 1);
     }
     event_137_0_end: ;
@@ -1036,7 +1038,7 @@ void Frames::event_func_225()
     {
         if (!(group_debug_mode_1 && group_debug_mode_debugging_1)) goto event_237_0_end;
         if (!(is_key_pressed_once(SDLK_5))) goto event_237_0_end;
-        set_lives(((manager.lives)%math_helper%5)+1);
+        set_lives(((manager.lives)%MathHelper()%5)+1);
     }
     event_237_0_end: ;
 }
@@ -1046,6 +1048,7 @@ void Frames::event_func_226()
     {
         // group: Screen size
         if (!(is_key_pressed_once(SDLK_F5))) goto event_241_0_end;
+        manager.set_scale_type(2);
         manager.set_window_scale(1.0);
         manager.set_window(false);
     WindowControl::set_width(global_values->get(16)+get_abs(WindowControl::get_width()-WindowControl::get_width()));
@@ -1061,6 +1064,7 @@ void Frames::event_func_227()
     {
         // group: Screen size
         if (!(is_key_pressed_once(SDLK_F6))) goto event_242_0_end;
+        manager.set_scale_type(2);
         manager.set_window_scale(2.0);
         manager.set_window(false);
     WindowControl::set_width(global_values->get(16)*2+get_abs(WindowControl::get_width()-WindowControl::get_width()));
@@ -1076,6 +1080,7 @@ void Frames::event_func_228()
     {
         // group: Screen size
         if (!(is_key_pressed_once(SDLK_F7))) goto event_243_0_end;
+        manager.set_scale_type(2);
         manager.set_window_scale(3.0);
         manager.set_window(false);
     WindowControl::set_width(global_values->get(16)*3+get_abs(WindowControl::get_width()-WindowControl::get_width()));
@@ -1091,6 +1096,7 @@ void Frames::event_func_229()
     {
         // group: Screen size
         if (!(is_key_pressed_once(SDLK_F8))) goto event_244_0_end;
+        manager.set_scale_type(0);
         manager.set_window_scale(1.0);
         manager.set_window(true);
         global_values->set(24, 4);
@@ -1100,6 +1106,7 @@ void Frames::event_func_229()
 void Frames::handle_frame_1_events()
 {
     test_collisions_0();
+    if (next_frame != -1) return;
     if (!group_game_startup_1) goto group_game_startup_1_end;
     event_func_98();
     event_func_99();
@@ -1302,7 +1309,7 @@ void Frames::event_func_230()
         bgstar_4_instances.clear_selection();
         spread_value(bgstar_4_instances, 2, 0);
         for (ObjectIterator it(bgstar_4_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_frame(((Active*)*it)->alterables->values.get(2)%math_helper%20);
+            ((Active*)*it)->force_frame(((Active*)*it)->alterables->values.get(2)%MathHelper()%20);
             ((Active*)*it)->restore_frame();
         }
         static FlatObjectList swap_1_0;
@@ -1323,14 +1330,14 @@ void Frames::event_func_231()
     {
         if (!(group_game_startup_1)) goto event_2_0_end;
         ((SteamObject*)get_instance(sarassteampluginfreedomplanet_26_instances))->download("./records.dat");
-        ((ArrayObject*)get_instance(recorddata_34_instances))->load(get_app_drive()+get_app_dir()+str_records_dat_9);
+        ((ArrayObject*)get_instance(recorddata_34_instances))->load(str_records_dat_9);
         media.stop_samples();
         ((TextBlitter*)get_instance(locationname_25_instances))->load(str_data_font_bmp_7);
         ((TextBlitter*)get_instance(locationname_25_instances))->alterables->strings.set(0, str_shuigang_palace_10+newline_character+str_planet_avalice_11);
         bgstar_4_instances.clear_selection();
         spread_value(bgstar_4_instances, 2, 0);
         for (ObjectIterator it(bgstar_4_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_frame(((Active*)*it)->alterables->values.get(2)%math_helper%20);
+            ((Active*)*it)->force_frame(((Active*)*it)->alterables->values.get(2)%MathHelper()%20);
             ((Active*)*it)->restore_frame();
         }
         static FlatObjectList swap_2_0;
@@ -1338,6 +1345,7 @@ void Frames::event_func_231()
         for (ObjectIterator it(bgstar_4_instances); !it.end(); ++it) {
             swap_2_0.push_back(((Active*)*it));
         }
+        global_values->set(25, 100-((ArrayObject*)get_instance(recorddata_34_instances))->get_value(1, 31));
         swap_position(swap_2_0);
     }
     event_2_0_end: ;
@@ -1349,6 +1357,7 @@ void Frames::event_func_232()
         if (!(group_game_startup_1)) goto event_3_0_end;
         if (!((global_values->get(24)) == (0))) goto event_3_0_end;
         if (!((((ArrayObject*)get_instance(recorddata_34_instances))->get_value(1, 34)) <= (0))) goto event_3_0_end;
+        manager.set_scale_type(2);
         manager.set_window_scale(2.0);
         manager.set_window(false);
     WindowControl::set_width(global_values->get(16)*2+get_abs(WindowControl::get_width()-WindowControl::get_width()));
@@ -1365,6 +1374,7 @@ void Frames::event_func_233()
         if (!(group_game_startup_1)) goto event_4_0_end;
         if (!((global_values->get(24)) == (0))) goto event_4_0_end;
         if (!((((ArrayObject*)get_instance(recorddata_34_instances))->get_value(1, 34)) == (1))) goto event_4_0_end;
+        manager.set_scale_type(2);
         manager.set_window_scale(1.0);
         manager.set_window(false);
     WindowControl::set_width(global_values->get(16)+get_abs(WindowControl::get_width()-WindowControl::get_width()));
@@ -1381,6 +1391,7 @@ void Frames::event_func_234()
         if (!(group_game_startup_1)) goto event_5_0_end;
         if (!((global_values->get(24)) == (0))) goto event_5_0_end;
         if (!((((ArrayObject*)get_instance(recorddata_34_instances))->get_value(1, 34)) == (2))) goto event_5_0_end;
+        manager.set_scale_type(2);
         manager.set_window_scale(2.0);
         manager.set_window(false);
     WindowControl::set_width(global_values->get(16)*2+get_abs(WindowControl::get_width()-WindowControl::get_width()));
@@ -1397,6 +1408,7 @@ void Frames::event_func_235()
         if (!(group_game_startup_1)) goto event_6_0_end;
         if (!((global_values->get(24)) == (0))) goto event_6_0_end;
         if (!((((ArrayObject*)get_instance(recorddata_34_instances))->get_value(1, 34)) == (3))) goto event_6_0_end;
+        manager.set_scale_type(2);
         manager.set_window_scale(3.0);
         manager.set_window(false);
     WindowControl::set_width(global_values->get(16)*3+get_abs(WindowControl::get_width()-WindowControl::get_width()));
@@ -1413,6 +1425,7 @@ void Frames::event_func_236()
         if (!(group_game_startup_1)) goto event_7_0_end;
         if (!((global_values->get(24)) == (0))) goto event_7_0_end;
         if (!((((ArrayObject*)get_instance(recorddata_34_instances))->get_value(1, 34)) >= (4))) goto event_7_0_end;
+        manager.set_scale_type(0);
         manager.set_window_scale(1.0);
         manager.set_window(true);
         global_values->set(24, 4);
@@ -1466,7 +1479,7 @@ void Frames::event_func_239()
     {
         // group: Controller Setup | Profiles
         if (!((((ArrayObject*)get_instance(mapdata_30_instances))->get_value(1, 1, 0)) == (0))) goto event_59_0_end;
-        ((ArrayObject*)get_instance(mapdata_30_instances))->load(get_app_drive()+get_app_dir()+str_keyboard_cfg_12);
+        ((ArrayObject*)get_instance(mapdata_30_instances))->load(str_control_keyboard_cfg_12);
         ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.set(0, 0);
         {
             loop_import_deadzones_running = true;
@@ -1478,6 +1491,8 @@ void Frames::event_func_239()
                 loop_import_deadzones_index++;
             }
         }
+        // {}
+        // {}
     }
     event_59_0_end: ;
 }
@@ -1487,13 +1502,13 @@ void Frames::event_func_240()
     {
         // group: Controller Setup | Profiles
         if (!((((ArrayObject*)get_instance(mapdata_30_instances))->get_value(1, 1, 0)) == (0))) goto event_60_0_end;
-        ((ArrayObject*)get_instance(mapdata_30_instances))->set_value(38, 1, 1, 0);
-        ((ArrayObject*)get_instance(mapdata_30_instances))->set_value(40, 2, 1, 0);
-        ((ArrayObject*)get_instance(mapdata_30_instances))->set_value(37, 3, 1, 0);
-        ((ArrayObject*)get_instance(mapdata_30_instances))->set_value(39, 4, 1, 0);
-        ((ArrayObject*)get_instance(mapdata_30_instances))->set_value(90, 5, 1, 0);
-        ((ArrayObject*)get_instance(mapdata_30_instances))->set_value(88, 6, 1, 0);
-        ((ArrayObject*)get_instance(mapdata_30_instances))->set_value(67, 7, 1, 0);
+        ((ArrayObject*)get_instance(mapdata_30_instances))->set_value(1073741906, 1, 1, 0);
+        ((ArrayObject*)get_instance(mapdata_30_instances))->set_value(1073741905, 2, 1, 0);
+        ((ArrayObject*)get_instance(mapdata_30_instances))->set_value(1073741904, 3, 1, 0);
+        ((ArrayObject*)get_instance(mapdata_30_instances))->set_value(1073741903, 4, 1, 0);
+        ((ArrayObject*)get_instance(mapdata_30_instances))->set_value(122, 5, 1, 0);
+        ((ArrayObject*)get_instance(mapdata_30_instances))->set_value(120, 6, 1, 0);
+        ((ArrayObject*)get_instance(mapdata_30_instances))->set_value(99, 7, 1, 0);
         ((ArrayObject*)get_instance(mapdata_30_instances))->set_value(13, 8, 1, 0);
     }
     event_60_0_end: ;
@@ -1504,7 +1519,7 @@ void Frames::event_func_241()
     {
         // group: Controller Setup | Profiles
         if (!((((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(1, 1, 0)) == (0))) goto event_61_0_end;
-        ((ArrayObject*)get_instance(mapdata2_32_instances))->load(get_app_drive()+get_app_dir()+str_gamepad_cfg_13);
+        ((ArrayObject*)get_instance(mapdata2_32_instances))->load(str_control_gamepad_cfg_13);
         ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.set(0, 1);
         {
             loop_import_deadzones_running = true;
@@ -1516,6 +1531,8 @@ void Frames::event_func_241()
                 loop_import_deadzones_index++;
             }
         }
+        // {}
+        // {}
     }
     event_61_0_end: ;
 }
@@ -1544,6 +1561,7 @@ void Frames::on_frame_1_init()
     background_color = Color(0, 0, 0);
     timer_base = 0;
     reset_image_cache();
+    load_frame_1_images();
     flush_image_cache();
     layers.resize(4);
     layers[0].init(0, 0.20000000298, 0.20000000298, true, false, false);
@@ -1731,7 +1749,7 @@ void Frames::on_frame_1_init()
         loops_initialized = true;
     }
     not_always_100_0 = loop_count;
-    group_sound_events_torque_1 = false;
+    group_pc_controls_input_management_record_input_record_input_controller_1 = false;
     not_always_21_0 = loop_count;
     group_cutscene_1 = false;
     group_debug_mode_debugging_1 = false;
@@ -1755,7 +1773,7 @@ void Frames::on_frame_1_init()
     not_always_98_0 = loop_count;
     not_always_97_0 = loop_count;
     not_always_150_0 = loop_count;
-    group_pc_controls_input_management_record_input_record_input_controller_1 = false;
+    group_sound_events_torque_1 = false;
     not_always_101_0 = loop_count;
     once_condition_24_0 = false;
     not_always_64_0 = loop_count;
@@ -1781,6 +1799,7 @@ void Frames::event_func_242()
         set_lives(get_max(global_values->get(28)-1, 1));
         ((ArrayObject*)get_instance(savedata_28_instances))->set_value(((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 7)+1, 1, 7);
         ((ArrayObject*)get_instance(savedata_28_instances))->set_value(((ArrayObject*)get_instance(savedata_28_instances))->get_value(3, 3)+1, 3, 3);
+        global_values->set(23, 1);
     }
     event_317_1_end: ;
 }

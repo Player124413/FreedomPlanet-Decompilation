@@ -5,234 +5,684 @@
 #include "objects.h"
 #include "bitarray.h"
 
-void Frames::event_func_20978()
-{
-    // event 1_86
-    {
-        ((TextBlitter*)get_instance(message_42_instances))->load(str_data_font_bmp_7);
-        set_display_center(width*0.5, -1);
-        ((TextBlitter*)get_instance(message_42_instances))->set_text(((Text*)get_instance(creditslist_4185_instances))->get_paragraph(0));
-        ((SystemBox*)get_instance(creditsclouds2_4180_instances))->alterables->values.set(0, 2);
-        ((SystemBox*)get_instance(creditsclouds4_4181_instances))->alterables->values.set(0, 1);
-        ((SystemBox*)get_instance(creditsclouds1_4182_instances))->alterables->values.set(0, 3);
-        ((SystemBox*)get_instance(creditsclouds3_4183_instances))->alterables->values.set(0, 4);
-        media.stop_samples();
-        media.set_channel_volume(32-1, 100);
-        ((TextBlitter*)get_instance(message2_43_instances))->load(str_data_font_bmp_7);
-        ((TextBlitter*)get_instance(message2_43_instances))->set_text(((Text*)get_instance(creditslist_4185_instances))->get_paragraph(1));
-        titlestar_50_instances.clear_selection();
-        spread_value(titlestar_50_instances, 1, 0);
-        static FlatObjectList swap_1_86;
-        swap_1_86.clear();
-        for (ObjectIterator it(titlestar_50_instances); !it.end(); ++it) {
-            swap_1_86.push_back(((Active*)*it));
-        }
-        for (ObjectIterator it(titlestar_50_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(0, ((Active*)*it)->alterables->values.get(1)%math_helper%21);
-        }
-        ((TextBlitter*)get_instance(statistics_4188_instances))->load(str_data_font_bmp_7);
-        ((ArrayObject*)get_instance(savedata_28_instances))->load(get_app_drive()+get_app_dir()+str_file_14+number_to_string(global_values->get(10))+str_sav_15);
-        media.play(str_data_bgm_m_credits_ogg_360, 32-1);
-        ((Active*)get_instance(npcsyntax_2519_instances))->alterables->values.set(0, -60);
-        swap_position(swap_1_86);
-    }
-    event_1_86_end: ;
-}
-void Frames::event_func_20979()
-{
-    // event 8_86
-    {
-        npcsyntaxleftarm_2517_instances.clear_selection();
-        spread_value(npcsyntaxleftarm_2517_instances, 0, 0);
-        npcsyntaxrightarm_2518_instances.clear_selection();
-        spread_value(npcsyntaxrightarm_2518_instances, 0, 0);
-        ((Active*)get_instance(npcsyntax_2519_instances))->alterables->values.set(10, ((Active*)get_instance(npcsyntax_2519_instances))->get_y());
-        ((Active*)get_instance(npcking_4099_instances))->force_animation(11);
-        ((Active*)get_instance(npcking_4099_instances))->stop_animation();
-        ((Active*)get_instance(brevon_3683_instances))->force_animation(1);
-        ((Active*)get_instance(playerskinsash_418_instances))->force_animation(2);
-        ((Active*)get_instance(playerskinsash_418_instances))->force_speed(35);
-        ((Active*)get_instance(themagister_2115_instances))->force_animation(5);
-        ((Active*)get_instance(themagister_2115_instances))->force_frame(3);
-        ((Active*)get_instance(playerskinsashhair_417_instances))->force_animation(2);
-        ((Active*)get_instance(playerskinsashhair_417_instances))->force_speed(35);
-        ((Active*)get_instance(playerskincaroltail_444_instances))->force_animation(2);
-        ((Active*)get_instance(playerskincaroltail_444_instances))->force_speed(35);
-        ((Active*)get_instance(playerskincarol_445_instances))->force_animation(2);
-        ((Active*)get_instance(playerskincarol_445_instances))->force_speed(35);
-        ((Active*)get_instance(playerskincarol_445_instances))->set_direction(0);
-        ((Active*)get_instance(playerskinsash_418_instances))->set_direction(0);
-        ((Active*)get_instance(playerskincaroltail_444_instances))->set_direction(0);
-        ((Active*)get_instance(playerskinsashhair_417_instances))->set_direction(0);
-        ((Active*)get_instance(playerskintorque_450_instances))->force_animation(1);
-        ((Active*)get_instance(playerskintorque_450_instances))->force_speed(35);
-        ((Active*)get_instance(playerskintorque_450_instances))->set_direction(0);
-        ((Active*)get_instance(npcgong_634_instances))->force_animation(1);
-        ((Active*)get_instance(npcneera_2464_instances))->force_animation(1);
-        ((Active*)get_instance(npcneera_2464_instances))->set_direction(1);
-        ((Active*)get_instance(playerskinspade_419_instances))->force_animation(40);
-        ((Active*)get_instance(playerskinspade_419_instances))->force_frame(15);
-        ((Active*)get_instance(playerskinmilla_446_instances))->force_animation(10);
-        ((Active*)get_instance(playerskinmilla_446_instances))->set_direction(0);
-        ((Active*)get_instance(playerskinmillatail_381_instances))->force_animation(10);
-        ((Active*)get_instance(playerskinmillatail_381_instances))->set_direction(0);
-        ((Active*)get_instance(npcmayor_3950_instances))->force_animation(1);
-        ((Active*)get_instance(npchologram1_3060_instances))->set_direction(1);
-        ((Active*)get_instance(npchologram1_3060_instances))->force_frame(4);
-        for (ObjectIterator it(npcsyntaxleftarm_2517_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_visible(true);
-        }
-        for (ObjectIterator it(npcsyntaxrightarm_2518_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_visible(true);
-        }
-        npcpanguleftarm_3075_instances.clear_selection();
-        spread_value(npcpanguleftarm_3075_instances, 0, 0);
-        for (ObjectIterator it(npcpanguleftarm_3075_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_visible(true);
-        }
-        npcpangurightarm_3076_instances.clear_selection();
-        spread_value(npcpangurightarm_3076_instances, 0, 0);
-        for (ObjectIterator it(npcpangurightarm_3076_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_visible(true);
-        }
-        ((Active*)get_instance(npcpangu_3073_instances))->alterables->values.set(11, 0);
-        ((Active*)get_instance(npcpangu_3073_instances))->alterables->values.set(14, 1);
-        ((Active*)get_instance(npcsyntax_2519_instances))->set_visible(false);
-        ((Active*)get_instance(npcpangu_3073_instances))->alterables->values.set(10, ((Active*)get_instance(npcpangu_3073_instances))->get_y());
-        ((Active*)get_instance(npcserpentine_947_instances))->force_animation(10);
-        ((Active*)get_instance(npcserpentine_947_instances))->set_direction(17);
-        ((Active*)get_instance(npcserpentine_947_instances))->force_frame(3);
-        ((Active*)get_instance(npcserpentine_947_instances))->stop_animation();
-        ((Active*)get_instance(npcsyntax_2519_instances))->alterables->values.add(3, 90);
-        ((Active*)get_instance(npcsyntax_2519_instances))->alterables->values.add(8, 90);
-        ((Active*)get_instance(npcsyntax_2519_instances))->alterables->values.add(9, 50);
-    }
-    event_8_86_end: ;
-}
 void Frames::event_func_20980()
 {
-    // event 9_86
+    // event 15_84
     {
-        ((Active*)get_instance(brevon_3683_instances))->set_visible(true);
-        ((Active*)get_instance(npcfallenhero_4111_instances))->set_visible(true);
-        ((Active*)get_instance(npcserpentine_947_instances))->set_visible(true);
-        ((Active*)get_instance(npchologram1_3060_instances))->set_visible(true);
-        ((Active*)get_instance(npcmayor_3950_instances))->set_visible(true);
-        ((Active*)get_instance(npcstofficer_3941_instances))->set_visible(true);
-        ((Active*)get_instance(themagister_2115_instances))->set_visible(true);
-        ((Active*)get_instance(gongshield_633_instances))->set_visible(true);
-        ((Active*)get_instance(npcgong_634_instances))->set_visible(true);
-        ((Active*)get_instance(npcneera_2464_instances))->set_visible(true);
-        ((Active*)get_instance(playerskinsashhair_417_instances))->set_visible(true);
-        ((Active*)get_instance(playerskinmillatail_381_instances))->set_visible(true);
-        ((Active*)get_instance(playerskincaroltail_444_instances))->set_visible(true);
-        ((Active*)get_instance(playerskinsash_418_instances))->set_visible(true);
-        ((Active*)get_instance(playerskincarol_445_instances))->set_visible(true);
-        ((Active*)get_instance(playerskinmilla_446_instances))->set_visible(true);
-        ((Active*)get_instance(playerskinspade_419_instances))->set_visible(true);
-        ((Active*)get_instance(playerskintorque_450_instances))->set_visible(true);
-        ((Active*)get_instance(npcking_4099_instances))->set_visible(true);
-        ((Active*)get_instance(npcdail_4017_instances))->set_visible(true);
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(0)) == (0))) goto event_15_84_end;
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) == (196))) goto event_15_84_end;
+        media.stop_channel(25-1);
+        liftoffjet_4292_instances.clear_selection();
+        for (ObjectIterator it(liftoffjet_4292_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_visible(false);
+            ((Active*)*it)->alterables->values.set(2, 5);
+        }
     }
-    event_9_86_end: ;
+    event_15_84_end: ;
 }
 void Frames::event_func_20981()
 {
-    // event 57_86
+    // event 16_84
     {
-        ((TextBlitter*)get_instance(statistics_4188_instances))->alterables->strings.set(0, str_game_stats_361+newline_character+newline_character);
-        {
-            loop_stages_running = true;
-            int times = int(15);
-            loop_stages_index = 0;
-            while (loop_stages_index < times) {
-                loop_stages_86();
-                if (!loop_stages_running) break;
-                loop_stages_index++;
-            }
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(0)) == (0))) goto event_16_84_end;
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) == (200))) goto event_16_84_end;
+        liftoffjet_4292_instances.clear_selection();
+        for (ObjectIterator it(liftoffjet_4292_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_visible(true);
         }
+        media.play_id(SOUND_DREADNOUGHT_FLAME_437, 25-1, 0);
     }
-    event_57_86_end: ;
+    event_16_84_end: ;
 }
 void Frames::event_func_20982()
 {
-    // event 65_86
+    // event 17_84
     {
-        // group: Number placement (Final)
-        if (!((((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 6)/math_helper/60000) > (9))) goto event_65_86_end;
-        ((TextBlitter*)get_instance(statistics_4188_instances))->alterables->strings.set(1, number_to_string(((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 6)/math_helper/60000));
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(0)) == (0))) goto event_17_84_end;
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) == (204))) goto event_17_84_end;
+        media.stop_channel(25-1);
+        liftoffjet_4292_instances.clear_selection();
+        for (ObjectIterator it(liftoffjet_4292_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_visible(false);
+            ((Active*)*it)->alterables->values.set(2, 3);
+        }
     }
-    event_65_86_end: ;
+    event_17_84_end: ;
 }
 void Frames::event_func_20983()
 {
-    // event 66_86
+    // event 18_84
     {
-        // group: Number placement (Final)
-        if (!((((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 6)/math_helper/60000) <= (9))) goto event_66_86_end;
-        ((TextBlitter*)get_instance(statistics_4188_instances))->alterables->strings.set(1, str_0_348+number_to_string(((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 6)/math_helper/60000));
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(0)) == (0))) goto event_18_84_end;
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) == (208))) goto event_18_84_end;
+        liftoffjet_4292_instances.clear_selection();
+        for (ObjectIterator it(liftoffjet_4292_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_visible(true);
+        }
+        media.play_id(SOUND_DREADNOUGHT_FLAME_437, 25-1, 0);
     }
-    event_66_86_end: ;
+    event_18_84_end: ;
 }
 void Frames::event_func_20984()
 {
-    // event 67_86
+    // event 19_84
     {
-        // group: Number placement (Final)
-        if (!(((((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 6)/math_helper/1000)%math_helper%60) > (9))) goto event_67_86_end;
-        ((TextBlitter*)get_instance(statistics_4188_instances))->alterables->strings.set(2, number_to_string((((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 6)/math_helper/1000)%math_helper%60));
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(0)) == (0))) goto event_19_84_end;
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) == (212))) goto event_19_84_end;
+        media.stop_channel(25-1);
+        liftoffjet_4292_instances.clear_selection();
+        for (ObjectIterator it(liftoffjet_4292_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_visible(false);
+            ((Active*)*it)->alterables->values.set(2, 3);
+        }
+        ((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.set(2, ((Active*)get_instance(spacedreadnought_4291_instances))->get_x());
+        ((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.set(3, ((Active*)get_instance(spacedreadnought_4291_instances))->get_y());
     }
-    event_67_86_end: ;
+    event_19_84_end: ;
 }
 void Frames::event_func_20985()
 {
-    // event 68_86
+    // event 20_84
     {
-        // group: Number placement (Final)
-        if (!(((((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 6)/math_helper/1000)%math_helper%60) <= (9))) goto event_68_86_end;
-        ((TextBlitter*)get_instance(statistics_4188_instances))->alterables->strings.set(2, str_0_348+number_to_string((((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 6)/math_helper/1000)%math_helper%60));
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(0)) == (0))) goto event_20_84_end;
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) > (240))) goto event_20_84_end;
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) < (720))) goto event_20_84_end;
+        ((Active*)get_instance(spacedreadnought_4291_instances))->set_x(((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(2)-1+randrange_event(3));
+        ((Active*)get_instance(spacedreadnought_4291_instances))->set_y(((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(3)-1+randrange_event(3));
     }
-    event_68_86_end: ;
+    event_20_84_end: ;
 }
 void Frames::event_func_20986()
 {
-    // event 69_86
+    // event 21_84
     {
-        // group: Number placement (Final)
-        if (!(((((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 6)/math_helper/10)%math_helper%100) > (9))) goto event_69_86_end;
-        ((TextBlitter*)get_instance(statistics_4188_instances))->alterables->strings.set(3, number_to_string((((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 6)/math_helper/10)%math_helper%100));
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(0)) == (0))) goto event_21_84_end;
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) > (520))) goto event_21_84_end;
+        ((Active*)get_instance(spacedreadnought_4291_instances))->set_direction((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)/MathHelper()/2)%MathHelper()%2);
     }
-    event_69_86_end: ;
+    event_21_84_end: ;
 }
 void Frames::event_func_20987()
 {
-    // event 70_86
+    // event 22_84
     {
-        // group: Number placement (Final)
-        if (!(((((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 6)/math_helper/10)%math_helper%100) <= (9))) goto event_70_86_end;
-        ((TextBlitter*)get_instance(statistics_4188_instances))->alterables->strings.set(3, str_0_348+number_to_string((((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 6)/math_helper/10)%math_helper%100));
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(0)) == (0))) goto event_22_84_end;
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) > (280))) goto event_22_84_end;
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) < (380))) goto event_22_84_end;
+        if (!((global_values->get_int(3)%MathHelper()%8) == (0))) goto event_22_84_end;
+        {
+            if (loops == NULL) goto dynamic_22_84_0_end;
+            DynamicLoops::iterator dyn_it = (*loops).find(str_sound_explode_6+number_to_string(3+randrange_event(3)));
+            if (dyn_it == (*loops).end()) goto dynamic_22_84_0_end;
+            DynamicLoop & dyn_loop = dyn_it->second;
+            (*dyn_loop.running) = true;
+            int times = int(1);
+            (*dyn_loop.index) = 0;
+            while ((*dyn_loop.index) < times) {
+                dyn_loop.callback(this);
+                if (!(*dyn_loop.running)) break;
+                (*dyn_loop.index)++;
+            }
+        }
+        dynamic_22_84_0_end: ;
+        // {}
+        // {}
+        FrameObject * single_instance_22_84_1; single_instance_22_84_1 = NULL;
+        // select single: true false false
+        {
+            FrameObject * parent = ((Active*)get_instance(spacedreadnought_4291_instances));
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_effectsexplosion06_329(parent->x + 0, parent->y + 32), parent->layer);
+                if (single_instance_22_84_1 == NULL)
+                    single_instance_22_84_1 = new_obj;
+            }
+        }
+        if (single_instance_22_84_1 == NULL) {
+            single_instance_22_84_1 = add_object(create_effectsexplosion06_329(0, 0), 0);
+            single_instance_22_84_1->destroy();
+        }
+        ((Active*)((Active*)single_instance_22_84_1))->set_x(((Active*)single_instance_22_84_1)->get_x()-30+randrange_event(21));
+        ((Active*)((Active*)single_instance_22_84_1))->set_y(((Active*)single_instance_22_84_1)->get_y()-30+randrange_event(61));
+        ((Active*)((Active*)single_instance_22_84_1))->set_scale(0.5+randrange_event(50)*0.01);
+        ((Active*)((Active*)single_instance_22_84_1))->force_speed(35);
     }
-    event_70_86_end: ;
+    event_22_84_end: ;
 }
 void Frames::event_func_20988()
 {
-    // event 71_86
+    // event 23_84
     {
-        ((TextBlitter*)get_instance(statistics_4188_instances))->alterables->strings.set(0, ((TextBlitter*)get_instance(statistics_4188_instances))->alterables->strings.get(0)+newline_character+newline_character+str_final_score_362+newline_character+newline_character+str_time_363+newline_character+str__364+((TextBlitter*)get_instance(statistics_4188_instances))->alterables->strings.get(1)+str__350+((TextBlitter*)get_instance(statistics_4188_instances))->alterables->strings.get(2)+str__350+((TextBlitter*)get_instance(statistics_4188_instances))->alterables->strings.get(3)+newline_character+newline_character+str_crystals_365+newline_character+str__364+number_to_string(((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 4))+newline_character+newline_character+str_deaths_366+newline_character+str__364+number_to_string(((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 7)));
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) == (380))) goto event_23_84_end;
+        media.play_id(SOUND_COMMON_EXPLODE3_356, -1, 1);
+        FrameObject * single_instance_23_84_0; single_instance_23_84_0 = NULL;
+        // select single: true false false
+        {
+            FrameObject * parent = ((Active*)get_instance(spacedreadnought_4291_instances));
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_spacedebris_4287(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_23_84_0 == NULL)
+                    single_instance_23_84_0 = new_obj;
+            }
+        }
+        if (single_instance_23_84_0 == NULL) {
+            single_instance_23_84_0 = add_object(create_spacedebris_4287(0, 0), 0);
+            single_instance_23_84_0->destroy();
+        }
+        ((Active*)((Active*)single_instance_23_84_0))->force_frame(0);
+        ((Active*)((Active*)single_instance_23_84_0))->set_direction(17);
+        ((Active*)get_instance(spacedreadnought_4291_instances))->force_frame(1);
+        ((Active*)((Active*)single_instance_23_84_0))->move_back();
+        {
+            FrameObject * parent = ((Active*)get_instance(spacedreadnought_4291_instances));
+            if (parent == NULL) goto pos_end_23_84_1;
+            ((Active*)get_instance(spacebrevonmech_4290_instances))->set_global_position(parent->get_x() + 0, parent->get_y() + 0);
+            pos_end_23_84_1: ;
+        }
+        ((Active*)get_instance(spacebrevonmech_4290_instances))->alterables->values.set(0, -1);
+        ((Active*)get_instance(spacebrevonmech_4290_instances))->alterables->values.set(1, 1.5);
+        ((Active*)get_instance(spacebrevonmech_4290_instances))->alterables->values.set(2, ((Active*)get_instance(spacebrevonmech_4290_instances))->get_x());
+        ((Active*)get_instance(spacebrevonmech_4290_instances))->alterables->values.set(3, ((Active*)get_instance(spacebrevonmech_4290_instances))->get_y());
     }
-    event_71_86_end: ;
+    event_23_84_end: ;
 }
 void Frames::event_func_20989()
 {
-    // event 72_86
+    // event 24_84
     {
-        ((TextBlitter*)get_instance(statistics_4188_instances))->set_text(((TextBlitter*)get_instance(statistics_4188_instances))->alterables->strings.get(0));
-        ((TextBlitter*)get_instance(statistics_4188_instances))->set_height((((TextBlitter*)get_instance(statistics_4188_instances))->alterables->values.get(0)*5+14)*20);
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) > (400))) goto event_24_84_end;
+        ((Active*)get_instance(spacebrevonmech_4290_instances))->set_x(((Active*)get_instance(spacebrevonmech_4290_instances))->alterables->values.get(2));
+        ((Active*)get_instance(spacebrevonmech_4290_instances))->set_y(((Active*)get_instance(spacebrevonmech_4290_instances))->alterables->values.get(3));
+        ((Active*)get_instance(spacebrevonmech_4290_instances))->alterables->values.add(2, ((Active*)get_instance(spacebrevonmech_4290_instances))->alterables->values.get(0));
+        ((Active*)get_instance(spacebrevonmech_4290_instances))->alterables->values.add(3, ((Active*)get_instance(spacebrevonmech_4290_instances))->alterables->values.get(1));
+        ((Active*)get_instance(spacebrevonmech_4290_instances))->alterables->values.set(1, get_max(((Active*)get_instance(spacebrevonmech_4290_instances))->alterables->values.get(1)-0.02, 0));
     }
-    event_72_86_end: ;
+    event_24_84_end: ;
 }
-void Frames::on_frame_87_start_events()
+void Frames::event_func_20990()
 {
+    // event 25_84
+    {
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) > (400))) goto event_25_84_end;
+        if (!((((Active*)get_instance(spacebrevonmech_4290_instances))->alterables->values.get(1)) == (0))) goto event_25_84_end;
+        if (once_condition_25_84) goto event_25_84_end;
+        once_condition_25_84 = true;
+        media.play_id(SOUND_ABSOLUTION_DASH_296, 24-1);
+        media.set_channel_volume(24-1, 30);
+    }
+    event_25_84_end: ;
+}
+void Frames::event_func_20991()
+{
+    // event 26_84
+    {
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacebrevonmech_4290_instances))->alterables->values.get(1)) == (0))) goto event_26_84_end;
+        ((Active*)get_instance(spacebrevonmech_4290_instances))->alterables->values.sub(0, 0.4);
+    }
+    event_26_84_end: ;
+}
+void Frames::event_func_20992()
+{
+    // event 27_84
+    {
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(0)) == (0))) goto event_27_84_end;
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) > (400))) goto event_27_84_end;
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) < (500))) goto event_27_84_end;
+        if (!((global_values->get_int(3)%MathHelper()%8) == (0))) goto event_27_84_end;
+        {
+            if (loops == NULL) goto dynamic_27_84_0_end;
+            DynamicLoops::iterator dyn_it = (*loops).find(str_sound_explode_6+number_to_string(3+randrange_event(3)));
+            if (dyn_it == (*loops).end()) goto dynamic_27_84_0_end;
+            DynamicLoop & dyn_loop = dyn_it->second;
+            (*dyn_loop.running) = true;
+            int times = int(1);
+            (*dyn_loop.index) = 0;
+            while ((*dyn_loop.index) < times) {
+                dyn_loop.callback(this);
+                if (!(*dyn_loop.running)) break;
+                (*dyn_loop.index)++;
+            }
+        }
+        dynamic_27_84_0_end: ;
+        // {}
+        // {}
+        FrameObject * single_instance_27_84_1; single_instance_27_84_1 = NULL;
+        // select single: true false false
+        {
+            FrameObject * parent = ((Active*)get_instance(spacedreadnought_4291_instances));
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_effectsexplosion06_329(parent->x + 0, parent->y + 32), parent->layer);
+                if (single_instance_27_84_1 == NULL)
+                    single_instance_27_84_1 = new_obj;
+            }
+        }
+        if (single_instance_27_84_1 == NULL) {
+            single_instance_27_84_1 = add_object(create_effectsexplosion06_329(0, 0), 0);
+            single_instance_27_84_1->destroy();
+        }
+        ((Active*)((Active*)single_instance_27_84_1))->set_x(((Active*)single_instance_27_84_1)->get_x()+30-randrange_event(21));
+        ((Active*)((Active*)single_instance_27_84_1))->set_y(((Active*)single_instance_27_84_1)->get_y()-30+randrange_event(61));
+        ((Active*)((Active*)single_instance_27_84_1))->set_scale(0.5+randrange_event(50)*0.01);
+        ((Active*)((Active*)single_instance_27_84_1))->force_speed(35);
+    }
+    event_27_84_end: ;
+}
+void Frames::event_func_20993()
+{
+    // event 28_84
+    {
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) == (500))) goto event_28_84_end;
+        media.play_id(SOUND_COMMON_EXPLODE3_356, -1, 1);
+        FrameObject * single_instance_28_84_0; single_instance_28_84_0 = NULL;
+        // select single: true false false
+        {
+            FrameObject * parent = ((Active*)get_instance(spacedreadnought_4291_instances));
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_spacedebris_4287(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_28_84_0 == NULL)
+                    single_instance_28_84_0 = new_obj;
+            }
+        }
+        if (single_instance_28_84_0 == NULL) {
+            single_instance_28_84_0 = add_object(create_spacedebris_4287(0, 0), 0);
+            single_instance_28_84_0->destroy();
+        }
+        ((Active*)((Active*)single_instance_28_84_0))->force_frame(1);
+        ((Active*)((Active*)single_instance_28_84_0))->set_direction(31);
+        ((Active*)get_instance(spacedreadnought_4291_instances))->force_frame(2);
+        ((Active*)((Active*)single_instance_28_84_0))->move_back();
+        {
+            FrameObject * parent = ((Active*)get_instance(spacedreadnought_4291_instances));
+            if (parent == NULL) goto pos_end_28_84_1;
+            ((Active*)get_instance(spaceheroship_4131_instances))->set_global_position(parent->get_x() + 0, parent->get_y() + 0);
+            pos_end_28_84_1: ;
+        }
+        ((Active*)get_instance(spaceheroship_4131_instances))->alterables->values.set(0, 2);
+        ((Active*)get_instance(spaceheroship_4131_instances))->alterables->values.set(1, 1);
+        ((Active*)get_instance(spaceheroship_4131_instances))->alterables->values.set(2, ((Active*)get_instance(spaceheroship_4131_instances))->get_x());
+        ((Active*)get_instance(spaceheroship_4131_instances))->alterables->values.set(3, ((Active*)get_instance(spaceheroship_4131_instances))->get_y());
+    }
+    event_28_84_end: ;
+}
+void Frames::event_func_20994()
+{
+    // event 29_84
+    {
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) > (520))) goto event_29_84_end;
+        ((Active*)get_instance(spaceheroship_4131_instances))->set_x(((Active*)get_instance(spaceheroship_4131_instances))->alterables->values.get(2));
+        ((Active*)get_instance(spaceheroship_4131_instances))->set_y(((Active*)get_instance(spaceheroship_4131_instances))->alterables->values.get(3));
+        ((Active*)get_instance(spaceheroship_4131_instances))->alterables->values.add(2, ((Active*)get_instance(spaceheroship_4131_instances))->alterables->values.get(0));
+        ((Active*)get_instance(spaceheroship_4131_instances))->alterables->values.add(3, ((Active*)get_instance(spaceheroship_4131_instances))->alterables->values.get(1));
+        ((Active*)get_instance(spaceheroship_4131_instances))->alterables->values.set(0, get_max(((Active*)get_instance(spaceheroship_4131_instances))->alterables->values.get(0)-0.03, -3));
+    }
+    event_29_84_end: ;
+}
+void Frames::event_func_20995()
+{
+    // event 30_84
+    {
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(0)) == (0))) goto event_30_84_end;
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) > (520))) goto event_30_84_end;
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) < (720))) goto event_30_84_end;
+        if (!((global_values->get_int(3)%MathHelper()%6) == (0))) goto event_30_84_end;
+        {
+            if (loops == NULL) goto dynamic_30_84_0_end;
+            DynamicLoops::iterator dyn_it = (*loops).find(str_sound_explode_6+number_to_string(3+randrange_event(3)));
+            if (dyn_it == (*loops).end()) goto dynamic_30_84_0_end;
+            DynamicLoop & dyn_loop = dyn_it->second;
+            (*dyn_loop.running) = true;
+            int times = int(1);
+            (*dyn_loop.index) = 0;
+            while ((*dyn_loop.index) < times) {
+                dyn_loop.callback(this);
+                if (!(*dyn_loop.running)) break;
+                (*dyn_loop.index)++;
+            }
+        }
+        dynamic_30_84_0_end: ;
+        // {}
+        // {}
+        FrameObject * single_instance_30_84_1; single_instance_30_84_1 = NULL;
+        // select single: true false false
+        {
+            FrameObject * parent = ((Active*)get_instance(spacedreadnought_4291_instances));
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_effectsexplosion06_329(parent->x + 0, parent->y + 32), parent->layer);
+                if (single_instance_30_84_1 == NULL)
+                    single_instance_30_84_1 = new_obj;
+            }
+        }
+        if (single_instance_30_84_1 == NULL) {
+            single_instance_30_84_1 = add_object(create_effectsexplosion06_329(0, 0), 0);
+            single_instance_30_84_1->destroy();
+        }
+        ((Active*)((Active*)single_instance_30_84_1))->set_x(((Active*)single_instance_30_84_1)->get_x()+10-randrange_event(21));
+        ((Active*)((Active*)single_instance_30_84_1))->set_y(((Active*)single_instance_30_84_1)->get_y()-30+randrange_event(61));
+        ((Active*)((Active*)single_instance_30_84_1))->set_scale(0.5+randrange_event(50)*0.01);
+        ((Active*)((Active*)single_instance_30_84_1))->force_speed(35);
+    }
+    event_30_84_end: ;
+}
+void Frames::event_func_20996()
+{
+    // event 31_84
+    {
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) == (720))) goto event_31_84_end;
+        media.play_id(SOUND_COMMON_EXPLODE3_356, -1, 1);
+        FrameObject * single_instance_31_84_0; single_instance_31_84_0 = NULL;
+        // select single: true false false
+        {
+            FrameObject * parent = ((Active*)get_instance(spacedreadnought_4291_instances));
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_spacedebris_4287(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_31_84_0 == NULL)
+                    single_instance_31_84_0 = new_obj;
+            }
+        }
+        if (single_instance_31_84_0 == NULL) {
+            single_instance_31_84_0 = add_object(create_spacedebris_4287(0, 0), 0);
+            single_instance_31_84_0->destroy();
+        }
+        ((Active*)((Active*)single_instance_31_84_0))->force_frame(2);
+        ((Active*)((Active*)single_instance_31_84_0))->set_direction(24);
+        ((Active*)get_instance(spacedreadnought_4291_instances))->force_frame(3);
+        ((Active*)((Active*)single_instance_31_84_0))->move_back();
+    }
+    event_31_84_end: ;
+}
+void Frames::event_func_20997()
+{
+    // event 32_84
+    {
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) > (720))) goto event_32_84_end;
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) < (820))) goto event_32_84_end;
+        ((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.add(4, 0.005);
+        ((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.add(3, ((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(4));
+        ((Active*)get_instance(spacedreadnought_4291_instances))->set_angle(((Active*)get_instance(spacedreadnought_4291_instances))->get_angle()-((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(4)*0.5, 0);
+        ((Active*)get_instance(spacedreadnought_4291_instances))->set_y(((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(3));
+    }
+    event_32_84_end: ;
+}
+void Frames::event_func_20998()
+{
+    // event 33_84
+    {
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) == (816))) goto event_33_84_end;
+        ((Active*)get_instance(shockwave_56_instances))->set_visible(true);
+        ((Active*)get_instance(shockwave_56_instances))->set_direction(8);
+    }
+    event_33_84_end: ;
+}
+void Frames::event_func_20999()
+{
+    // event 34_84
+    {
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) == (820))) goto event_34_84_end;
+        levelcardfade_478_instances.empty_selection();
+        // select single: false false false
+        {
+            FrameObject * new_obj;
+            new_obj = add_object(create_levelcardfade_478(0, 0), 2);
+            levelcardfade_478_instances.add_back();
+        }
+        for (ObjectIterator it(levelcardfade_478_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_x(frame_left());
+            ((Active*)*it)->set_y(frame_top());
+            ((Active*)*it)->set_x_scale(global_values->get(16));
+            ((Active*)*it)->set_y_scale(global_values->get(17));
+        }
+        for (ObjectIterator it(levelcardfade_478_instances); !it.end(); ++it) {
+            ((Active*)*it)->blend_color.set_semi_transparency(0);
+        }
+        for (ObjectIterator it(levelcardfade_478_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_direction(8);
+        }
+        {
+            loop_s_running = true;
+            int times = int(400);
+            loop_s_index = 0;
+            while (loop_s_index < times) {
+                loop_s_84();
+                if (!loop_s_running) break;
+                loop_s_index++;
+            }
+        }
+        // {}
+        // {(478, 2): 'levelcardfade_478_instances'}
+        media.play_id(SOUND_COMMON_BOSSEXPLODE_76, -1, 1);
+        media.set_sample_frequency(SOUND_COMMON_BOSSEXPLODE_76, 22050);
+    }
+    event_34_84_end: ;
+}
+void Frames::event_func_21000()
+{
+    // event 36_84
+    {
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) > (820))) goto event_36_84_end;
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) < (900))) goto event_36_84_end;
+        levelcardfade_478_instances.clear_selection();
+        for (ObjectIterator it(levelcardfade_478_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.add(1, 6);
+        }
+        for (ObjectIterator it(levelcardfade_478_instances); !it.end(); ++it) {
+            ((Active*)*it)->blend_color.set_semi_transparency(((Active*)*it)->alterables->values.get(1));
+        }
+    }
+    event_36_84_end: ;
+}
+void Frames::event_func_21001()
+{
+    // event 37_84
+    {
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) > (820))) goto event_37_84_end;
+        ((Active*)get_instance(spacedreadnought_4291_instances))->set_visible(false);
+        active_100_instances.clear_selection();
+        for (ObjectIterator it(active_100_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_x(((Active*)*it)->alterables->values.get(2)+cos_deg(((Active*)*it)->alterables->values.get(0))*((Active*)*it)->alterables->values.get(1));
+            ((Active*)*it)->set_y(((Active*)*it)->alterables->values.get(3)-sin_deg(((Active*)*it)->alterables->values.get(0))*((Active*)*it)->alterables->values.get(1)*0.2);
+            ((Active*)*it)->set_scale(get_max(1+sin_deg(((Active*)*it)->alterables->values.get(0))*((Active*)*it)->alterables->values.get(1)*0.001, 0));
+            ((Active*)*it)->alterables->values.add(1, ((Active*)*it)->alterables->values.get(4));
+            ((Active*)*it)->alterables->values.set(4, (((Active*)*it)->alterables->values.get(4)*19+1)*0.05);
+        }
+    }
+    event_37_84_end: ;
+}
+void Frames::event_func_21002()
+{
+    // event 38_84
+    {
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) > (820))) goto event_38_84_end;
+        if (!((((Active*)get_instance(shockwave_56_instances))->get_frame()) >= (17))) goto event_38_84_end;
+        ((Active*)get_instance(shockwave_56_instances))->alterables->values.add(0, 1);
+        ((Active*)get_instance(shockwave_56_instances))->set_scale(1+((Active*)get_instance(shockwave_56_instances))->alterables->values.get(0)*0.01);
+    }
+    event_38_84_end: ;
+}
+void Frames::event_func_21003()
+{
+    // event 39_84
+    {
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) == (960))) goto event_39_84_end;
+        levelcardfade_478_instances.empty_selection();
+        // select single: false false false
+        {
+            FrameObject * new_obj;
+            new_obj = add_object(create_levelcardfade_478(0, 0), 2);
+            levelcardfade_478_instances.add_back();
+        }
+        for (ObjectIterator it(levelcardfade_478_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_x(frame_left());
+            ((Active*)*it)->set_y(frame_top());
+            ((Active*)*it)->set_x_scale(global_values->get(16));
+            ((Active*)*it)->set_y_scale(global_values->get(17));
+        }
+        for (ObjectIterator it(levelcardfade_478_instances); !it.end(); ++it) {
+            ((Active*)*it)->blend_color.set_semi_transparency(1280);
+        }
+    }
+    event_39_84_end: ;
+}
+void Frames::event_func_21004()
+{
+    // event 40_84
+    {
+        // group: Cutscene events
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) > (960))) goto event_40_84_end;
+        levelcardfade_478_instances.clear_selection();
+        for (ObjectIterator it(levelcardfade_478_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.add(1, 1);
+        }
+        for (ObjectIterator it(levelcardfade_478_instances); !it.end(); ++it) {
+            ((Active*)*it)->blend_color.set_semi_transparency(get_max(128-((Active*)*it)->alterables->values.get(1), 0));
+        }
+    }
+    event_40_84_end: ;
+}
+void Frames::event_func_21005()
+{
+    // event 41_84
+    bool or_result_41_84 = false;
+    bool or_temp_result_41_84_0 = false;
+    {
+        // group: Cutscene events
+        spacedreadnought_4291_instances.clear_selection();
+        for (ObjectIterator it(spacedreadnought_4291_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(1)) > (1110))) { it.deselect(); continue; }
+        }
+        if (!spacedreadnought_4291_instances.has_selection()) goto or_event_41_84_0_end;
+        or_result_41_84 = true;
+        or_temp_result_41_84_0 = true;
+    }
+    or_event_41_84_0_end: ;
+    spacedreadnought_4291_instances.clear_saved_selection();
+    if (or_temp_result_41_84_0) {
+        spacedreadnought_4291_instances.save_selection();
+    }
+    // event 41_84
+    bool or_temp_result_41_84_1 = false;
+    {
+        // group: Cutscene events
+        spacedreadnought_4291_instances.clear_selection();
+        for (ObjectIterator it(spacedreadnought_4291_instances); !it.end(); ++it) {
+            if (!(((Active*)(*it))->alterables->flags.is_on(1))) { it.deselect(); continue; }
+        }
+        if (!spacedreadnought_4291_instances.has_selection()) goto or_event_41_84_1_end;
+        inputsp1_21_instances.clear_selection();
+        for (ObjectIterator it(inputsp1_21_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(15)) == (0))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(7)) == (0))) { it.deselect(); continue; }
+        }
+        if (!inputsp1_21_instances.has_selection()) goto or_event_41_84_1_end;
+        or_result_41_84 = true;
+        or_temp_result_41_84_1 = true;
+        or_event_41_84_1_end: ;
+        inputsp1_21_instances.clear_saved_selection();
+        if (or_temp_result_41_84_1) {
+            spacedreadnought_4291_instances.save_selection();
+            inputsp1_21_instances.save_selection();
+        }
+        if (!or_result_41_84) goto or_final_or_event_41_84_1_end;
+        inputsp1_21_instances.empty_selection();
+        spacedreadnought_4291_instances.empty_selection();
+        if (or_temp_result_41_84_0 || or_temp_result_41_84_1) {
+            spacedreadnought_4291_instances.restore_selection();
+        }
+        if (or_temp_result_41_84_1) {
+            inputsp1_21_instances.restore_selection();
+        }
+        next_frame = 82 + 0;    
+    
+        global_values->set(4, 3);
+        media.stop_samples();
+    }
+    or_final_or_event_41_84_1_end: ;
+}
+void Frames::event_func_21006()
+{
+    // event 42_84
+    {
+        // group: Cutscene events
+        if (!((((Active*)get_instance(inputsp1_21_instances))->alterables->values.get(15)) == (1))) goto event_42_84_end;
+        if (!((((Active*)get_instance(spacedreadnought_4291_instances))->alterables->values.get(1)) > (50))) goto event_42_84_end;
+        ((Active*)get_instance(spacedreadnought_4291_instances))->alterables->flags.enable(1);
+    }
+    event_42_84_end: ;
+}
+void Frames::event_func_21007()
+{
+    // event 43_84
+    {
+        liftoffjet_4292_instances.clear_selection();
+        for (ObjectIterator it(liftoffjet_4292_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_x(((Active*)get_instance(spacedreadnought_4291_instances))->get_x()+((Active*)*it)->alterables->values.get(0));
+            ((Active*)*it)->set_y(((Active*)get_instance(spacedreadnought_4291_instances))->get_y()+((Active*)*it)->alterables->values.get(1));
+        }
+    }
+    event_43_84_end: ;
+}
+void Frames::event_func_21008()
+{
+    // event 44_84
+    {
+        liftoffjet_4292_instances.clear_selection();
+        for (ObjectIterator it(liftoffjet_4292_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(2)) > (0))) { it.deselect(); continue; }
+        }
+        if (!liftoffjet_4292_instances.has_selection()) goto event_44_84_end;
+        {
+            SavedSelection extra_liftoffjet_4292_instances(liftoffjet_4292_instances);
+            for (SavedIterator it(extra_liftoffjet_4292_instances); !it.end(); ++it) {
+                foreach_instance_smoke = ((Active*)*it);
+                foreach_smoke_84();
+            }
+        }
+    }
+    event_44_84_end: ;
+}
+void Frames::handle_frame_85_events()
+{
+    test_collisions_84();
+    if (next_frame != -1) return;
+    event_func_379();
+    event_func_20968();
+    event_func_20969();
+    event_func_20970();
+    event_func_20971();
+    event_func_20972();
+    event_func_20973();
+    event_func_20974();
+    event_func_20975();
+    event_func_20976();
+    event_func_20977();
     event_func_20978();
     event_func_20979();
     event_func_20980();
@@ -245,485 +695,25 @@ void Frames::on_frame_87_start_events()
     event_func_20987();
     event_func_20988();
     event_func_20989();
-    event_func_238();
-    event_func_239();
-    event_func_240();
-    event_func_241();
-}
-void Frames::on_frame_87_init()
-{
-    index = 86;
-    width = 640;
-    height = 6400;
-    virtual_width = 640;
-    virtual_height = 6400;
-    background_color = Color(0, 0, 0);
-    timer_base = 0;
-    reset_image_cache();
-    flush_image_cache();
-    layers.resize(4);
-    layers[0].init(0, 0.0, 0.0, true, false, false);
-    layers[1].init(1, 0.0, 0.0, true, false, false);
-    layers[2].init(2, 1.0, 1.0, true, false, false);
-    layers[3].init(3, 0.0, 0.0, true, false, false);
-    #ifdef CHOWDREN_HAS_MRT
-    #endif
-    #ifdef CHOWDREN_IS_3DS
-    #endif
-    static ObjectList* qualifier_0_instances[] = {&creditsclouds2_4180_instances, &creditsclouds4_4181_instances, &creditsclouds1_4182_instances, &creditsclouds3_4183_instances, NULL};
-    qualifier_0.set(4, &qualifier_0_instances[0]);
-    static ObjectList* qualifier_20_instances[] = {&lamppostfront_1778_instances, NULL};
-    qualifier_20.set(1, &qualifier_20_instances[0]);
-    static ObjectList* qualifier_4_instances[] = {&playerskinmillatail_381_instances, &playerskinsashhair_417_instances, &playerskinsash_418_instances, &playerskinspade_419_instances, &playerskincaroltail_444_instances, &playerskincarol_445_instances, &playerskinmilla_446_instances, &playerskintorque_450_instances, NULL};
-    qualifier_4.set(8, &qualifier_4_instances[0]);
-    add_background_object(create_quickbackdrop_4175(0, 480), 0);
-    add_background_object(create_quickbackdrop2_4176(0, 240), 0);
-    add_background_object(create_quickbackdrop3_4177(0, 0), 0);
-    add_background_object(create_introsky_4178(40, -360), 0);
-    add_object(create_star_63(83, 555), 0);
-    add_object(create_star_63(131, 547), 0);
-    add_object(create_star_63(211, 643), 0);
-    add_object(create_star_63(251, 635), 0);
-    add_object(create_star_63(243, 667), 0);
-    add_object(create_star_63(43, 659), 0);
-    add_object(create_star_63(155, 763), 0);
-    add_object(create_star_63(195, 699), 0);
-    add_object(create_star_63(275, 531), 0);
-    add_object(create_star_63(339, 667), 0);
-    add_object(create_star_63(387, 587), 0);
-    add_object(create_star_63(235, 571), 0);
-    add_object(create_star_63(187, 499), 0);
-    add_object(create_star_63(307, 747), 0);
-    add_object(create_star_63(427, 763), 0);
-    add_object(create_star_63(435, 675), 0);
-    add_object(create_star_63(291, 771), 0);
-    add_object(create_star_63(75, 811), 0);
-    add_object(create_star_63(147, 859), 0);
-    add_object(create_star_63(251, 819), 0);
-    add_object(create_star_63(347, 715), 0);
-    add_object(create_star_63(387, 707), 0);
-    add_object(create_star_63(379, 739), 0);
-    add_object(create_star_63(331, 771), 0);
-    add_object(create_star_63(475, 739), 0);
-    add_object(create_star_63(443, 819), 0);
-    add_object(create_star_63(427, 843), 0);
-    add_object(create_star_63(387, 891), 0);
-    add_object(create_star_63(59, 595), 0);
-    add_object(create_star_63(99, 587), 0);
-    add_object(create_star_63(91, 611), 0);
-    add_object(create_star_63(43, 643), 0);
-    add_object(create_star_63(187, 611), 0);
-    add_object(create_star_63(155, 691), 0);
-    add_object(create_star_63(139, 715), 0);
-    add_object(create_star_63(99, 763), 0);
-    add_object(create_star_63(235, 843), 0);
-    add_object(create_star_63(59, 915), 0);
-    add_object(create_star_63(243, 915), 0);
-    add_object(create_star_63(221, 363), 0);
-    add_object(create_star_63(213, 395), 0);
-    add_object(create_star_63(13, 387), 0);
-    add_object(create_star_63(125, 491), 0);
-    add_object(create_star_63(165, 427), 0);
-    add_object(create_star_63(309, 395), 0);
-    add_object(create_star_63(357, 315), 0);
-    add_object(create_star_63(277, 475), 0);
-    add_object(create_star_63(397, 491), 0);
-    add_object(create_star_63(405, 403), 0);
-    add_object(create_star_63(261, 499), 0);
-    add_object(create_star_63(317, 443), 0);
-    add_object(create_star_63(357, 435), 0);
-    add_object(create_star_63(349, 467), 0);
-    add_object(create_star_63(301, 499), 0);
-    add_object(create_star_63(445, 467), 0);
-    add_object(create_star_63(29, 323), 0);
-    add_object(create_star_63(61, 339), 0);
-    add_object(create_star_63(13, 371), 0);
-    add_object(create_star_63(125, 419), 0);
-    add_object(create_star_63(109, 443), 0);
-    add_object(create_star_63(69, 491), 0);
-    add_object(create_star_63(11, 739), 0);
-    add_object(create_star_63(214, 254), 0);
-    add_object(create_star_63(206, 286), 0);
-    add_object(create_star_63(118, 382), 0);
-    add_object(create_star_63(270, 366), 0);
-    add_object(create_star_63(390, 382), 0);
-    add_object(create_star_63(398, 294), 0);
-    add_object(create_star_63(254, 390), 0);
-    add_object(create_star_63(214, 438), 0);
-    add_object(create_star_63(310, 334), 0);
-    add_object(create_star_63(350, 326), 0);
-    add_object(create_star_63(342, 358), 0);
-    add_object(create_star_63(294, 390), 0);
-    add_object(create_star_63(438, 358), 0);
-    add_object(create_star_63(406, 438), 0);
-    add_object(create_star_63(150, 230), 0);
-    add_object(create_star_63(46, 246), 0);
-    add_object(create_star_63(318, 246), 0);
-    add_object(create_star_63(142, 302), 0);
-    add_object(create_star_63(238, 198), 0);
-    add_object(create_star_63(366, 222), 0);
-    add_object(create_star_63(334, 302), 0);
-    add_object(create_star_63(30, 198), 0);
-    add_object(create_star_63(454, 214), 0);
-    add_object(create_star_63(390, 206), 0);
-    add_object(create_star_63(334, 206), 0);
-    add_object(create_titlestar_4144(162, 346), 0);
-    add_object(create_titlestar_4144(66, 418), 0);
-    add_object(create_titlestar_4144(330, 394), 0);
-    add_object(create_titlestar_4144(266, 298), 0);
-    add_object(create_titlestar_4144(178, 266), 0);
-    add_object(create_titlestar_4144(98, 306), 0);
-    add_object(create_titlestar_4144(138, 258), 0);
-    add_object(create_titlestar_4144(242, 234), 0);
-    add_object(create_titlestar_4144(322, 274), 0);
-    add_object(create_titlestar_4144(370, 250), 0);
-    add_object(create_titlestar_4144(314, 194), 0);
-    add_object(create_titlestar_4144(362, 162), 0);
-    add_object(create_titlestar_4144(418, 226), 0);
-    add_object(create_titlestar_4144(186, 178), 0);
-    add_object(create_titlestar_4144(90, 226), 0);
-    add_object(create_titlestar_4144(42, 162), 0);
-    add_object(create_titlestar_4144(130, 194), 0);
-    add_object(create_titlestar_4144(178, 146), 0);
-    add_object(create_titlestar_4144(258, 146), 0);
-    add_object(create_titlestar_4144(226, 170), 0);
-    add_object(create_titlestar_4144(194, 122), 0);
-    add_object(create_titlestar_4144(178, 114), 0);
-    add_object(create_titlestar_4144(162, 130), 0);
-    add_object(create_titlestar_4144(274, 98), 0);
-    add_object(create_titlestar_4144(170, 66), 0);
-    add_object(create_titlestar_4144(98, 122), 0);
-    add_object(create_titlestar_4144(26, 26), 0);
-    add_object(create_titlestar_4144(58, 58), 0);
-    add_object(create_titlestar_4144(210, 18), 0);
-    add_object(create_titlestar_4144(10, 114), 0);
-    add_object(create_titlestar_4144(330, 58), 0);
-    add_object(create_titlestar_4144(330, 98), 0);
-    add_object(create_titlestar_4144(282, 58), 0);
-    add_object(create_titlestar_4144(306, 42), 0);
-    add_object(create_titlestar_4144(234, 42), 0);
-    add_object(create_titlestar_4144(154, 50), 0);
-    add_object(create_titlestar_4144(202, 82), 0);
-    add_object(create_titlestar_4144(178, 42), 0);
-    add_object(create_titlestar_4144(138, 82), 0);
-    add_object(create_titlestar_4144(82, 106), 0);
-    add_object(create_titlestar_4144(114, 154), 0);
-    add_object(create_titlestar_4144(386, 66), 0);
-    add_object(create_titlestar_4144(370, 26), 0);
-    add_object(create_titlestar_4144(378, 122), 0);
-    add_object(create_titlestar_4144(314, 146), 0);
-    add_object(create_titlestar_4144(434, 58), 0);
-    add_object(create_titlestar_4144(458, 106), 0);
-    add_object(create_titlestar_4144(418, 130), 0);
-    add_object(create_titlestar_4144(394, 154), 0);
-    add_object(create_titlestar_4144(386, 114), 0);
-    add_object(create_titlestar_4144(346, 130), 0);
-    add_object(create_titlestar_4144(314, 82), 0);
-    add_object(create_titlestar_4144(90, 138), 0);
-    add_object(create_titlestar_4144(114, 186), 0);
-    add_object(create_titlestar_4144(306, 10), 0);
-    add_object(create_titlestar_4144(146, 18), 0);
-    add_object(create_titlestar_4144(122, 50), 0);
-    add_object(create_titlestar_4144(185, -15), 0);
-    add_object(create_titlestar_4144(345, -23), 0);
-    add_object(create_titlestar_4144(249, -47), 0);
-    add_object(create_titlestar_4144(97, -31), 0);
-    add_object(create_titlestar_4144(153, -71), 0);
-    add_object(create_titlestar_4144(177, -87), 0);
-    add_object(create_titlestar_4144(49, -119), 0);
-    add_object(create_titlestar_4144(297, -159), 0);
-    add_object(create_titlestar_4144(313, -95), 0);
-    add_object(create_titlestar_4144(281, -7), 0);
-    add_object(create_titlestar_4144(201, -183), 0);
-    add_object(create_titlestar_4144(377, -119), 0);
-    add_object(create_titlestar_4144(417, -47), 0);
-    add_object(create_titlestar_4144(73, 1), 0);
-    add_object(create_titlestar_4144(113, -15), 0);
-    add_object(create_titlestar_4144(401, -7), 0);
-    add_object(create_titlestar_4144(305, -47), 0);
-    add_object(create_titlestar_4144(281, -71), 0);
-    add_object(create_titlestar_4144(225, -31), 0);
-    add_object(create_titlestar_4144(137, -95), 0);
-    add_object(create_titlestar_4144(33, -87), 0);
-    add_object(create_titlestar_4144(105, -143), 0);
-    add_object(create_titlestar_4144(225, -95), 0);
-    add_object(create_titlestar_4144(209, -47), 0);
-    add_object(create_titlestar_4144(273, -119), 0);
-    add_object(create_titlestar_4144(169, -207), 0);
-    add_object(create_titlestar_4144(289, -239), 0);
-    add_object(create_titlestar_4144(353, -175), 0);
-    add_object(create_titlestar_4144(417, -103), 0);
-    add_object(create_titlestar_4144(393, -87), 0);
-    add_object(create_titlestar_4144(65, -39), 0);
-    add_object(create_titlestar_4144(17, -23), 0);
-    add_object(create_star_63(163, 931), 0);
-    add_object(create_star_63(115, 987), 0);
-    add_object(create_star_63(355, 923), 0);
-    add_object(create_star_63(483, 963), 0);
-    add_object(create_star_63(339, 1003), 0);
-    add_object(create_star_63(299, 971), 0);
-    add_object(create_star_63(67, 1027), 0);
-    add_object(create_star_63(243, 979), 0);
-    add_object(create_star_63(307, 1043), 0);
-    add_object(create_star_63(411, 1091), 0);
-    add_object(create_star_63(219, 1067), 0);
-    add_object(create_star_63(83, 1131), 0);
-    add_object(create_star_63(347, 1131), 0);
-    add_object(create_titlestar_4144(169, -159), 0);
-    add_object(create_titlestar_4144(73, -183), 0);
-    add_object(create_titlestar_4144(121, -295), 0);
-    add_object(create_titlestar_4144(137, -231), 0);
-    add_object(create_titlestar_4144(201, -255), 0);
-    add_object(create_titlestar_4144(241, -183), 0);
-    add_object(create_titlestar_4144(129, -183), 0);
-    add_object(create_titlestar_4144(105, -207), 0);
-    add_object(create_titlestar_4144(97, -255), 0);
-    add_object(create_titlestar_4144(241, -239), 0);
-    add_object(create_titlestar_4144(217, -223), 0);
-    add_object(create_titlestar_4144(385, -199), 0);
-    add_object(create_titlestar_4144(449, -231), 0);
-    add_object(create_titlestar_4144(353, -255), 0);
-    add_object(create_titlestar_4144(377, -271), 0);
-    add_object(create_titlestar_4144(313, -199), 0);
-    add_object(create_titlestar_4144(425, -215), 0);
-    add_object(create_titlestar_4144(337, -279), 0);
-    add_object(create_titlestar_4144(425, -279), 0);
-    add_object(create_titlestar_4144(409, -231), 0);
-    add_object(create_titlestar_4144(33, -247), 0);
-    add_object(create_creditstorquerocket_579(213, 1272), 0);
-    add_background_object(create_creditsclouds2_4180(-40, 0), 1);
-    add_background_object(create_creditsclouds4_4181(296, 0), 1);
-    add_background_object(create_creditsclouds1_4182(160, 0), 1);
-    add_background_object(create_creditsclouds3_4183(8, 0), 1);
-    add_object(create_crystalcursor_251(291, 208), 1);
-    add_object(create_continue_252(353, 207), 1);
-    add_object(create_active_4184(184, 88), 1);
-    add_background_object(create_separatormasterobjects2_12(-232, -8), 2);
-    add_background_object(create_lamppostback_1709(266, 1320), 2);
-    add_object(create_npcsyntaxrightarm_2518(-143, 1410), 2);
-    add_object(create_npcsyntaxrightarm_2518(-127, 1410), 2);
-    add_object(create_npcsyntaxrightarm_2518(-111, 1410), 2);
-    add_object(create_npcsyntaxrightarm_2518(-95, 1410), 2);
-    add_object(create_npcsyntaxrightarm_2518(-79, 1410), 2);
-    add_object(create_npcsyntaxrightarm_2518(-63, 1410), 2);
-    add_object(create_npcsyntaxrightarm_2518(-47, 1410), 2);
-    add_object(create_npcsyntaxrightarm_2518(-159, 1410), 2);
-    add_object(create_npcsyntaxrightarm_2518(-175, 1410), 2);
-    add_object(create_playerinput_19(-216, 8), 2);
-    add_object(create_masterinput_20(-192, 8), 2);
-    add_object(create_inputsp1_21(-168, 8), 2);
-    add_object(create_globalinputdata_22(-144, 8), 2);
-    add_object(create_creditslist_4185(-120, 176), 2);
-    add_object(create_message_4186(152, 240), 2);
-    add_object(create_message2_4187(152, 2752), 2);
-    add_object(create_statistics_4188(152, 4496), 2);
-    add_object(create_npcsyntax_3976(256, 1669), 2);
-    add_object(create_brevon_3683(299, 399), 2);
-    add_object(create_npcdail_4017(300, 599), 2);
-    add_object(create_npcfallenhero_4111(289, 1895), 2);
-    add_object(create_npcserpentine_947(300, 972), 2);
-    add_object(create_npchologram1_3060(299, 1966), 2);
-    add_object(create_npcmayor_3950(288, 1784), 2);
-    add_object(create_lamppostfront_1778(282, 1338), 2);
-    add_object(create_npcstofficer_3941(290, 1599), 2);
-    add_object(create_themagister_2115(316, 695), 2);
-    add_object(create_gongshield_633(296, 1184), 2);
-    add_object(create_npcgong_634(296, 1184), 2);
-    add_object(create_npcneera_2464(287, 1275), 2);
-    add_object(create_playerskinsashhair_417(279, 785), 2);
-    add_object(create_playerskinmillatail_381(285, 1585), 2);
-    add_object(create_playerskincaroltail_444(280, 881), 2);
-    add_object(create_playerskinsash_418(277, 787), 2);
-    add_object(create_playerskincarol_445(276, 881), 2);
-    add_object(create_playerskinmilla_446(285, 1485), 2);
-    add_object(create_playerskinspade_419(294, 1385), 2);
-    add_object(create_playerskintorque_450(284, 1081), 2);
-    add_object(create_npcking_4099(308, 495), 2);
-    add_object(create_npcpangu_3073(304, 1669), 2);
-    add_object(create_npcpanguleftarm_3075(705, 1394), 2);
-    add_object(create_npcpanguleftarm_3075(713, 1394), 2);
-    add_object(create_npcpanguleftarm_3075(729, 1394), 2);
-    add_object(create_npcpanguleftarm_3075(737, 1394), 2);
-    add_object(create_npcpanguleftarm_3075(745, 1394), 2);
-    add_object(create_npcpanguleftarm_3075(753, 1394), 2);
-    add_object(create_npcpanguleftarm_3075(769, 1394), 2);
-    add_object(create_npcpanguleftarm_3075(777, 1394), 2);
-    add_object(create_npcpanguleftarm_3075(785, 1394), 2);
-    add_object(create_npcpangurightarm_3076(705, 1402), 2);
-    add_object(create_npcpangurightarm_3076(713, 1402), 2);
-    add_object(create_npcpangurightarm_3076(729, 1402), 2);
-    add_object(create_npcpangurightarm_3076(737, 1402), 2);
-    add_object(create_npcpangurightarm_3076(745, 1402), 2);
-    add_object(create_npcpangurightarm_3076(753, 1402), 2);
-    add_object(create_npcpangurightarm_3076(769, 1402), 2);
-    add_object(create_npcpangurightarm_3076(777, 1402), 2);
-    add_object(create_npcpangurightarm_3076(785, 1402), 2);
-    add_object(create_serpentinechestplate_4189(311, 983), 2);
-    add_object(create_layerobject_10(-104, 8), 2);
-    add_object(create_npcsyntaxleftarm_2517(-175, 1402), 2);
-    add_object(create_npcsyntaxleftarm_2517(-159, 1402), 2);
-    add_object(create_npcsyntaxleftarm_2517(-47, 1402), 2);
-    add_object(create_npcsyntaxleftarm_2517(-63, 1402), 2);
-    add_object(create_npcsyntaxleftarm_2517(-79, 1402), 2);
-    add_object(create_npcsyntaxleftarm_2517(-95, 1402), 2);
-    add_object(create_npcsyntaxleftarm_2517(-111, 1402), 2);
-    add_object(create_npcsyntaxleftarm_2517(-127, 1402), 2);
-    add_object(create_npcsyntaxleftarm_2517(-143, 1402), 2);
-    add_object(create_creditsstagenames_4190(-120, 216), 2);
-    add_object(create_mapdata_30(-184, 64), 2);
-    add_object(create_windowcontrol_27(-72, 8), 2);
-    add_object(create_mapdata2_32(-184, 72), 2);
-    add_object(create_savedata_28(-104, 40), 2);
-    add_object(create_fade_54(0, 0), 3);
-    loop_sound_hurt1_running = false;
-    loop_sound_hurt1_index = 0;
-    loop_sound_kick1_running = false;
-    loop_sound_kick1_index = 0;
-    loop_sound_kick0_running = false;
-    loop_sound_kick0_index = 0;
-    loop_stop_voices_running = false;
-    loop_stop_voices_index = 0;
-    loop_sound_idle3_running = false;
-    loop_sound_idle3_index = 0;
-    loop_sound_idle5_running = false;
-    loop_sound_idle5_index = 0;
-    loop_sound_jump_running = false;
-    loop_sound_jump_index = 0;
-    loop_sound_dig2_running = false;
-    loop_sound_dig2_index = 0;
-    loop_sound_dig3_running = false;
-    loop_sound_dig3_index = 0;
-    loop_sound_dig0_running = false;
-    loop_sound_dig0_index = 0;
-    loop_sound_dig1_running = false;
-    loop_sound_dig1_index = 0;
-    loop_sound_help_running = false;
-    loop_sound_help_index = 0;
-    loop_sound_pounce_running = false;
-    loop_sound_pounce_index = 0;
-    loop_sound_explode8_running = false;
-    loop_sound_explode8_index = 0;
-    loop_sound_explode3_running = false;
-    loop_sound_explode3_index = 0;
-    loop_sound_hurt3_running = false;
-    loop_sound_hurt3_index = 0;
-    loop_import_deadzones_running = false;
-    loop_import_deadzones_index = 0;
-    loop_sound_explode0_running = false;
-    loop_sound_explode0_index = 0;
-    loop_sound_explode7_running = false;
-    loop_sound_explode7_index = 0;
-    loop_sound_explode6_running = false;
-    loop_sound_explode6_index = 0;
-    loop_sound_explode5_running = false;
-    loop_sound_explode5_index = 0;
-    loop_sound_explode4_running = false;
-    loop_sound_explode4_index = 0;
-    loop_sound_die_running = false;
-    loop_sound_die_index = 0;
-    loop_sound_kick2_running = false;
-    loop_sound_kick2_index = 0;
-    loop_sound_stoppush_running = false;
-    loop_sound_stoppush_index = 0;
-    loop_sound_explode1_running = false;
-    loop_sound_explode1_index = 0;
-    loop_return_running = false;
-    loop_return_index = 0;
-    loop_record_inputs_running = false;
-    loop_record_inputs_index = 0;
-    loop_sound_attack1_running = false;
-    loop_sound_attack1_index = 0;
-    loop_sound_attack0_running = false;
-    loop_sound_attack0_index = 0;
-    loop_sound_attack3_running = false;
-    loop_sound_attack3_index = 0;
-    loop_sound_attack2_running = false;
-    loop_sound_attack2_index = 0;
-    loop_sound_idle7_running = false;
-    loop_sound_idle7_index = 0;
-    loop_sound_cantmoveit_running = false;
-    loop_sound_cantmoveit_index = 0;
-    loop_sound_uppercut3_running = false;
-    loop_sound_uppercut3_index = 0;
-    loop_sound_uppercut1_running = false;
-    loop_sound_uppercut1_index = 0;
-    loop_sound_uppercut0_running = false;
-    loop_sound_uppercut0_index = 0;
-    loop_restart_running = false;
-    loop_restart_index = 0;
-    loop_sound_go0_running = false;
-    loop_sound_go0_index = 0;
-    loop_sound_hurt2_running = false;
-    loop_sound_hurt2_index = 0;
-    loop_sound_cyclone0_running = false;
-    loop_sound_cyclone0_index = 0;
-    loop_sound_explode2_running = false;
-    loop_sound_explode2_index = 0;
-    loop_stages_running = false;
-    loop_stages_index = 0;
-    loop_sound_hurt0_running = false;
-    loop_sound_hurt0_index = 0;
-    loops = NULL;
-    once_condition_13_86 = false;
-    once_condition_10_86 = false;
-    once_condition_38_86 = false;
-    group_transition_1 = false;
-    group_continue_1 = true;
-    group_sound_events_torque_1 = false;
-    not_always_121_0 = loop_count;
-    once_condition_28_86 = false;
-    once_condition_14_86 = false;
-    once_condition_33_86 = false;
-    group_syntax_1 = true;
-    once_condition_29_86 = false;
-    group_sound_events_spade_1 = false;
-    not_always_95_0 = loop_count;
-    once_condition_12_86 = false;
-    once_condition_20_86 = false;
-    group_debug_mode_debugging_1 = false;
-    group_sound_events_milla_1 = false;
-    not_always_103_0 = loop_count;
-    group_sound_events_carol_1 = false;
-    not_always_140_0 = loop_count;
-    group_sound_events_lilac_1 = false;
-    once_condition_26_86 = false;
-    once_condition_138_0 = false;
-    not_always_99_0 = loop_count;
-    not_always_96_0 = loop_count;
-    group_mac_controls_1 = false;
-    not_always_98_0 = loop_count;
-    once_condition_42_86 = false;
-    once_condition_63_0 = false;
-    group_debug_mode_1 = false;
-    not_always_168_0 = loop_count;
-    once_condition_37_86 = false;
-    not_always_66_0 = loop_count;
-    not_always_97_0 = loop_count;
-    not_always_150_0 = loop_count;
-    group_pc_controls_input_management_record_input_record_input_controller_1 = false;
-    not_always_101_0 = loop_count;
-    not_always_100_0 = loop_count;
-    not_always_64_0 = loop_count;
-    not_always_130_0 = loop_count;
-    once_condition_32_86 = false;
-    group_pc_controls_input_management_record_input_record_input_keyboard_mouse_1 = false;
-    once_condition_27_86 = false;
-    not_always_65_0 = loop_count;
-    not_always_31_86 = loop_count;
-    once_condition_15_86 = false;
-    once_condition_30_86 = false;
-    not_always_102_0 = loop_count;
-    once_condition_11_86 = false;
-    once_condition_16_86 = false;
-    group_pc_controls_input_management_record_input_1 = false;
-}
-void Frames::test_collisions_87()
-{
-    ObjectList::iterator it1, it2;
-}
-void Frames::handle_frame_88_events()
-{
-    test_collisions_87();
+    event_func_20990();
+    event_func_20991();
+    event_func_20992();
+    event_func_20993();
+    event_func_20994();
+    event_func_20995();
+    event_func_20996();
+    event_func_20997();
+    event_func_20998();
+    event_func_20999();
+    event_func_21000();
+    event_func_21001();
+    event_func_21002();
+    event_func_21003();
+    event_func_21004();
+    event_func_21005();
+    event_func_21006();
+    event_func_21007();
+    event_func_21008();
     event_func_145();
     event_func_146();
     event_func_147();
@@ -832,63 +822,151 @@ void Frames::handle_frame_88_events()
     event_func_228();
     event_func_229();
 }
-void Frames::handle_frame_88_pre_events()
+void Frames::handle_frame_85_pre_events()
 {
 }
-void Frames::on_frame_88_start_events()
+void Frames::event_func_21009()
 {
+    // event 2_84
+    {
+        titlestar_50_instances.clear_selection();
+        spread_value(titlestar_50_instances, 1, 0);
+        static FlatObjectList swap_2_84;
+        swap_2_84.clear();
+        for (ObjectIterator it(titlestar_50_instances); !it.end(); ++it) {
+            swap_2_84.push_back(((Active*)*it));
+        }
+        for (ObjectIterator it(titlestar_50_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(0, ((Active*)*it)->alterables->values.get(1)%MathHelper()%21);
+        }
+        liftoffjet_4292_instances.clear_selection();
+        for (ObjectIterator it(liftoffjet_4292_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(0, ((Active*)*it)->get_x()-((Active*)get_instance(spacedreadnought_4291_instances))->get_x());
+            ((Active*)*it)->alterables->values.set(1, ((Active*)*it)->get_y()-((Active*)get_instance(spacedreadnought_4291_instances))->get_y());
+        }
+        levelcardfade_478_instances.clear_selection();
+        for (ObjectIterator it(levelcardfade_478_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_x(frame_left());
+            ((Active*)*it)->set_y(frame_top());
+            ((Active*)*it)->set_x_scale(global_values->get(16));
+            ((Active*)*it)->set_y_scale(global_values->get(17));
+        }
+        for (ObjectIterator it(levelcardfade_478_instances); !it.end(); ++it) {
+            ((Active*)*it)->blend_color.set_semi_transparency(0);
+        }
+        swap_position(swap_2_84);
+    }
+    event_2_84_end: ;
+}
+void Frames::on_frame_85_start_events()
+{
+    event_func_21009();
     event_func_238();
     event_func_239();
     event_func_240();
     event_func_241();
 }
-void Frames::on_frame_88_init()
+void Frames::on_frame_85_init()
 {
-    index = 87;
-    width = 800;
-    height = 800;
-    virtual_width = 800;
-    virtual_height = 800;
+    index = 84;
+    width = 426;
+    height = 240;
+    virtual_width = 426;
+    virtual_height = 240;
     background_color = Color(0, 0, 0);
     timer_base = 0;
-    reset_image_cache();
-    flush_image_cache();
-    layers.resize(2);
+    load_frame_85_images();
+    layers.resize(3);
     layers[0].init(0, 1.0, 1.0, true, false, false);
     layers[1].init(1, 1.0, 1.0, true, false, false);
+    layers[2].init(2, 1.0, 1.0, true, false, false);
     #ifdef CHOWDREN_HAS_MRT
     #endif
     #ifdef CHOWDREN_IS_3DS
     #endif
-    add_background_object(create_quickbackdrop_4191(0, 0), 0);
+    static ObjectList* qualifier_0_instances[] = {&space_4289_instances, NULL};
+    qualifier_0.set(1, &qualifier_0_instances[0]);
+    static ObjectList* qualifier_4_instances[] = {&effectsexplosion06_329_instances, NULL};
+    qualifier_4.set(1, &qualifier_4_instances[0]);
+    add_background_object(create_quickbackdrop3_4285(0, 0), 0);
+    add_object(create_titlestar_4286(239, 226), 0);
+    add_object(create_titlestar_4286(311, 186), 0);
+    add_object(create_titlestar_4286(359, 154), 0);
+    add_object(create_titlestar_4286(415, 218), 0);
+    add_object(create_titlestar_4286(183, 170), 0);
+    add_object(create_titlestar_4286(87, 218), 0);
+    add_object(create_titlestar_4286(39, 154), 0);
+    add_object(create_titlestar_4286(127, 186), 0);
+    add_object(create_titlestar_4286(175, 138), 0);
+    add_object(create_titlestar_4286(255, 138), 0);
+    add_object(create_titlestar_4286(223, 162), 0);
+    add_object(create_titlestar_4286(191, 114), 0);
+    add_object(create_titlestar_4286(175, 106), 0);
+    add_object(create_titlestar_4286(159, 122), 0);
+    add_object(create_titlestar_4286(271, 90), 0);
+    add_object(create_titlestar_4286(167, 58), 0);
+    add_object(create_titlestar_4286(88, 50), 0);
+    add_object(create_titlestar_4286(95, 114), 0);
+    add_object(create_titlestar_4286(23, 18), 0);
+    add_object(create_titlestar_4286(55, 50), 0);
+    add_object(create_titlestar_4286(207, 10), 0);
+    add_object(create_titlestar_4286(7, 106), 0);
+    add_object(create_titlestar_4286(327, 50), 0);
+    add_object(create_titlestar_4286(327, 90), 0);
+    add_object(create_titlestar_4286(279, 50), 0);
+    add_object(create_titlestar_4286(303, 34), 0);
+    add_object(create_titlestar_4286(231, 34), 0);
+    add_object(create_titlestar_4286(151, 42), 0);
+    add_object(create_titlestar_4286(199, 74), 0);
+    add_object(create_titlestar_4286(81, 37), 0);
+    add_object(create_titlestar_4286(175, 34), 0);
+    add_object(create_titlestar_4286(135, 74), 0);
+    add_object(create_titlestar_4286(79, 98), 0);
+    add_object(create_titlestar_4286(111, 146), 0);
+    add_object(create_titlestar_4286(383, 58), 0);
+    add_object(create_titlestar_4286(367, 18), 0);
+    add_object(create_titlestar_4286(375, 114), 0);
+    add_object(create_titlestar_4286(311, 138), 0);
+    add_object(create_titlestar_4286(415, 122), 0);
+    add_object(create_titlestar_4286(391, 146), 0);
+    add_object(create_titlestar_4286(383, 106), 0);
+    add_object(create_titlestar_4286(343, 122), 0);
+    add_object(create_titlestar_4286(100, 62), 0);
+    add_object(create_titlestar_4286(311, 74), 0);
+    add_object(create_titlestar_4286(87, 130), 0);
+    add_object(create_titlestar_4286(109, 72), 0);
+    add_object(create_titlestar_4286(111, 178), 0);
+    add_object(create_titlestar_4286(303, 2), 0);
+    add_object(create_titlestar_4286(143, 10), 0);
+    add_object(create_titlestar_4286(119, 42), 0);
+    add_object(create_titlestar_4286(142, 94), 0);
+    add_object(create_effectsdust01_349(-176, 194), 0);
     add_background_object(create_separatormasterobjects2_12(-232, -8), 1);
-    add_background_object(create_backdrop_4192(74, 8), 1);
-    add_object(create_active_4193(519, 487), 1);
+    add_background_object(create_space_4289(-16, 0), 1);
+    add_object(create_spacebrevonmech_4290(-114, 278), 1);
+    add_object(create_spaceheroship_4131(-90, 278), 1);
     add_object(create_playerinput_19(-216, 8), 1);
     add_object(create_masterinput_20(-192, 8), 1);
     add_object(create_inputsp1_21(-168, 8), 1);
     add_object(create_globalinputdata_22(-144, 8), 1);
-    add_object(create_active_4193(399, 599), 1);
-    add_object(create_path1_4194(400, 485), 1);
-    add_object(create_path2_4195(277, 801), 1);
-    add_object(create_active2_4196(400, 360), 1);
-    add_object(create_kingdomstone_3665(400, 360), 1);
-    add_object(create_path2_4195(517, 801), 1);
-    add_object(create_path1_4194(512, 597), 1);
-    add_object(create_path1_4194(536, 357), 1);
-    add_object(create_path1_4194(280, 605), 1);
-    add_object(create_path2_4195(405, 801), 1);
+    add_object(create_spacedreadnought_4291(213, 119), 1);
+    add_object(create_spacedebris_4287(-101, 303), 1);
+    add_object(create_liftoffjet_4292(194, 192), 1);
+    add_object(create_liftoffjet_4292(232, 192), 1);
     add_object(create_mapdata_30(-184, 64), 1);
     add_object(create_windowcontrol_27(-72, 8), 1);
     add_object(create_mapdata2_32(-184, 72), 1);
+    add_object(create_levelcardfade_478(-24, 0), 2);
+    add_object(create_ringsparkle_147(-201, 231), 2);
+    add_object(create_shockwave_4293(212, 119), 2);
     loop_sound_hurt1_running = false;
     loop_sound_hurt1_index = 0;
     loop_sound_kick1_running = false;
     loop_sound_kick1_index = 0;
     loop_sound_kick0_running = false;
     loop_sound_kick0_index = 0;
-    loop_stop_voices_running = false;
-    loop_stop_voices_index = 0;
+    loop_sound_kick2_running = false;
+    loop_sound_kick2_index = 0;
     loop_sound_idle3_running = false;
     loop_sound_idle3_index = 0;
     loop_sound_idle5_running = false;
@@ -911,8 +989,8 @@ void Frames::on_frame_88_init()
     loop_sound_explode3_index = 0;
     loop_sound_hurt3_running = false;
     loop_sound_hurt3_index = 0;
-    loop_import_deadzones_running = false;
-    loop_import_deadzones_index = 0;
+    loop_sound_explode1_running = false;
+    loop_sound_explode1_index = 0;
     loop_sound_explode0_running = false;
     loop_sound_explode0_index = 0;
     loop_sound_explode7_running = false;
@@ -925,12 +1003,12 @@ void Frames::on_frame_88_init()
     loop_sound_explode4_index = 0;
     loop_sound_die_running = false;
     loop_sound_die_index = 0;
-    loop_sound_kick2_running = false;
-    loop_sound_kick2_index = 0;
+    loop_import_deadzones_running = false;
+    loop_import_deadzones_index = 0;
     loop_sound_stoppush_running = false;
     loop_sound_stoppush_index = 0;
-    loop_sound_explode1_running = false;
-    loop_sound_explode1_index = 0;
+    loop_stop_voices_running = false;
+    loop_stop_voices_index = 0;
     loop_return_running = false;
     loop_return_index = 0;
     loop_record_inputs_running = false;
@@ -959,35 +1037,53 @@ void Frames::on_frame_88_init()
     loop_sound_go0_index = 0;
     loop_sound_hurt2_running = false;
     loop_sound_hurt2_index = 0;
+    loop_s_running = false;
+    loop_s_index = 0;
     loop_sound_cyclone0_running = false;
     loop_sound_cyclone0_index = 0;
     loop_sound_explode2_running = false;
     loop_sound_explode2_index = 0;
     loop_sound_hurt0_running = false;
     loop_sound_hurt0_index = 0;
-    loops = NULL;
-    group_pc_controls_input_management_record_input_record_input_controller_1 = false;
+    static DynamicLoops frame_loops;
+    loops = &frame_loops;
+    static bool loops_initialized = false;
+    if (!loops_initialized) {
+        frame_loops[std::string("sound_explode8", 14)].set(&loop_wrapper_sound_explode8_84, &loop_sound_explode8_running, &loop_sound_explode8_index);
+        frame_loops[std::string("sound_explode3", 14)].set(&loop_wrapper_sound_explode3_84, &loop_sound_explode3_running, &loop_sound_explode3_index);
+        frame_loops[std::string("sound_explode2", 14)].set(&loop_wrapper_sound_explode2_84, &loop_sound_explode2_running, &loop_sound_explode2_index);
+        frame_loops[std::string("sound_explode1", 14)].set(&loop_wrapper_sound_explode1_84, &loop_sound_explode1_running, &loop_sound_explode1_index);
+        frame_loops[std::string("sound_explode0", 14)].set(&loop_wrapper_sound_explode0_84, &loop_sound_explode0_running, &loop_sound_explode0_index);
+        frame_loops[std::string("sound_explode7", 14)].set(&loop_wrapper_sound_explode7_84, &loop_sound_explode7_running, &loop_sound_explode7_index);
+        frame_loops[std::string("sound_explode6", 14)].set(&loop_wrapper_sound_explode6_84, &loop_sound_explode6_running, &loop_sound_explode6_index);
+        frame_loops[std::string("sound_explode5", 14)].set(&loop_wrapper_sound_explode5_84, &loop_sound_explode5_running, &loop_sound_explode5_index);
+        frame_loops[std::string("sound_explode4", 14)].set(&loop_wrapper_sound_explode4_84, &loop_sound_explode4_running, &loop_sound_explode4_index);
+        loops_initialized = true;
+    }
+    group_sound_events_torque_1 = false;
     not_always_121_0 = loop_count;
     group_debug_mode_debugging_1 = false;
+    once_condition_5_84 = false;
     group_sound_events_spade_1 = false;
     not_always_95_0 = loop_count;
-    group_mac_controls_1 = false;
+    group_pc_controls_input_management_record_input_record_input_keyboard_mouse_1 = false;
     group_sound_events_milla_1 = false;
     not_always_103_0 = loop_count;
     group_sound_events_carol_1 = false;
     not_always_140_0 = loop_count;
     group_sound_events_lilac_1 = false;
+    once_condition_25_84 = false;
     once_condition_138_0 = false;
     not_always_99_0 = loop_count;
     not_always_96_0 = loop_count;
-    group_pc_controls_input_management_record_input_record_input_keyboard_mouse_1 = false;
+    group_mac_controls_1 = false;
     not_always_98_0 = loop_count;
     once_condition_63_0 = false;
     group_debug_mode_1 = false;
     not_always_66_0 = loop_count;
     not_always_97_0 = loop_count;
     not_always_150_0 = loop_count;
-    group_sound_events_torque_1 = false;
+    group_pc_controls_input_management_record_input_record_input_controller_1 = false;
     not_always_101_0 = loop_count;
     not_always_64_0 = loop_count;
     not_always_130_0 = loop_count;
@@ -997,2603 +1093,1088 @@ void Frames::on_frame_88_init()
     not_always_168_0 = loop_count;
     group_pc_controls_input_management_record_input_1 = false;
 }
-void Frames::test_collisions_88()
+void Frames::event_func_21010()
 {
+    // event 146_85
+    {
+        if (!(group_main_engine_1)) goto event_146_85_end;
+        enemyorb_4294_instances.clear_selection();
+        for (ObjectIterator it(enemyorb_4294_instances); !it.end(); ++it) {
+            if (!(((Active*)(*it))->alterables->flags.is_on(6))) { it.deselect(); continue; }
+        }
+        if (!enemyorb_4294_instances.has_selection()) goto event_146_85_end;
+        FrameObject * single_instance_146_85_0; single_instance_146_85_0 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(enemyorb_4294_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_effectstinyexplosion_3886(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_146_85_0 == NULL)
+                    single_instance_146_85_0 = new_obj;
+            }
+        }
+        if (single_instance_146_85_0 == NULL) {
+            single_instance_146_85_0 = add_object(create_effectstinyexplosion_3886(0, 0), 0);
+            single_instance_146_85_0->destroy();
+        }
+        ((Active*)((Active*)single_instance_146_85_0))->set_direction(((Active*)get_single(enemyorb_4294_instances, default_active_instance))->alterables->values.get(25)*4);
+        for (ObjectIterator it(enemyorb_4294_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.add(25, 1);
+        }
+    }
+    event_146_85_end: ;
+}
+void Frames::event_func_21011()
+{
+    // event 168_85
+    {
+        if (!(group_main_engine_1)) goto event_168_85_end;
+        enemythundercarrier_4295_instances.clear_selection();
+        for (ObjectIterator it(enemythundercarrier_4295_instances); !it.end(); ++it) {
+            if (!(((Active*)(*it))->alterables->flags.is_on(6))) { it.deselect(); continue; }
+        }
+        if (!enemythundercarrier_4295_instances.has_selection()) goto event_168_85_end;
+        FrameObject * single_instance_168_85_0; single_instance_168_85_0 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(enemythundercarrier_4295_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_effectstinyexplosion_3886(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_168_85_0 == NULL)
+                    single_instance_168_85_0 = new_obj;
+            }
+        }
+        if (single_instance_168_85_0 == NULL) {
+            single_instance_168_85_0 = add_object(create_effectstinyexplosion_3886(0, 0), 0);
+            single_instance_168_85_0->destroy();
+        }
+        ((Active*)((Active*)single_instance_168_85_0))->set_direction(((Active*)get_single(enemythundercarrier_4295_instances, default_active_instance))->alterables->values.get(25)*4);
+        for (ObjectIterator it(enemythundercarrier_4295_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.add(25, 1);
+        }
+    }
+    event_168_85_end: ;
+}
+void Frames::event_func_21012()
+{
+    // event 183_85
+    {
+        if (!(group_main_engine_1)) goto event_183_85_end;
+        enemyufo_4298_instances.clear_selection();
+        for (ObjectIterator it(enemyufo_4298_instances); !it.end(); ++it) {
+            if (!(((Active*)(*it))->alterables->flags.is_on(6))) { it.deselect(); continue; }
+        }
+        if (!enemyufo_4298_instances.has_selection()) goto event_183_85_end;
+        FrameObject * single_instance_183_85_0; single_instance_183_85_0 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(enemyufo_4298_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_effectstinyexplosion_3886(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_183_85_0 == NULL)
+                    single_instance_183_85_0 = new_obj;
+            }
+        }
+        if (single_instance_183_85_0 == NULL) {
+            single_instance_183_85_0 = add_object(create_effectstinyexplosion_3886(0, 0), 0);
+            single_instance_183_85_0->destroy();
+        }
+        ((Active*)((Active*)single_instance_183_85_0))->set_direction(((Active*)get_single(enemyufo_4298_instances, default_active_instance))->alterables->values.get(25)*4);
+        for (ObjectIterator it(enemyufo_4298_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.add(25, 1);
+        }
+    }
+    event_183_85_end: ;
+}
+void Frames::event_func_21013()
+{
+    // event 250_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_bosses_boss_syntax_1 && group_main_engine_bosses_boss_syntax_boss_main_1)) goto event_250_85_end;
+        if (!((((Active*)get_instance(bosscancerforcehead_4312_instances))->alterables->values.get(10)) == (9))) goto event_250_85_end;
+        if (!((((Active*)get_instance(bosscancerforcehead_4312_instances))->alterables->values.get(11)) >= (160))) goto event_250_85_end;
+        bosscancerforcehandtop_4306_instances.clear_selection();
+        for (ObjectIterator it(bosscancerforcehandtop_4306_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(25)) < (8))) { it.deselect(); continue; }
+        }
+        if (!bosscancerforcehandtop_4306_instances.has_selection()) goto event_250_85_end;
+        FrameObject * single_instance_250_85_0; single_instance_250_85_0 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bosscancerforcehandtop_4306_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_effectstinyexplosion_3886(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_250_85_0 == NULL)
+                    single_instance_250_85_0 = new_obj;
+            }
+        }
+        if (single_instance_250_85_0 == NULL) {
+            single_instance_250_85_0 = add_object(create_effectstinyexplosion_3886(0, 0), 0);
+            single_instance_250_85_0->destroy();
+        }
+        ((Active*)((Active*)single_instance_250_85_0))->set_direction(((Active*)get_single(bosscancerforcehandtop_4306_instances, default_active_instance))->alterables->values.get(25)*4);
+        FrameObject * single_instance_250_85_1; single_instance_250_85_1 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bosscancerforcehandtop_4306_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_bosscancerforcedebris_4301(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_250_85_1 == NULL)
+                    single_instance_250_85_1 = new_obj;
+            }
+        }
+        if (single_instance_250_85_1 == NULL) {
+            single_instance_250_85_1 = add_object(create_bosscancerforcedebris_4301(0, 0), 0);
+            single_instance_250_85_1->destroy();
+        }
+        ((Active*)((Active*)single_instance_250_85_1))->force_frame(((Active*)get_single(bosscancerforcehandtop_4306_instances, default_active_instance))->alterables->values.get(25));
+        for (ObjectIterator it(bosscancerforcehandtop_4306_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.add(25, 1);
+        }
+        ((Active*)((Active*)single_instance_250_85_1))->move_back();
+    }
+    event_250_85_end: ;
+}
+void Frames::event_func_21014()
+{
+    // event 251_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_bosses_boss_syntax_1 && group_main_engine_bosses_boss_syntax_boss_main_1)) goto event_251_85_end;
+        if (!((((Active*)get_instance(bosscancerforcehead_4312_instances))->alterables->values.get(10)) == (9))) goto event_251_85_end;
+        if (!((((Active*)get_instance(bosscancerforcehead_4312_instances))->alterables->values.get(11)) >= (180))) goto event_251_85_end;
+        bosscancerforcehandbottom_4307_instances.clear_selection();
+        for (ObjectIterator it(bosscancerforcehandbottom_4307_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(25)) < (8))) { it.deselect(); continue; }
+        }
+        if (!bosscancerforcehandbottom_4307_instances.has_selection()) goto event_251_85_end;
+        FrameObject * single_instance_251_85_0; single_instance_251_85_0 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bosscancerforcehandbottom_4307_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_effectstinyexplosion_3886(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_251_85_0 == NULL)
+                    single_instance_251_85_0 = new_obj;
+            }
+        }
+        if (single_instance_251_85_0 == NULL) {
+            single_instance_251_85_0 = add_object(create_effectstinyexplosion_3886(0, 0), 0);
+            single_instance_251_85_0->destroy();
+        }
+        ((Active*)((Active*)single_instance_251_85_0))->set_direction(((Active*)get_single(bosscancerforcehandbottom_4307_instances, default_active_instance))->alterables->values.get(25)*4);
+        FrameObject * single_instance_251_85_1; single_instance_251_85_1 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(bosscancerforcehandbottom_4307_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_bosscancerforcedebris_4301(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_251_85_1 == NULL)
+                    single_instance_251_85_1 = new_obj;
+            }
+        }
+        if (single_instance_251_85_1 == NULL) {
+            single_instance_251_85_1 = add_object(create_bosscancerforcedebris_4301(0, 0), 0);
+            single_instance_251_85_1->destroy();
+        }
+        ((Active*)((Active*)single_instance_251_85_1))->force_frame(((Active*)get_single(bosscancerforcehandbottom_4307_instances, default_active_instance))->alterables->values.get(25));
+        for (ObjectIterator it(bosscancerforcehandbottom_4307_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.add(25, 1);
+        }
+        ((Active*)((Active*)single_instance_251_85_1))->move_back();
+    }
+    event_251_85_end: ;
+}
+void Frames::event_func_21015()
+{
+    // event 252_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_bosses_boss_syntax_1 && group_main_engine_bosses_boss_syntax_boss_main_1)) goto event_252_85_end;
+        if (!((((Active*)get_instance(bosscancerforcehead_4312_instances))->alterables->values.get(10)) == (9))) goto event_252_85_end;
+        if (!((((Active*)get_instance(bosscancerforcehead_4312_instances))->alterables->values.get(11)) >= (200))) goto event_252_85_end;
+        if (!((((Active*)get_instance(bosscancerforcehead_4312_instances))->alterables->values.get(25)) < (8))) goto event_252_85_end;
+        FrameObject * single_instance_252_85_0; single_instance_252_85_0 = NULL;
+        // select single: true false false
+        {
+            FrameObject * parent = ((Active*)get_instance(bosscancerforcehead_4312_instances));
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_effectstinyexplosion_3886(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_252_85_0 == NULL)
+                    single_instance_252_85_0 = new_obj;
+            }
+        }
+        if (single_instance_252_85_0 == NULL) {
+            single_instance_252_85_0 = add_object(create_effectstinyexplosion_3886(0, 0), 0);
+            single_instance_252_85_0->destroy();
+        }
+        ((Active*)((Active*)single_instance_252_85_0))->set_direction(((Active*)get_instance(bosscancerforcehead_4312_instances))->alterables->values.get(25)*4);
+        FrameObject * single_instance_252_85_1; single_instance_252_85_1 = NULL;
+        // select single: true false false
+        {
+            FrameObject * parent = ((Active*)get_instance(bosscancerforcehead_4312_instances));
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_bosscancerforcedebris_4301(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_252_85_1 == NULL)
+                    single_instance_252_85_1 = new_obj;
+            }
+        }
+        if (single_instance_252_85_1 == NULL) {
+            single_instance_252_85_1 = add_object(create_bosscancerforcedebris_4301(0, 0), 0);
+            single_instance_252_85_1->destroy();
+        }
+        ((Active*)((Active*)single_instance_252_85_1))->force_frame(((Active*)get_instance(bosscancerforcehead_4312_instances))->alterables->values.get(25));
+        ((Active*)((Active*)single_instance_252_85_1))->move_back();
+        ((Active*)get_instance(bosscancerforcehead_4312_instances))->alterables->values.add(25, 1);
+    }
+    event_252_85_end: ;
+}
+void Frames::loop_xplode_85()
+{
+    event_func_21010();
+    event_func_21011();
+    event_func_21012();
+    event_func_21013();
+    event_func_21014();
+    event_func_21015();
+}
+void Frames::event_func_21016()
+{
+    // event 474_85
+    {
+        media.resume_samples();
+        media.stop_samples();
+        ((Counter*)get_instance(guicrystal_128_instances))->set(global_values->get(29));
+        ((Active*)get_instance(masterlevel_37_instances))->alterables->values.set(9, global_values->get(14));
+        ((Active*)get_instance(masterlevel_37_instances))->alterables->values.set(14, global_values->get(15));
+        set_lives(get_max(global_values->get(28)-1, 1));
+        global_values->set(23, 1);
+    }
+    event_474_85_end: ;
+}
+void Frames::loop_restart_85()
+{
+    event_func_86();
+    event_func_21016();
+}
+void Frames::loop_wrapper_sound_explode8_85(void * frame)
+{
+    ((Frames*)frame)->loop_sound_explode8_0();
+}
+void Frames::loop_wrapper_sound_explode3_85(void * frame)
+{
+    ((Frames*)frame)->loop_sound_explode3_0();
+}
+void Frames::loop_wrapper_sound_explode2_85(void * frame)
+{
+    ((Frames*)frame)->loop_sound_explode2_0();
+}
+void Frames::loop_wrapper_sound_explode1_85(void * frame)
+{
+    ((Frames*)frame)->loop_sound_explode1_0();
+}
+void Frames::loop_wrapper_sound_explode0_85(void * frame)
+{
+    ((Frames*)frame)->loop_sound_explode3_0();
+}
+void Frames::loop_wrapper_sound_explode7_85(void * frame)
+{
+    ((Frames*)frame)->loop_sound_explode7_0();
+}
+void Frames::loop_wrapper_sound_explode6_85(void * frame)
+{
+    ((Frames*)frame)->loop_sound_explode6_0();
+}
+void Frames::loop_wrapper_sound_explode5_85(void * frame)
+{
+    ((Frames*)frame)->loop_sound_explode5_0();
+}
+void Frames::loop_wrapper_sound_explode4_85(void * frame)
+{
+    ((Frames*)frame)->loop_sound_explode4_0();
+}
+void Frames::event_func_21017()
+{
+    // event 14_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto event_14_85_end;
+        playerdragontail_4124_instances.clear_selection();
+        for (ObjectIterator it(playerdragontail_4124_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) == ((((Active*)foreach_instance_t)->alterables->values.get(0)+4)/MathHelper()/4))) { it.deselect(); continue; }
+        }
+        if (!playerdragontail_4124_instances.has_selection()) goto event_14_85_end;
+        for (ObjectIterator it(playerdragontail_4124_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_y(((Active*)foreach_instance_t)->get_y()+sin_deg(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(2)-((Active*)*it)->alterables->values.get(0)*30)*(7+((Active*)*it)->alterables->values.get(0)));
+        }
+    }
+    event_14_85_end: ;
+}
+void Frames::foreach_t_85()
+{
+    event_func_21017();
+}
+void Frames::event_func_21018()
+{
+    // event 115_85
+    {
+        if (!(group_main_engine_1)) goto event_115_85_end;
+        if (!(((Active*)foreach_instance_f)->alterables->flags.is_on(6))) goto event_115_85_end;
+        if (!(((Active*)foreach_instance_f)->test_directions(2))) goto event_115_85_end;
+        if (!((((Active*)foreach_instance_f)->alterables->values.get(4)) == (1))) goto event_115_85_end;
+        media.play_id(SOUND_COMMON_FIRECRACKER_432, -1, 1);
+        FrameObject * single_instance_115_85_0; single_instance_115_85_0 = NULL;
+        // select single: true false false
+        {
+            FrameObject * new_obj;
+            new_obj = add_object(create_effectflareburst_1912(((Active*)foreach_instance_f)->x + 0, ((Active*)foreach_instance_f)->y + 0), ((Active*)foreach_instance_f)->layer);
+            if (single_instance_115_85_0 == NULL)
+                single_instance_115_85_0 = new_obj;
+        }
+        ((Active*)((Active*)single_instance_115_85_0))->set_angle(randrange_event(4)*90, 0);
+    }
+    event_115_85_end: ;
+}
+void Frames::event_func_21019()
+{
+    // event 116_85
+    {
+        if (!(group_main_engine_1)) goto event_116_85_end;
+        if (!(((Active*)foreach_instance_f)->alterables->flags.is_on(6))) goto event_116_85_end;
+        if (!(((Active*)foreach_instance_f)->test_directions(2))) goto event_116_85_end;
+        if (!((((Active*)foreach_instance_f)->alterables->values.get(4)) == (7))) goto event_116_85_end;
+        FrameObject * single_instance_116_85_0; single_instance_116_85_0 = NULL;
+        // select single: true false false
+        {
+            FrameObject * new_obj;
+            new_obj = add_object(create_effectflareburst_1912(((Active*)foreach_instance_f)->x + 0, ((Active*)foreach_instance_f)->y + 0), ((Active*)foreach_instance_f)->layer);
+            if (single_instance_116_85_0 == NULL)
+                single_instance_116_85_0 = new_obj;
+        }
+        ((Active*)((Active*)single_instance_116_85_0))->set_x(((Active*)foreach_instance_f)->get_x()+cos_deg(randrange_event(360))*10);
+        ((Active*)((Active*)single_instance_116_85_0))->set_y(((Active*)foreach_instance_f)->get_y()+sin_deg(randrange_event(360))*10);
+        ((Active*)((Active*)single_instance_116_85_0))->set_angle(randrange_event(4)*90, 0);
+        media.play_id(SOUND_COMMON_FIRECRACKER_432, -1, 1);
+    }
+    event_116_85_end: ;
+}
+void Frames::event_func_21020()
+{
+    // event 117_85
+    {
+        if (!(group_main_engine_1)) goto event_117_85_end;
+        if (!(((Active*)foreach_instance_f)->alterables->flags.is_on(6))) goto event_117_85_end;
+        if (!(((Active*)foreach_instance_f)->test_directions(2))) goto event_117_85_end;
+        if (!((((Active*)foreach_instance_f)->alterables->values.get(4)) == (13))) goto event_117_85_end;
+        FrameObject * single_instance_117_85_0; single_instance_117_85_0 = NULL;
+        // select single: true false false
+        {
+            FrameObject * new_obj;
+            new_obj = add_object(create_effectflareburst_1912(((Active*)foreach_instance_f)->x + 0, ((Active*)foreach_instance_f)->y + 0), ((Active*)foreach_instance_f)->layer);
+            if (single_instance_117_85_0 == NULL)
+                single_instance_117_85_0 = new_obj;
+        }
+        ((Active*)((Active*)foreach_instance_f))->destroy();
+        ((Active*)((Active*)single_instance_117_85_0))->set_x(((Active*)foreach_instance_f)->get_x()+cos_deg(randrange_event(360))*20);
+        ((Active*)((Active*)single_instance_117_85_0))->set_y(((Active*)foreach_instance_f)->get_y()+sin_deg(randrange_event(360))*20);
+        ((Active*)((Active*)single_instance_117_85_0))->set_angle(randrange_event(4)*90, 0);
+        media.play_id(SOUND_COMMON_FIRECRACKER_432, -1, 1);
+    }
+    event_117_85_end: ;
+}
+void Frames::foreach_f_85()
+{
+    event_func_21018();
+    event_func_21019();
+    event_func_21020();
+}
+void Frames::event_func_21021()
+{
+    // event 82_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_tank_1)) goto event_82_85_end;
+        ((Active*)((Active*)col_instance_2))->alterables->flags.enable(6);
+    }
+    event_82_85_end: ;
+}
+void Frames::col_0_85()
+{
+    event_func_21021();
+}
+void Frames::test_collisions_85()
+{
+    test_collisions(schmupfloor_4157_instances, playerfireball_4297_instances, 1, 1, (EventFunction)&Frames::col_0_85);
     ObjectList::iterator it1, it2;
 }
-void Frames::event_func_20990()
+void Frames::event_func_21022()
 {
-    // event 4_88
+    // event 1_85
     {
-        if (!(group_pc_controls_input_management_record_input_1)) goto event_4_88_end;
+        if (!(group_main_engine_1)) goto event_1_85_end;
+        global_values->add(3, 1);
     }
-    event_4_88_end: ;
+    event_1_85_end: ;
 }
-void Frames::event_func_20991()
+void Frames::event_func_21023()
 {
-    // event 88_88
+    // event 6_85
     {
-        // group: Screen size
-        if (!(is_key_pressed_once(SDLK_F5))) goto event_88_88_end;
-        global_values->set(24, 1);
+        if (!(group_main_engine_1 && group_main_engine_startup_1)) goto event_6_85_end;
+        levelcardfade_478_instances.clear_selection();
+        for (ObjectIterator it(levelcardfade_478_instances); !it.end(); ++it) {
+            ((Active*)*it)->blend_color.set_semi_transparency(((Active*)*it)->alterables->values.get(5));
+        }
+        for (ObjectIterator it(levelcardfade_478_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.add(5, 4);
+        }
     }
-    event_88_88_end: ;
+    event_6_85_end: ;
 }
-void Frames::event_func_20992()
+void Frames::event_func_21024()
 {
-    // event 89_88
+    // event 7_85
     {
-        // group: Screen size
-        if (!(is_key_pressed_once(SDLK_F6))) goto event_89_88_end;
-        global_values->set(24, 2);
+        if (!(group_main_engine_1 && group_main_engine_startup_1)) goto event_7_85_end;
+        levelcardfade_478_instances.clear_selection();
+        for (ObjectIterator it(levelcardfade_478_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(5)) >= (128))) { it.deselect(); continue; }
+        }
+        if (!levelcardfade_478_instances.has_selection()) goto event_7_85_end;
+        for (ObjectIterator it(levelcardfade_478_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+            group_main_engine_startup_1 = false;
+    
     }
-    event_89_88_end: ;
+    event_7_85_end: ;
 }
-void Frames::event_func_20993()
+void Frames::event_func_21025()
 {
-    // event 90_88
+    // event 12_85
     {
-        // group: Screen size
-        if (!(is_key_pressed_once(SDLK_F7))) goto event_90_88_end;
-        global_values->set(24, 3);
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto event_12_85_end;
+        FrameObject * single_instance_12_85_0; single_instance_12_85_0 = NULL;
+        // select single: true false false
+        {
+            FrameObject * parent = ((Active*)get_instance(playerdragonhead_4125_instances));
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_dragontailpath_4136(parent->x + 8, parent->y + 0), parent->layer);
+                if (single_instance_12_85_0 == NULL)
+                    single_instance_12_85_0 = new_obj;
+            }
+        }
+        if (single_instance_12_85_0 == NULL) {
+            single_instance_12_85_0 = add_object(create_dragontailpath_4136(0, 0), 0);
+            single_instance_12_85_0->destroy();
+        }
+        ((Active*)((Active*)single_instance_12_85_0))->alterables->values.set(1, ((Active*)get_instance(playerdragonhead_4125_instances))->get_angle());
+        ((Active*)((Active*)single_instance_12_85_0))->set_y(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(1));
     }
-    event_90_88_end: ;
+    event_12_85_end: ;
 }
-void Frames::event_func_20994()
+void Frames::event_func_21026()
 {
-    // event 91_88
+    // event 13_85
     {
-        // group: Screen size
-        if (!(is_key_pressed_once(SDLK_F8))) goto event_91_88_end;
-        global_values->set(24, 4);
-    }
-    event_91_88_end: ;
-}
-void Frames::handle_frame_89_events()
-{
-    test_collisions_88();
-    event_func_145();
-    event_func_146();
-    if (!group_pc_controls_input_management_record_input_1) goto group_pc_controls_input_management_record_input_1_end;
-    event_func_20990();
-    if (!group_pc_controls_input_management_record_input_record_input_keyboard_mouse_1) goto group_pc_controls_input_management_record_input_record_input_keyboard_mouse_1_end;
-    group_pc_controls_input_management_record_input_record_input_keyboard_mouse_1_end: ;
-    if (!group_pc_controls_input_management_record_input_record_input_controller_1) goto group_pc_controls_input_management_record_input_record_input_controller_1_end;
-    group_pc_controls_input_management_record_input_record_input_controller_1_end: ;
-    group_pc_controls_input_management_record_input_1_end: ;
-    event_func_201();
-    if (!group_mac_controls_1) goto group_mac_controls_1_end;
-    group_mac_controls_1_end: ;
-    event_func_222();
-    if (!group_sound_events_lilac_1) goto group_sound_events_lilac_1_end;
-    group_sound_events_lilac_1_end: ;
-    if (!group_sound_events_spade_1) goto group_sound_events_spade_1_end;
-    group_sound_events_spade_1_end: ;
-    if (!group_sound_events_carol_1) goto group_sound_events_carol_1_end;
-    group_sound_events_carol_1_end: ;
-    if (!group_sound_events_milla_1) goto group_sound_events_milla_1_end;
-    group_sound_events_milla_1_end: ;
-    if (!group_sound_events_torque_1) goto group_sound_events_torque_1_end;
-    group_sound_events_torque_1_end: ;
-    if (!group_debug_mode_1) goto group_debug_mode_1_end;
-    event_func_223();
-    event_func_224();
-    if (!group_debug_mode_debugging_1) goto group_debug_mode_debugging_1_end;
-    event_func_225();
-    group_debug_mode_debugging_1_end: ;
-    group_debug_mode_1_end: ;
-    event_func_20991();
-    event_func_20992();
-    event_func_20993();
-    event_func_20994();
-}
-void Frames::handle_frame_89_pre_events()
-{
-}
-void Frames::on_frame_89_start_events()
-{
-    event_func_238();
-}
-void Frames::on_frame_89_init()
-{
-    index = 88;
-    width = 640;
-    height = 240;
-    virtual_width = 640;
-    virtual_height = 240;
-    background_color = Color(0, 0, 0);
-    timer_base = 0;
-    reset_image_cache();
-    flush_image_cache();
-    layers.resize(1);
-    layers[0].init(0, 1.0, 1.0, true, false, false);
-    #ifdef CHOWDREN_HAS_MRT
-    #endif
-    #ifdef CHOWDREN_IS_3DS
-    #endif
-    loop_sound_hurt1_running = false;
-    loop_sound_hurt1_index = 0;
-    loop_sound_kick1_running = false;
-    loop_sound_kick1_index = 0;
-    loop_sound_kick0_running = false;
-    loop_sound_kick0_index = 0;
-    loop_sound_kick2_running = false;
-    loop_sound_kick2_index = 0;
-    loop_sound_idle3_running = false;
-    loop_sound_idle3_index = 0;
-    loop_sound_idle5_running = false;
-    loop_sound_idle5_index = 0;
-    loop_sound_jump_running = false;
-    loop_sound_jump_index = 0;
-    loop_sound_dig2_running = false;
-    loop_sound_dig2_index = 0;
-    loop_sound_dig3_running = false;
-    loop_sound_dig3_index = 0;
-    loop_sound_dig0_running = false;
-    loop_sound_dig0_index = 0;
-    loop_sound_dig1_running = false;
-    loop_sound_dig1_index = 0;
-    loop_sound_help_running = false;
-    loop_sound_help_index = 0;
-    loop_sound_explode8_running = false;
-    loop_sound_explode8_index = 0;
-    loop_sound_explode3_running = false;
-    loop_sound_explode3_index = 0;
-    loop_sound_explode2_running = false;
-    loop_sound_explode2_index = 0;
-    loop_sound_explode1_running = false;
-    loop_sound_explode1_index = 0;
-    loop_sound_explode0_running = false;
-    loop_sound_explode0_index = 0;
-    loop_sound_explode7_running = false;
-    loop_sound_explode7_index = 0;
-    loop_sound_explode6_running = false;
-    loop_sound_explode6_index = 0;
-    loop_sound_explode5_running = false;
-    loop_sound_explode5_index = 0;
-    loop_sound_explode4_running = false;
-    loop_sound_explode4_index = 0;
-    loop_sound_die_running = false;
-    loop_sound_die_index = 0;
-    loop_sound_stoppush_running = false;
-    loop_sound_stoppush_index = 0;
-    loop_stop_voices_running = false;
-    loop_stop_voices_index = 0;
-    loop_return_running = false;
-    loop_return_index = 0;
-    loop_sound_attack1_running = false;
-    loop_sound_attack1_index = 0;
-    loop_sound_attack0_running = false;
-    loop_sound_attack0_index = 0;
-    loop_sound_attack3_running = false;
-    loop_sound_attack3_index = 0;
-    loop_sound_attack2_running = false;
-    loop_sound_attack2_index = 0;
-    loop_sound_idle7_running = false;
-    loop_sound_idle7_index = 0;
-    loop_sound_cantmoveit_running = false;
-    loop_sound_cantmoveit_index = 0;
-    loop_sound_uppercut3_running = false;
-    loop_sound_uppercut3_index = 0;
-    loop_sound_uppercut1_running = false;
-    loop_sound_uppercut1_index = 0;
-    loop_sound_uppercut0_running = false;
-    loop_sound_uppercut0_index = 0;
-    loop_restart_running = false;
-    loop_restart_index = 0;
-    loop_sound_go0_running = false;
-    loop_sound_go0_index = 0;
-    loop_sound_hurt2_running = false;
-    loop_sound_hurt2_index = 0;
-    loop_sound_cyclone0_running = false;
-    loop_sound_cyclone0_index = 0;
-    loop_sound_hurt3_running = false;
-    loop_sound_hurt3_index = 0;
-    loop_sound_hurt0_running = false;
-    loop_sound_hurt0_index = 0;
-    loops = NULL;
-    group_pc_controls_input_management_record_input_record_input_controller_1 = false;
-    group_sound_events_spade_1 = false;
-    group_pc_controls_input_management_record_input_record_input_keyboard_mouse_1 = false;
-    not_always_168_0 = loop_count;
-    group_mac_controls_1 = false;
-    once_condition_138_0 = false;
-    group_debug_mode_1 = false;
-    group_sound_events_torque_1 = false;
-    group_sound_events_milla_1 = false;
-    group_pc_controls_input_management_record_input_1 = false;
-    group_sound_events_carol_1 = false;
-    group_debug_mode_debugging_1 = false;
-    group_sound_events_lilac_1 = false;
-}
-static void update_active_0(ObjectList ** lists, int count)
-{
-    ObjectList::iterator it;
-    for (int i = 0; i < count; i++) {
-        ObjectList & list = *lists[i];
-        for (it = list.begin(); it != list.end(); ++it) {
-            FrameObject * instance = it->obj;
-            if (instance->flags & DESTROYING)
-                continue;
-            instance->update_inactive();
-            if (instance->flags & INACTIVE)
-                continue;
-            ((Active*)instance)->update();
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto event_13_85_end;
+        dragontailpath_4136_instances.clear_selection();
+        for (ObjectIterator it(dragontailpath_4136_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_x(((Active*)*it)->get_x()-8);
+        }
+        spread_value(dragontailpath_4136_instances, 0, 0);
+        {
+            SavedSelection extra_dragontailpath_4136_instances(dragontailpath_4136_instances);
+            for (SavedIterator it(extra_dragontailpath_4136_instances); !it.end(); ++it) {
+                foreach_instance_t = ((Active*)*it);
+                foreach_t_85();
+            }
         }
     }
+    event_13_85_end: ;
 }
-static void update_active_1(ObjectList ** lists, int count)
+void Frames::event_func_21027()
 {
-    ObjectList::iterator it;
-    for (int i = 0; i < count; i++) {
-        ObjectList & list = *lists[i];
-        for (it = list.begin(); it != list.end(); ++it) {
-            FrameObject * instance = it->obj;
-            if (instance->flags & DESTROYING)
-                continue;
-            ((Active*)instance)->update();
+    // event 15_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto event_15_85_end;
+        dragontailpath_4136_instances.clear_selection();
+        for (ObjectIterator it(dragontailpath_4136_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) > (40))) { it.deselect(); continue; }
+        }
+        if (!dragontailpath_4136_instances.has_selection()) goto event_15_85_end;
+        for (ObjectIterator it(dragontailpath_4136_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
         }
     }
+    event_15_85_end: ;
 }
-static void update_active_2(ObjectList ** lists, int count)
+void Frames::event_func_21028()
 {
-    ObjectList::iterator it;
-    for (int i = 0; i < count; i++) {
-        ObjectList & list = *lists[i];
-        for (it = list.begin(); it != list.end(); ++it) {
-            FrameObject * instance = it->obj;
-            if (instance->flags & DESTROYING)
-                continue;
-            ((Active*)instance)->update();
-            if (instance->movement)
-                instance->movement->update();
+    // event 16_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto event_16_85_end;
+        playerdragontail_4124_instances.clear_selection();
+        for (ObjectIterator it(playerdragontail_4124_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_x(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(0)-((Active*)*it)->alterables->values.get(0)*32);
+            ((Active*)*it)->set_angle(cos_deg(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(2)-((Active*)*it)->alterables->values.get(0)*30)*-10, 0);
         }
     }
+    event_16_85_end: ;
 }
-static void update_counter_3(ObjectList ** lists, int count)
+void Frames::event_func_21029()
 {
-    ObjectList::iterator it;
-    for (int i = 0; i < count; i++) {
-        ObjectList & list = *lists[i];
-        for (it = list.begin(); it != list.end(); ++it) {
-            FrameObject * instance = it->obj;
-            if (instance->flags & DESTROYING)
-                continue;
-            if (instance->movement)
-                instance->movement->update();
+    // event 17_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto event_17_85_end;
+        playerholodragonlaser_4302_instances.clear_selection();
+        for (ObjectIterator it(playerholodragonlaser_4302_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_y_scale(get_min(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(4)*0.01, 1));
+        }
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.set(2, (((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(2)+5)%MathHelper()%360);
+        ((Active*)get_instance(playerdragonhead_4125_instances))->set_x(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(0));
+        ((Active*)get_instance(playerdragonhead_4125_instances))->set_y(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(1)+sin_deg(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(2))*8);
+        ((Active*)get_instance(playerdragonhead_4125_instances))->set_angle(cos_deg(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(2))*-10, 0);
+        ((Active*)get_instance(playerdragonhead_4125_instances))->force_frame(get_ceil(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(3)));
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.add(0, ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(5));
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.add(1, ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(6));
+        {
+            FrameObject * parent = ((Active*)get_instance(playerdragonhead_4125_instances));
+            if (parent == NULL) goto pos_end_17_85_0;
+            ((Active*)get_instance(playerdragonrider_4126_instances))->set_global_position(parent->get_action_x() + 0, parent->get_action_y() + 0);
+            pos_end_17_85_0: ;
         }
     }
+    event_17_85_end: ;
 }
-static void update_textblitter_4(ObjectList ** lists, int count)
+void Frames::event_func_21030()
 {
-    ObjectList::iterator it;
-    for (int i = 0; i < count; i++) {
-        ObjectList & list = *lists[i];
-        for (it = list.begin(); it != list.end(); ++it) {
-            FrameObject * instance = it->obj;
-            if (instance->flags & DESTROYING)
-                continue;
-            instance->update_inactive();
-            if (instance->flags & INACTIVE)
-                continue;
-            ((TextBlitter*)instance)->update();
+    // event 18_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto event_18_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.set(0, get_max(frame_left()+40, ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(0)));
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.set(1, get_max(40, get_min(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(1), height-10)));
+    }
+    event_18_85_end: ;
+}
+void Frames::event_func_21031()
+{
+    // event 19_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto event_19_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(0)) <= (240))) goto event_19_85_end;
+        qualifier_0.clear_selection();
+        for (QualifierIterator it(qualifier_0); !it.end(); ++it) {
+            ((SystemBox*)*it)->alterables->values.add(5, get_min(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(5)*((SystemBox*)*it)->alterables->values.get(6)*0.1, 0));
+        }
+        qualifier_20.clear_selection();
+        for (QualifierIterator it(qualifier_20); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.sub(3, get_max(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(5)*0.1, 0));
+        }
+        qualifier_17.clear_selection();
+        for (QualifierIterator it(qualifier_17); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.sub(3, get_max(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(5)*0.1, 0));
         }
     }
+    event_19_85_end: ;
 }
-static void update_active_5(ObjectList ** lists, int count)
+void Frames::event_func_21032()
 {
-    ObjectList::iterator it;
-    for (int i = 0; i < count; i++) {
-        ObjectList & list = *lists[i];
-        for (it = list.begin(); it != list.end(); ++it) {
-            FrameObject * instance = it->obj;
-            if (instance->flags & DESTROYING)
-                continue;
-            instance->update_inactive();
-            if (instance->flags & INACTIVE)
-                continue;
-            ((Active*)instance)->update();
-            if (instance->movement)
-                instance->movement->update();
+    // event 20_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto event_20_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(0)) > (240))) goto event_20_85_end;
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1 && group_main_engine_player_player_ship_dragon_dragon_movement_1)) goto event_20_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.sub(0, ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(5));
+        qualifier_0.clear_selection();
+        for (QualifierIterator it(qualifier_0); !it.end(); ++it) {
+            ((SystemBox*)*it)->alterables->values.add(5, ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(5)*((SystemBox*)*it)->alterables->values.get(6)*0.1);
+        }
+        qualifier_20.clear_selection();
+        for (QualifierIterator it(qualifier_20); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.sub(3, get_max(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(5)*0.1, 0));
+        }
+        qualifier_17.clear_selection();
+        for (QualifierIterator it(qualifier_17); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.sub(3, get_max(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(5)*0.1, 0));
         }
     }
+    event_20_85_end: ;
 }
-void Frames::update_objects()
+void Frames::event_func_21033()
 {
-    update_textblitter_4(update_textblitter_4_list, 15);
-    update_active_5(update_active_5_list, 9);
-    update_active_2(update_active_2_list, 60);
-    update_active_0(update_active_0_list, 1226);
-    update_active_1(update_active_1_list, 592);
-    update_counter_3(update_counter_3_list, 19);
-}
-Frames::Frames()
-: Frame()
-{
-    update_textblitter_4_list[0] = &filemessage_117_instances;
-    update_textblitter_4_list[1] = &helpmessage_148_instances;
-    update_textblitter_4_list[2] = &dialogtext2_3786_instances;
-    update_textblitter_4_list[3] = &achievementdescription_272_instances;
-    update_textblitter_4_list[4] = &statistics_4188_instances;
-    update_textblitter_4_list[5] = &enemyinfo_3877_instances;
-    update_textblitter_4_list[6] = &message3_44_instances;
-    update_textblitter_4_list[7] = &message2_43_instances;
-    update_textblitter_4_list[8] = &message_42_instances;
-    update_textblitter_4_list[9] = &locationname_25_instances;
-    update_textblitter_4_list[10] = &subtitletext_3433_instances;
-    update_textblitter_4_list[11] = &achievementname_260_instances;
-    update_textblitter_4_list[12] = &warningmessage_118_instances;
-    update_textblitter_4_list[13] = &dialogtext_569_instances;
-    update_textblitter_4_list[14] = &buttonname_92_instances;
-    update_active_5_list[0] = &bosscancerforcedebris_4159_instances;
-    update_active_5_list[1] = &spacedebris_4145_instances;
-    update_active_5_list[2] = &npcmercdebris_4105_instances;
-    update_active_5_list[3] = &objectcrystal_279_instances;
-    update_active_5_list[4] = &gimmickbarreldebris_3080_instances;
-    update_active_5_list[5] = &lightspark2_577_instances;
-    update_active_5_list[6] = &crystal_456_instances;
-    update_active_5_list[7] = &active7_295_instances;
-    update_active_5_list[8] = &enemygatlinggundebris_3595_instances;
-    update_active_2_list[0] = &enemyspark_1101_instances;
-    update_active_2_list[1] = &levelcardactclear4_846_instances;
-    update_active_2_list[2] = &bosssparkyplasmashot_3288_instances;
-    update_active_2_list[3] = &objectpetal_302_instances;
-    update_active_2_list[4] = &minibosssamudebris_1837_instances;
-    update_active_2_list[5] = &effectsconfetti_2890_instances;
-    update_active_2_list[6] = &crystalcursor_75_instances;
-    update_active_2_list[7] = &bossmissile_2023_instances;
-    update_active_2_list[8] = &objectkeycard_2643_instances;
-    update_active_2_list[9] = &levelcardactclear1_847_instances;
-    update_active_2_list[10] = &levelcardgameover_462_instances;
-    update_active_2_list[11] = &hazardscanlaserhead4_3105_instances;
-    update_active_2_list[12] = &bossbounceshot_3657_instances;
-    update_active_2_list[13] = &effectdust_1968_instances;
-    update_active_2_list[14] = &enemyrock_657_instances;
-    update_active_2_list[15] = &gimmickfireball2_1276_instances;
-    update_active_2_list[16] = &enemypellet_863_instances;
-    update_active_2_list[17] = &effectsdust01_332_instances;
-    update_active_2_list[18] = &fireworkparticle_1622_instances;
-    update_active_2_list[19] = &effectsdebris_319_instances;
-    update_active_2_list[20] = &minibossgansekidebris_1430_instances;
-    update_active_2_list[21] = &countdowncrystal_3884_instances;
-    update_active_2_list[22] = &levelcardintro2_761_instances;
-    update_active_2_list[23] = &objectextralife_304_instances;
-    update_active_2_list[24] = &hazardshockwave_1524_instances;
-    update_active_2_list[25] = &levelcardintro3_760_instances;
-    update_active_2_list[26] = &effectsshield_306_instances;
-    update_active_2_list[27] = &bossfireball_967_instances;
-    update_active_2_list[28] = &bossburstshot_3557_instances;
-    update_active_2_list[29] = &effectstinyexplosion_3746_instances;
-    update_active_2_list[30] = &enemysentinelspike_1429_instances;
-    update_active_2_list[31] = &bosshomingspark_2278_instances;
-    update_active_2_list[32] = &bosssnakebody_995_instances;
-    update_active_2_list[33] = &effectfallingleaf_2323_instances;
-    update_active_2_list[34] = &levelcardintro1_464_instances;
-    update_active_2_list[35] = &badnikgolemshot_1197_instances;
-    update_active_2_list[36] = &enemyiris_1183_instances;
-    update_active_2_list[37] = &enemysporeprojectile_969_instances;
-    update_active_2_list[38] = &badnikgolemshot2_1198_instances;
-    update_active_2_list[39] = &hazardscanlaserhead5_3115_instances;
-    update_active_2_list[40] = &effectsplayersplode_310_instances;
-    update_active_2_list[41] = &enemyfiresprite_1095_instances;
-    update_active_2_list[42] = &bossbolt_2054_instances;
-    update_active_2_list[43] = &effectscrystalbit_323_instances;
-    update_active_2_list[44] = &bossbouncemode_1082_instances;
-    update_active_2_list[45] = &bossicering_2457_instances;
-    update_active_2_list[46] = &minibosstredddebris_1014_instances;
-    update_active_2_list[47] = &enemypushupdebris_2569_instances;
-    update_active_2_list[48] = &effectbounceshotdebris_3658_instances;
-    update_active_2_list[49] = &enemyhomingbullet_2568_instances;
-    update_active_2_list[50] = &hazardscanlaserhead2_3114_instances;
-    update_active_2_list[51] = &gimmickfireball_1096_instances;
-    update_active_2_list[52] = &enemypushuplaser_2570_instances;
-    update_active_2_list[53] = &bossholodragonflame_3046_instances;
-    update_active_2_list[54] = &gimmickfandebris_2125_instances;
-    update_active_2_list[55] = &effectwhisp_656_instances;
-    update_active_2_list[56] = &bossplasmashot_2022_instances;
-    update_active_2_list[57] = &enemypushuplaser2_2571_instances;
-    update_active_2_list[58] = &minibossacid_658_instances;
-    update_active_2_list[59] = &hazardscanlaserhead3_3116_instances;
-    update_active_0_list[0] = &gimmicklanternbridge8_1734_instances;
-    update_active_0_list[1] = &placeholdercharacter_1588_instances;
-    update_active_0_list[2] = &bgplatform1_3318_instances;
-    update_active_0_list[3] = &gimmickbubblespringback2_2428_instances;
-    update_active_0_list[4] = &enemydusterarm2_1938_instances;
-    update_active_0_list[5] = &leveltrollycarlight_1792_instances;
-    update_active_0_list[6] = &gimmickleafplatform1_2359_instances;
-    update_active_0_list[7] = &shipcable2_1979_instances;
-    update_active_0_list[8] = &active11_211_instances;
-    update_active_0_list[9] = &gimmickmagnetlauncherlight_3314_instances;
-    update_active_0_list[10] = &levelpistonplatformmask_2685_instances;
-    update_active_0_list[11] = &playersensorleft_390_instances;
-    update_active_0_list[12] = &hazardorbitbeambase_3633_instances;
-    update_active_0_list[13] = &levelspinplatform_2718_instances;
-    update_active_0_list[14] = &enemytotematic_3103_instances;
-    update_active_0_list[15] = &hazardspikesleft_560_instances;
-    update_active_0_list[16] = &brevonsuitfrontarm_3776_instances;
-    update_active_0_list[17] = &gimmickspinballchain3_3032_instances;
-    update_active_0_list[18] = &objectcyclonetop_2963_instances;
-    update_active_0_list[19] = &minibossbonegolempiece3_1575_instances;
-    update_active_0_list[20] = &hazardspikesright_561_instances;
-    update_active_0_list[21] = &hazardspikesup_558_instances;
-    update_active_0_list[22] = &gimmickbarrel_3159_instances;
-    update_active_0_list[23] = &hazardfireright_2228_instances;
-    update_active_0_list[24] = &brevonmechfrontfoot_2545_instances;
-    update_active_0_list[25] = &charname1_142_instances;
-    update_active_0_list[26] = &controls_80_instances;
-    update_active_0_list[27] = &bossmserpneck_3578_instances;
-    update_active_0_list[28] = &brevonmechflyby_11_instances;
-    update_active_0_list[29] = &playerzaotank_4014_instances;
-    update_active_0_list[30] = &bossshadebeasttoptooth_3363_instances;
-    update_active_0_list[31] = &furniturefloor_537_instances;
-    update_active_0_list[32] = &levellayer1loop2_1504_instances;
-    update_active_0_list[33] = &kingdomstonebig_4102_instances;
-    update_active_0_list[34] = &hazardspikesup2_3909_instances;
-    update_active_0_list[35] = &lightray2_1590_instances;
-    update_active_0_list[36] = &gimmickbamboospike_1017_instances;
-    update_active_0_list[37] = &playerdragontail_3983_instances;
-    update_active_0_list[38] = &bosschoppertail_2215_instances;
-    update_active_0_list[39] = &stagename_213_instances;
-    update_active_0_list[40] = &backgroundspawner_3378_instances;
-    update_active_0_list[41] = &brevonsuitwallright_3779_instances;
-    update_active_0_list[42] = &gimmickcrankplatformarm2_2774_instances;
-    update_active_0_list[43] = &clockdial2_1246_instances;
-    update_active_0_list[44] = &switchcolumnback2_1100_instances;
-    update_active_0_list[45] = &bosslavasplash1_2745_instances;
-    update_active_0_list[46] = &fdjumbotron_3376_instances;
-    update_active_0_list[47] = &brevonsuitwallleft_3778_instances;
-    update_active_0_list[48] = &levelsbbgplatform_2134_instances;
-    update_active_0_list[49] = &objectvanishingblock_3034_instances;
-    update_active_0_list[50] = &objecttimegate_2965_instances;
-    update_active_0_list[51] = &gimmickconveyorbeltright2_2819_instances;
-    update_active_0_list[52] = &no_646_instances;
-    update_active_0_list[53] = &hazardspikesdown_559_instances;
-    update_active_0_list[54] = &gimmickswingspawner1_817_instances;
-    update_active_0_list[55] = &brevonsuitpelvis_3771_instances;
-    update_active_0_list[56] = &guicompass_1270_instances;
-    update_active_0_list[57] = &screensize_82_instances;
-    update_active_0_list[58] = &gtlogo1_13_instances;
-    update_active_0_list[59] = &playerothers_123_instances;
-    update_active_0_list[60] = &bossvortex2_3365_instances;
-    update_active_0_list[61] = &brevonmechhead_2544_instances;
-    update_active_0_list[62] = &minibosstreddleft6_1046_instances;
-    update_active_0_list[63] = &lockeddoorfront_2671_instances;
-    update_active_0_list[64] = &crowd_4129_instances;
-    update_active_0_list[65] = &brevonsuitbackgun_3765_instances;
-    update_active_0_list[66] = &bosswaypoint_2875_instances;
-    update_active_0_list[67] = &npcfallenherohelmet_4095_instances;
-    update_active_0_list[68] = &enemyaxleturret_2201_instances;
-    update_active_0_list[69] = &waterfallback_1016_instances;
-    update_active_0_list[70] = &jcwaterstream8_2361_instances;
-    update_active_0_list[71] = &hazardzapbeamhitbox_3421_instances;
-    update_active_0_list[72] = &breakableruinspiece_1102_instances;
-    update_active_0_list[73] = &breakablefloorpiece_1625_instances;
-    update_active_0_list[74] = &bossgunshiplightleft_2531_instances;
-    update_active_0_list[75] = &stageicon1_212_instances;
-    update_active_0_list[76] = &levelspinplaformsupport_2686_instances;
-    update_active_0_list[77] = &colorbox1_143_instances;
-    update_active_0_list[78] = &enemygatlinggunright_3634_instances;
-    update_active_0_list[79] = &brevonsuitfrontfoot_3774_instances;
-    update_active_0_list[80] = &bossgunshipbladeleft_2525_instances;
-    update_active_0_list[81] = &customtile23_3821_instances;
-    update_active_0_list[82] = &bossmmillatail_3675_instances;
-    update_active_0_list[83] = &bosssyntaxspiderlegfront_2744_instances;
-    update_active_0_list[84] = &gimmickantigrav_3287_instances;
-    update_active_0_list[85] = &waterjetright_673_instances;
-    update_active_0_list[86] = &objectinfo_3854_instances;
-    update_active_0_list[87] = &furniturefloor8_543_instances;
-    update_active_0_list[88] = &pllayer12_2964_instances;
-    update_active_0_list[89] = &platformstilt2_1893_instances;
-    update_active_0_list[90] = &enemygansekijr_816_instances;
-    update_active_0_list[91] = &parallaxthundercarrierarm_3290_instances;
-    update_active_0_list[92] = &brevonmechfrontwing_2546_instances;
-    update_active_0_list[93] = &monitormetalshield_329_instances;
-    update_active_0_list[94] = &bossshadebeastbottomtooth_3364_instances;
-    update_active_0_list[95] = &gimmickpickaxebase2_1403_instances;
-    update_active_0_list[96] = &food5_4128_instances;
-    update_active_0_list[97] = &hazardspikesright2_3910_instances;
-    update_active_0_list[98] = &bosstailtracker_2057_instances;
-    update_active_0_list[99] = &ship1_1982_instances;
-    update_active_0_list[100] = &bossgunshipcannonleft_2533_instances;
-    update_active_0_list[101] = &controlboxname_68_instances;
-    update_active_0_list[102] = &menusequence_244_instances;
-    update_active_0_list[103] = &hazardzapbeamcannon_3420_instances;
-    update_active_0_list[104] = &bossmmillaleg_3677_instances;
-    update_active_0_list[105] = &bosslavasplash2_2746_instances;
-    update_active_0_list[106] = &minibossgansekispike1_1492_instances;
-    update_active_0_list[107] = &customtile22_3820_instances;
-    update_active_0_list[108] = &objecttimegatepiece_2966_instances;
-    update_active_0_list[109] = &gimmickconveyorbeltright3_2820_instances;
-    update_active_0_list[110] = &npcshieldguard_3994_instances;
-    update_active_0_list[111] = &platformstilt1_1892_instances;
-    update_active_0_list[112] = &fountainfront2_1953_instances;
-    update_active_0_list[113] = &gtlogo2_14_instances;
-    update_active_0_list[114] = &active2_55_instances;
-    update_active_0_list[115] = &corkscrewdoor_3537_instances;
-    update_active_0_list[116] = &monitorfireshield_328_instances;
-    update_active_0_list[117] = &layerchangeto0_405_instances;
-    update_active_0_list[118] = &enemypushup_2656_instances;
-    update_active_0_list[119] = &bossgunshiptrooper_2522_instances;
-    update_active_0_list[120] = &food1_4130_instances;
-    update_active_0_list[121] = &objecttent2_481_instances;
-    update_active_0_list[122] = &playerairplane_4171_instances;
-    update_active_0_list[123] = &customtile9_3807_instances;
-    update_active_0_list[124] = &bossspikesphere_2876_instances;
-    update_active_0_list[125] = &tbtortureterminalscreen_3970_instances;
-    update_active_0_list[126] = &enemyaxleturret2_2202_instances;
-    update_active_0_list[127] = &effectsgust2_2056_instances;
-    update_active_0_list[128] = &mainoption1_70_instances;
-    update_active_0_list[129] = &hazardspiralsparkmaker_3422_instances;
-    update_active_0_list[130] = &return_111_instances;
-    update_active_0_list[131] = &objectsiren_3337_instances;
-    update_active_0_list[132] = &bossgunshiplightright_2532_instances;
-    update_active_0_list[133] = &controllermusic_128_instances;
-    update_active_0_list[134] = &shieldflameback_315_instances;
-    update_active_0_list[135] = &customtile24_3822_instances;
-    update_active_0_list[136] = &floorcandle2_4117_instances;
-    update_active_0_list[137] = &redflash_3737_instances;
-    update_active_0_list[138] = &tbpipeloop8_2822_instances;
-    update_active_0_list[139] = &objectstonedoor1_2993_instances;
-    update_active_0_list[140] = &bosssyntaxsquidback_2863_instances;
-    update_active_0_list[141] = &bossjumppoint_1605_instances;
-    update_active_0_list[142] = &minibossironwormsegment_674_instances;
-    update_active_0_list[143] = &objectfuel_528_instances;
-    update_active_0_list[144] = &active_93_instances;
-    update_active_0_list[145] = &bosskujackerpilot_2112_instances;
-    update_active_0_list[146] = &platformstilt3_1894_instances;
-    update_active_0_list[147] = &enemymagnetizerline_2299_instances;
-    update_active_0_list[148] = &npcpangurightarm_3076_instances;
-    update_active_0_list[149] = &gimmickmagnetlauncherright_3324_instances;
-    update_active_0_list[150] = &bosshovercop_2332_instances;
-    update_active_0_list[151] = &enemysaucerleg1_2811_instances;
-    update_active_0_list[152] = &fountainfront_1952_instances;
-    update_active_0_list[153] = &npcsyntax_2519_instances;
-    update_active_0_list[154] = &pushableblock4_2269_instances;
-    update_active_0_list[155] = &levellayer015_1261_instances;
-    update_active_0_list[156] = &monitorbroken_330_instances;
-    update_active_0_list[157] = &bonusstagecrystalfront3_371_instances;
-    update_active_0_list[158] = &switchcorkscrewdoor_3536_instances;
-    update_active_0_list[159] = &bossmorphergrill1_3467_instances;
-    update_active_0_list[160] = &layerchangeswitch_404_instances;
-    update_active_0_list[161] = &guimeters_4173_instances;
-    update_active_0_list[162] = &brevoncrosshair3_3793_instances;
-    update_active_0_list[163] = &bossholodragontoptooth_3049_instances;
-    update_active_0_list[164] = &objecttentlight_584_instances;
-    update_active_0_list[165] = &computerterminal_3666_instances;
-    update_active_0_list[166] = &playerzaotank2_4013_instances;
-    update_active_0_list[167] = &bosslightning2_2058_instances;
-    update_active_0_list[168] = &switchdoor_735_instances;
-    update_active_0_list[169] = &bosschargeglow_1865_instances;
-    update_active_0_list[170] = &goldplatform1_1735_instances;
-    update_active_0_list[171] = &bossgunshipcannonright_2534_instances;
-    update_active_0_list[172] = &bosshovercophook_2449_instances;
-    update_active_0_list[173] = &npclilactorture_3974_instances;
-    update_active_0_list[174] = &waterfallfront_1061_instances;
-    update_active_0_list[175] = &enemydusterarm1_1939_instances;
-    update_active_0_list[176] = &shieldmagnetic_317_instances;
-    update_active_0_list[177] = &levelfireplatformflame2_2645_instances;
-    update_active_0_list[178] = &bossmmillaarmfront_3678_instances;
-    update_active_0_list[179] = &shrine2_1391_instances;
-    update_active_0_list[180] = &tbpipeloop10_2849_instances;
-    update_active_0_list[181] = &hazardlavapit_2719_instances;
-    update_active_0_list[182] = &brevonmechturret_3333_instances;
-    update_active_0_list[183] = &bosstornado_2114_instances;
-    update_active_0_list[184] = &gimmickboostblockflame_1750_instances;
-    update_active_0_list[185] = &bossmserplasersight_3563_instances;
-    update_active_0_list[186] = &bosshovercoppropellor_2334_instances;
-    update_active_0_list[187] = &levelwaterplatform_1954_instances;
-    update_active_0_list[188] = &charname2_227_instances;
-    update_active_0_list[189] = &bossmorphernode1_3469_instances;
-    update_active_0_list[190] = &gimmickrisingswingpiece_1406_instances;
-    update_active_0_list[191] = &levellayer002_1260_instances;
-    update_active_0_list[192] = &layerchangeto1_406_instances;
-    update_active_0_list[193] = &gimmickcrankplatformmid1_2775_instances;
-    update_active_0_list[194] = &furniturefloor2_539_instances;
-    update_active_0_list[195] = &brevoncrosshair2_3792_instances;
-    update_active_0_list[196] = &kingdomstonesparkle_4103_instances;
-    update_active_0_list[197] = &bossholodragonbreath_3048_instances;
-    update_active_0_list[198] = &levelshipname1_2101_instances;
-    update_active_0_list[199] = &objectstonedoor2_2996_instances;
-    update_active_0_list[200] = &bosssparkytail_3305_instances;
-    update_active_0_list[201] = &effectwarning2_1864_instances;
-    update_active_0_list[202] = &gimmickchainwallmaskdown_2305_instances;
-    update_active_0_list[203] = &placeholdercharactertail_3891_instances;
-    update_active_0_list[204] = &fileback_96_instances;
-    update_active_0_list[205] = &jcloop3_2448_instances;
-    update_active_0_list[206] = &shieldflamefront_316_instances;
-    update_active_0_list[207] = &levelfireplatformflame1_2644_instances;
-    update_active_0_list[208] = &cavesoilcraterfront_1410_instances;
-    update_active_0_list[209] = &bathfiller_4118_instances;
-    update_active_0_list[210] = &objectstonedoor3_2994_instances;
-    update_active_0_list[211] = &tbwaterlight_2848_instances;
-    update_active_0_list[212] = &ksprojectile2_1606_instances;
-    update_active_0_list[213] = &dragontunnelhide1_1777_instances;
-    update_active_0_list[214] = &gimmickswingspawner2_831_instances;
-    update_active_0_list[215] = &enemyninja_3190_instances;
-    update_active_0_list[216] = &yes_115_instances;
-    update_active_0_list[217] = &largesign3_1794_instances;
-    update_active_0_list[218] = &enemymagnetizer_2300_instances;
-    update_active_0_list[219] = &fd3backpillar_3594_instances;
-    update_active_0_list[220] = &musicvolume_83_instances;
-    update_active_0_list[221] = &bossmserprightclaw_3581_instances;
-    update_active_0_list[222] = &gimmickaxletunnel_1262_instances;
-    update_active_0_list[223] = &minibosstreddleft4_1047_instances;
-    update_active_0_list[224] = &yellowspringupright_433_instances;
-    update_active_0_list[225] = &npccouchcarol_555_instances;
-    update_active_0_list[226] = &brevoncrosshair4_3794_instances;
-    update_active_0_list[227] = &enemygatlinggunleft_3635_instances;
-    update_active_0_list[228] = &bossholodragonbottomtooth_3050_instances;
-    update_active_0_list[229] = &enemyterreonleftshoulder_2981_instances;
-    update_active_0_list[230] = &gimmickgiantpressertube_2835_instances;
-    update_active_0_list[231] = &minibossbonegolempiece_1577_instances;
-    update_active_0_list[232] = &levelcrusher2_833_instances;
-    update_active_0_list[233] = &enemyrocketpuncherhand_3161_instances;
-    update_active_0_list[234] = &bosssatellitetop_2246_instances;
-    update_active_0_list[235] = &levelferriswheelpiece_1720_instances;
-    update_active_0_list[236] = &enemybullfrag_2417_instances;
-    update_active_0_list[237] = &filestageicon_98_instances;
-    update_active_0_list[238] = &enemystinger_2891_instances;
-    update_active_0_list[239] = &levelcrankferrismask4_3304_instances;
-    update_active_0_list[240] = &levelslipperysurface_2450_instances;
-    update_active_0_list[241] = &keyboard_1940_instances;
-    update_active_0_list[242] = &bossgunship_2527_instances;
-    update_active_0_list[243] = &shieldwater_318_instances;
-    update_active_0_list[244] = &titlestar_50_instances;
-    update_active_0_list[245] = &playerassistfinisher_2561_instances;
-    update_active_0_list[246] = &levelspinplatformmask_2687_instances;
-    update_active_0_list[247] = &pondwater_479_instances;
-    update_active_0_list[248] = &tbpipeloop11_2850_instances;
-    update_active_0_list[249] = &effectzaobuff_3947_instances;
-    update_active_0_list[250] = &gimmickbreakoutplatform_3037_instances;
-    update_active_0_list[251] = &fireworklauncher_1633_instances;
-    update_active_0_list[252] = &bosschoppertailblade_2217_instances;
-    update_active_0_list[253] = &lockedlabdoorfront_3544_instances;
-    update_active_0_list[254] = &iconkeyboard_85_instances;
-    update_active_0_list[255] = &levelrain_2506_instances;
-    update_active_0_list[256] = &gimmickleafplatform2_2360_instances;
-    update_active_0_list[257] = &brevonmechfrontshoulder_2547_instances;
-    update_active_0_list[258] = &charname3_228_instances;
-    update_active_0_list[259] = &timecolon_289_instances;
-    update_active_0_list[260] = &bossmorpherbody_3470_instances;
-    update_active_0_list[261] = &bossmserprightarm_3580_instances;
-    update_active_0_list[262] = &enemyextractorbase_1176_instances;
-    update_active_0_list[263] = &gatewayfront2_1509_instances;
-    update_active_0_list[264] = &thbacklight1_3083_instances;
-    update_active_0_list[265] = &yellowspringupleft_432_instances;
-    update_active_0_list[266] = &gimmickwaterlever1_2837_instances;
-    update_active_0_list[267] = &bosslaseriris_3102_instances;
-    update_active_0_list[268] = &chips_628_instances;
-    update_active_0_list[269] = &hazardshuriken_3154_instances;
-    update_active_0_list[270] = &levelshipname2_2102_instances;
-    update_active_0_list[271] = &minibossufohatch1_1722_instances;
-    update_active_0_list[272] = &minibossbonegolem_1576_instances;
-    update_active_0_list[273] = &levelcrusher1_832_instances;
-    update_active_0_list[274] = &enemyrocketpuncher_3160_instances;
-    update_active_0_list[275] = &shipcable_1983_instances;
-    update_active_0_list[276] = &stageselect_215_instances;
-    update_active_0_list[277] = &levellayer101_1232_instances;
-    update_active_0_list[278] = &collapsingplatform_745_instances;
-    update_active_0_list[279] = &furniturefloor9_521_instances;
-    update_active_0_list[280] = &brevonweaponarm_3780_instances;
-    update_active_0_list[281] = &gimmickbreakoutwallright_3036_instances;
-    update_active_0_list[282] = &lamppostfront_1778_instances;
-    update_active_0_list[283] = &customtile21_3819_instances;
-    update_active_0_list[284] = &jcwaterstream7_2362_instances;
-    update_active_0_list[285] = &brevonmechfrontclaw_2549_instances;
-    update_active_0_list[286] = &characterselect_230_instances;
-    update_active_0_list[287] = &bosstractorbeam_3759_instances;
-    update_active_0_list[288] = &difficulty2_84_instances;
-    update_active_0_list[289] = &colorbox2_145_instances;
-    update_active_0_list[290] = &bossmserptorso_3582_instances;
-    update_active_0_list[291] = &sparkletrail_15_instances;
-    update_active_0_list[292] = &device_3367_instances;
-    update_active_0_list[293] = &levelfloatingplatform_1032_instances;
-    update_active_0_list[294] = &tubebubble_2762_instances;
-    update_active_0_list[295] = &tbpipeloop1_2803_instances;
-    update_active_0_list[296] = &tentplatform_630_instances;
-    update_active_0_list[297] = &npccouchlilac_545_instances;
-    update_active_0_list[298] = &food6_4131_instances;
-    update_active_0_list[299] = &generaledge04_3897_instances;
-    update_active_0_list[300] = &enemyterreonrightshoulder_2982_instances;
-    update_active_0_list[301] = &gimmckgiantpresser_2836_instances;
-    update_active_0_list[302] = &minibossbonegolempiece6_1578_instances;
-    update_active_0_list[303] = &zaoshipfalling_2129_instances;
-    update_active_0_list[304] = &levelferriswheel1_1765_instances;
-    update_active_0_list[305] = &enemyrocketpunchershield_3162_instances;
-    update_active_0_list[306] = &enemybuoybuoy_2418_instances;
-    update_active_0_list[307] = &gimmickcannonbase2_2203_instances;
-    update_active_0_list[308] = &layer0loop6_1969_instances;
-    update_active_0_list[309] = &levelscrollingplatformplayerpush_2666_instances;
-    update_active_0_list[310] = &mainoption2_71_instances;
-    update_active_0_list[311] = &levellayer1loop01_1234_instances;
-    update_active_0_list[312] = &cameralimitbossleft_421_instances;
-    update_active_0_list[313] = &lockeddoorseal_2672_instances;
-    update_active_0_list[314] = &bossrobosquidleftarm_2749_instances;
-    update_active_0_list[315] = &tbwalllightanim_2603_instances;
-    update_active_0_list[316] = &minibossgansekispike4_1495_instances;
-    update_active_0_list[317] = &fdlooplayer12_3636_instances;
-    update_active_0_list[318] = &gimmickbreakoutplatformmask_3038_instances;
-    update_active_0_list[319] = &customtile25_3823_instances;
-    update_active_0_list[320] = &tbpipeloop9_2823_instances;
-    update_active_0_list[321] = &objectbluepot_1565_instances;
-    update_active_0_list[322] = &bosschopperblade_2218_instances;
-    update_active_0_list[323] = &iconjoypad_86_instances;
-    update_active_0_list[324] = &platformstilt4_1895_instances;
-    update_active_0_list[325] = &effectairlockwind_3438_instances;
-    update_active_0_list[326] = &brevonmechfrontarm_2548_instances;
-    update_active_0_list[327] = &active_246_instances;
-    update_active_0_list[328] = &colorbox3_144_instances;
-    update_active_0_list[329] = &gimmickmagnetlauncherleft_3323_instances;
-    update_active_0_list[330] = &tbpipeloop5_2805_instances;
-    update_active_0_list[331] = &food7_4133_instances;
-    update_active_0_list[332] = &gimmickwaterlever2_2838_instances;
-    update_active_0_list[333] = &enemywallstingerback_3009_instances;
-    update_active_0_list[334] = &bosslavasplashleft1_2879_instances;
-    update_active_0_list[335] = &breakablewallpiece_1621_instances;
-    update_active_0_list[336] = &furniturefloor5_544_instances;
-    update_active_0_list[337] = &generaledge03_3896_instances;
-    update_active_0_list[338] = &minibossufo2_1764_instances;
-    update_active_0_list[339] = &levelairship1_2059_instances;
-    update_active_0_list[340] = &fadeedge_57_instances;
-    update_active_0_list[341] = &bossgunshippilot_2535_instances;
-    update_active_0_list[342] = &brevonslash1_3747_instances;
-    update_active_0_list[343] = &lockeddoorback_2605_instances;
-    update_active_0_list[344] = &lightstonetop2_1574_instances;
-    update_active_0_list[345] = &cameralimitbossbottom_420_instances;
-    update_active_0_list[346] = &serpentinechestplate_4189_instances;
-    update_active_0_list[347] = &bossmmillafoot_3679_instances;
-    update_active_0_list[348] = &hazardfloortrap_2748_instances;
-    update_active_0_list[349] = &axelplatformmaker1_746_instances;
-    update_active_0_list[350] = &jeepbase_3991_instances;
-    update_active_0_list[351] = &pushableblock1_531_instances;
-    update_active_0_list[352] = &playerassistcopilot2_3952_instances;
-    update_active_0_list[353] = &themagister_2115_instances;
-    update_active_0_list[354] = &enemycoilpiece1_1751_instances;
-    update_active_0_list[355] = &start_113_instances;
-    update_active_0_list[356] = &gimmicksnowspire_3209_instances;
-    update_active_0_list[357] = &brevonmechaxle_2550_instances;
-    update_active_0_list[358] = &effectspeedline_2024_instances;
-    update_active_0_list[359] = &bosshovercoppropellor2_2335_instances;
-    update_active_0_list[360] = &bosstunnel2_1077_instances;
-    update_active_0_list[361] = &objectdiscoball_1955_instances;
-    update_active_0_list[362] = &thcrowd_3181_instances;
-    update_active_0_list[363] = &magmaflow_2661_instances;
-    update_active_0_list[364] = &monitorrings_407_instances;
-    update_active_0_list[365] = &tbpipeloop2_2804_instances;
-    update_active_0_list[366] = &bosssyntaxsquidshoulderleft_2865_instances;
-    update_active_0_list[367] = &food3_4132_instances;
-    update_active_0_list[368] = &basketballhoop2_3850_instances;
-    update_active_0_list[369] = &generaledge05_3898_instances;
-    update_active_0_list[370] = &enemymallet_3939_instances;
-    update_active_0_list[371] = &levelferriswheel2_1766_instances;
-    update_active_0_list[372] = &generalanglechanger285_3901_instances;
-    update_active_0_list[373] = &bgarrowsign_3306_instances;
-    update_active_0_list[374] = &fronttree_937_instances;
-    update_active_0_list[375] = &gimmickbgbar_3265_instances;
-    update_active_0_list[376] = &shockwave_56_instances;
-    update_active_0_list[377] = &characterslot_133_instances;
-    update_active_0_list[378] = &recordcolon_243_instances;
-    update_active_0_list[379] = &objectswitchblock1_3339_instances;
-    update_active_0_list[380] = &cameralimitbossright_422_instances;
-    update_active_0_list[381] = &kingdomstone_1587_instances;
-    update_active_0_list[382] = &bossrobosquidrightarm_2750_instances;
-    update_active_0_list[383] = &levelcardbonus_463_instances;
-    update_active_0_list[384] = &metaldoorback_2604_instances;
-    update_active_0_list[385] = &cavesoilcraterfront2_1411_instances;
-    update_active_0_list[386] = &customtile10_3808_instances;
-    update_active_0_list[387] = &objectstonedoor4_2995_instances;
-    update_active_0_list[388] = &goldplatform3_1737_instances;
-    update_active_0_list[389] = &levelcrushdeath_1607_instances;
-    update_active_0_list[390] = &levellayer1loop03_808_instances;
-    update_active_0_list[391] = &levelcrankferriscollisionstopper_3321_instances;
-    update_active_0_list[392] = &effectspeedback_2026_instances;
-    update_active_0_list[393] = &enemydustermouth_1957_instances;
-    update_active_0_list[394] = &startlocationmaker_3830_instances;
-    update_active_0_list[395] = &copy_112_instances;
-    update_active_0_list[396] = &liftoffjet1_3354_instances;
-    update_active_0_list[397] = &lockedlabdoorbarrier_3541_instances;
-    update_active_0_list[398] = &brevonsuittorso_3775_instances;
-    update_active_0_list[399] = &active3_134_instances;
-    update_active_0_list[400] = &tbpipeloop7_2806_instances;
-    update_active_0_list[401] = &bossroboshrimptail_2660_instances;
-    update_active_0_list[402] = &enemylavasquid_2721_instances;
-    update_active_0_list[403] = &enemyfirespitterbase_1280_instances;
-    update_active_0_list[404] = &food4_4134_instances;
-    update_active_0_list[405] = &npcstofficer_3941_instances;
-    update_active_0_list[406] = &wallstingerlimittop_3010_instances;
-    update_active_0_list[407] = &brevoncrosshair5_3795_instances;
-    update_active_0_list[408] = &bosssyntaxsquidshoulderright_2864_instances;
-    update_active_0_list[409] = &bossholodragonscale_3051_instances;
-    update_active_0_list[410] = &enemytrafficle2_1758_instances;
-    update_active_0_list[411] = &magisterletter_4015_instances;
-    update_active_0_list[412] = &recordlabel_210_instances;
-    update_active_0_list[413] = &hazardlightningradial2_2247_instances;
-    update_active_0_list[414] = &gimmickteleswitchcrystal1_3341_instances;
-    update_active_0_list[415] = &npchostagetorque_2520_instances;
-    update_active_0_list[416] = &bossclawpiece4_1278_instances;
-    update_active_0_list[417] = &levelhovercraftlight_2451_instances;
-    update_active_0_list[418] = &lockeddoorterminal_2606_instances;
-    update_active_0_list[419] = &gimmickcrankplatformarm1_2777_instances;
-    update_active_0_list[420] = &airlockbase_3455_instances;
-    update_active_0_list[421] = &bossmserpfrontshoulder_3583_instances;
-    update_active_0_list[422] = &bossanimationdata_1593_instances;
-    update_active_0_list[423] = &objecttaostone_532_instances;
-    update_active_0_list[424] = &enemydnacannonbase_2262_instances;
-    update_active_0_list[425] = &goldplatform2_1736_instances;
-    update_active_0_list[426] = &playerdragonhead_3984_instances;
-    update_active_0_list[427] = &filetext_114_instances;
-    update_active_0_list[428] = &enemyplantturretus_2365_instances;
-    update_active_0_list[429] = &bgsolarpanel_3210_instances;
-    update_active_0_list[430] = &gimmickantigravspawner_3320_instances;
-    update_active_0_list[431] = &objectdiscoball2_1956_instances;
-    update_active_0_list[432] = &levelcrankferris_3319_instances;
-    update_active_0_list[433] = &levelscrollingplatform1_2662_instances;
-    update_active_0_list[434] = &brevonsuitaura_3785_instances;
-    update_active_0_list[435] = &bossclawtalons_1392_instances;
-    update_active_0_list[436] = &playersensorright_392_instances;
-    update_active_0_list[437] = &brevonmechbackground_2513_instances;
-    update_active_0_list[438] = &bosssyntaxsquidhead_2866_instances;
-    update_active_0_list[439] = &enemygatlinggunbarrel_3651_instances;
-    update_active_0_list[440] = &hazardlavafall_2720_instances;
-    update_active_0_list[441] = &bossholodragonscale3_3053_instances;
-    update_active_0_list[442] = &objectdigspot_734_instances;
-    update_active_0_list[443] = &levelshipname3_2103_instances;
-    update_active_0_list[444] = &ramp1_1869_instances;
-    update_active_0_list[445] = &minibossufohatch2_1723_instances;
-    update_active_0_list[446] = &gimmickbgbarmask_3266_instances;
-    update_active_0_list[447] = &bosscrystalbashersegment_3182_instances;
-    update_active_0_list[448] = &airlock1_3453_instances;
-    update_active_0_list[449] = &gimmickchainwallmaskup_2307_instances;
-    update_active_0_list[450] = &minibosstreddleft2_1049_instances;
-    update_active_0_list[451] = &scrollingfloor_3439_instances;
-    update_active_0_list[452] = &objectswitchblock2_3340_instances;
-    update_active_0_list[453] = &ksprojectile1_1525_instances;
-    update_active_0_list[454] = &gimmickcrankplatformbase1_2776_instances;
-    update_active_0_list[455] = &objectcatface_534_instances;
-    update_active_0_list[456] = &breakableshuigangpillar_4104_instances;
-    update_active_0_list[457] = &thrusterflame_3886_instances;
-    update_active_0_list[458] = &signyield_1738_instances;
-    update_active_0_list[459] = &objectchair_522_instances;
-    update_active_0_list[460] = &levelscrollingchaindown_2289_instances;
-    update_active_0_list[461] = &levellayer115_348_instances;
-    update_active_0_list[462] = &gimmickmagnetlauncher_3322_instances;
-    update_active_0_list[463] = &gimmickcannonbullet_2050_instances;
-    update_active_0_list[464] = &levelcardready_3859_instances;
-    update_active_0_list[465] = &jcslidingplatformmask_2363_instances;
-    update_active_0_list[466] = &pushableblock3_1394_instances;
-    update_active_0_list[467] = &playersensortop_394_instances;
-    update_active_0_list[468] = &gimmickspeedboosterfront_3653_instances;
-    update_active_0_list[469] = &minibosstrapdoor_2722_instances;
-    update_active_0_list[470] = &yellowspringright_435_instances;
-    update_active_0_list[471] = &enemytankbotdebris_2763_instances;
-    update_active_0_list[472] = &playerholodragonlaser_4160_instances;
-    update_active_0_list[473] = &enemyhoppermissile_3942_instances;
-    update_active_0_list[474] = &furniturephone_541_instances;
-    update_active_0_list[475] = &levelcardselect_3857_instances;
-    update_active_0_list[476] = &bossholodragonscale2_3052_instances;
-    update_active_0_list[477] = &enemyterreonleftleg_2983_instances;
-    update_active_0_list[478] = &minibossbonegolempiece5_1579_instances;
-    update_active_0_list[479] = &customtile1_3799_instances;
-    update_active_0_list[480] = &effectrocketpuncherwarning_3163_instances;
-    update_active_0_list[481] = &gimmickpolepodstopper_2014_instances;
-    update_active_0_list[482] = &gimmicksbbarmask_2309_instances;
-    update_active_0_list[483] = &gimmickteleswitchcrystal2_3342_instances;
-    update_active_0_list[484] = &airlock3_3452_instances;
-    update_active_0_list[485] = &minibosstreddleft5_1048_instances;
-    update_active_0_list[486] = &gimmickhangingswitch_1256_instances;
-    update_active_0_list[487] = &levellayer1loop02_1235_instances;
-    update_active_0_list[488] = &hazardlavafallwarning_2709_instances;
-    update_active_0_list[489] = &enemygatlinggun2_3652_instances;
-    update_active_0_list[490] = &npcdinnerlilac_4106_instances;
-    update_active_0_list[491] = &mrstumpy_3913_instances;
-    update_active_0_list[492] = &bossgroundcut1_1594_instances;
-    update_active_0_list[493] = &gimmickdragontunnelmask2_1781_instances;
-    update_active_0_list[494] = &largesign1_1635_instances;
-    update_active_0_list[495] = &comet2_3987_instances;
-    update_active_0_list[496] = &levelscrollingchainup_2288_instances;
-    update_active_0_list[497] = &playerassistcopilot_2219_instances;
-    update_active_0_list[498] = &ship2_1985_instances;
-    update_active_0_list[499] = &yellowspringdown_437_instances;
-    update_active_0_list[500] = &handshadow_291_instances;
-    update_active_0_list[501] = &tubebubblespawner_2765_instances;
-    update_active_0_list[502] = &tentlight_617_instances;
-    update_active_0_list[503] = &gatewayfront_1511_instances;
-    update_active_0_list[504] = &bossholodragonscale4_3054_instances;
-    update_active_0_list[505] = &underwaterbgturbine_2839_instances;
-    update_active_0_list[506] = &minibossbonegolemneck2_1581_instances;
-    update_active_0_list[507] = &objectbasketball_3856_instances;
-    update_active_0_list[508] = &levelbackgroundplane2_865_instances;
-    update_active_0_list[509] = &generaledge02_3895_instances;
-    update_active_0_list[510] = &minibossufodebris_1870_instances;
-    update_active_0_list[511] = &pigeon_1724_instances;
-    update_active_0_list[512] = &enemymeteorroller_2421_instances;
-    update_active_0_list[513] = &whitefade_17_instances;
-    update_active_0_list[514] = &airlock4_3454_instances;
-    update_active_0_list[515] = &gimmicksbbar_2308_instances;
-    update_active_0_list[516] = &minibosstreddleft3_1050_instances;
-    update_active_0_list[517] = &levellayer001_1237_instances;
-    update_active_0_list[518] = &buildingwindow2_4043_instances;
-    update_active_0_list[519] = &gimmckgiantpresserhitbox_2854_instances;
-    update_active_0_list[520] = &axelplatformmaker2_747_instances;
-    update_active_0_list[521] = &collapsingsegment1_3912_instances;
-    update_active_0_list[522] = &brevondistant2_3989_instances;
-    update_active_0_list[523] = &gimmickcrusherchain_2290_instances;
-    update_active_0_list[524] = &gimmickswingbase_766_instances;
-    update_active_0_list[525] = &gimmickdragontunnelmask1_1780_instances;
-    update_active_0_list[526] = &gimmickfanside_2221_instances;
-    update_active_0_list[527] = &levelparalaxwatersurface_7_instances;
-    update_active_0_list[528] = &mainoption4_73_instances;
-    update_active_0_list[529] = &hazardbeamcannonhorizontal_3425_instances;
-    update_active_0_list[530] = &bossgate_1878_instances;
-    update_active_0_list[531] = &enemyplantturretusstalk_2364_instances;
-    update_active_0_list[532] = &shipbullet_1984_instances;
-    update_active_0_list[533] = &brevonmechanimations_2551_instances;
-    update_active_0_list[534] = &waterfallloggenerator_1037_instances;
-    update_active_0_list[535] = &bossgrapplerarmright_2313_instances;
-    update_active_0_list[536] = &discardpile_293_instances;
-    update_active_0_list[537] = &bosssyntaxvalues_3458_instances;
-    update_active_0_list[538] = &bossmmillaarmback_3672_instances;
-    update_active_0_list[539] = &playershieldgiver_3499_instances;
-    update_active_0_list[540] = &gimmickfireballturret1_1180_instances;
-    update_active_0_list[541] = &npcpanguleftarm_3075_instances;
-    update_active_0_list[542] = &flashbackbg_3654_instances;
-    update_active_0_list[543] = &yellowspringleft_436_instances;
-    update_active_0_list[544] = &customtile27_3825_instances;
-    update_active_0_list[545] = &gimmickconveyorbeltleft2_2825_instances;
-    update_active_0_list[546] = &torqueshell_616_instances;
-    update_active_0_list[547] = &generalanglechanger165_3899_instances;
-    update_active_0_list[548] = &minibossbonegolemneck1_1580_instances;
-    update_active_0_list[549] = &gimmickswingplatform_768_instances;
-    update_active_0_list[550] = &levelferriswheel3_1767_instances;
-    update_active_0_list[551] = &levelsbmovingblock1_2310_instances;
-    update_active_0_list[552] = &beam_16_instances;
-    update_active_0_list[553] = &levellayer116_349_instances;
-    update_active_0_list[554] = &active_3368_instances;
-    update_active_0_list[555] = &npctransformbubble_3555_instances;
-    update_active_0_list[556] = &backgroundwall2_1297_instances;
-    update_active_0_list[557] = &switchwallplate_814_instances;
-    update_active_0_list[558] = &breakablefdhangarwall_3387_instances;
-    update_active_0_list[559] = &bossrobosquidglass_2751_instances;
-    update_active_0_list[560] = &monitorkeystone_562_instances;
-    update_active_0_list[561] = &spacebrevonmech_4148_instances;
-    update_active_0_list[562] = &waterjetback_749_instances;
-    update_active_0_list[563] = &collapsingsegment2_3914_instances;
-    update_active_0_list[564] = &brevonsuitbackknee_3768_instances;
-    update_active_0_list[565] = &largesign2_1636_instances;
-    update_active_0_list[566] = &comet_3988_instances;
-    update_active_0_list[567] = &acidfloorglow_4140_instances;
-    update_active_0_list[568] = &gimmickfan_2220_instances;
-    update_active_0_list[569] = &strobelight_1840_instances;
-    update_active_0_list[570] = &bosspantherwheel_2027_instances;
-    update_active_0_list[571] = &mainoption3_72_instances;
-    update_active_0_list[572] = &fadein_149_instances;
-    update_active_0_list[573] = &fdlasercannonleftlight_3424_instances;
-    update_active_0_list[574] = &liftoffjet2_3355_instances;
-    update_active_0_list[575] = &redspringupright_438_instances;
-    update_active_0_list[576] = &bossmmillapawfront_3681_instances;
-    update_active_0_list[577] = &tbpipeloop3_2807_instances;
-    update_active_0_list[578] = &furniturewall3_520_instances;
-    update_active_0_list[579] = &customtile26_3824_instances;
-    update_active_0_list[580] = &food8_4135_instances;
-    update_active_0_list[581] = &gimmickbowarrowplatform_2970_instances;
-    update_active_0_list[582] = &gimmickconveyorbeltleft_2824_instances;
-    update_active_0_list[583] = &levelfanblade_2133_instances;
-    update_active_0_list[584] = &wallstingerlimitbottom_3011_instances;
-    update_active_0_list[585] = &enemycoilpiece2_1753_instances;
-    update_active_0_list[586] = &gimmickseedspawner_2422_instances;
-    update_active_0_list[587] = &brevonartifact_3975_instances;
-    update_active_0_list[588] = &gimmickswingchain_767_instances;
-    update_active_0_list[589] = &arrowlight_1896_instances;
-    update_active_0_list[590] = &gimmickhangingidleballoon_1973_instances;
-    update_active_0_list[591] = &gimmickteetertotter_1827_instances;
-    update_active_0_list[592] = &sweep_205_instances;
-    update_active_0_list[593] = &levellayer02_1238_instances;
-    update_active_0_list[594] = &spacedreadnought_4149_instances;
-    update_active_0_list[595] = &breakablerelicwalldebris_1279_instances;
-    update_active_0_list[596] = &monitorcrate_409_instances;
-    update_active_0_list[597] = &enemylavasquidlaser_2676_instances;
-    update_active_0_list[598] = &levelscrollingplatformmask1_2607_instances;
-    update_active_0_list[599] = &brevonsuitbackfoot_3769_instances;
-    update_active_0_list[600] = &backgroundwall_1296_instances;
-    update_active_0_list[601] = &liftoffjet_4150_instances;
-    update_active_0_list[602] = &bosslavasplashright1_2880_instances;
-    update_active_0_list[603] = &pllayer11_2957_instances;
-    update_active_0_list[604] = &waterjet_748_instances;
-    update_active_0_list[605] = &fishstatuefront_809_instances;
-    update_active_0_list[606] = &brevonsuitbackleg_3767_instances;
-    update_active_0_list[607] = &playerassistdefense_2029_instances;
-    update_active_0_list[608] = &mainoption5_74_instances;
-    update_active_0_list[609] = &objecttransporternode180_3426_instances;
-    update_active_0_list[610] = &bossshadebeast_3357_instances;
-    update_active_0_list[611] = &gimmicksnakedrill_3211_instances;
-    update_active_0_list[612] = &bossgunshiphitbox_2536_instances;
-    update_active_0_list[613] = &treefront_1038_instances;
-    update_active_0_list[614] = &active6_294_instances;
-    update_active_0_list[615] = &fdspiralsparktowerlight_3423_instances;
-    update_active_0_list[616] = &labdoorback_3500_instances;
-    update_active_0_list[617] = &levelscrollingplatform2_2663_instances;
-    update_active_0_list[618] = &npcmerc_1283_instances;
-    update_active_0_list[619] = &gimmickconveyorbeltleft3_2826_instances;
-    update_active_0_list[620] = &bosssyntaxsquidarmleft_2867_instances;
-    update_active_0_list[621] = &generalanglechanger255_3900_instances;
-    update_active_0_list[622] = &bosscrystalbasherbase_3193_instances;
-    update_active_0_list[623] = &enemycoilpiece3_1752_instances;
-    update_active_0_list[624] = &floatinglantern_1829_instances;
-    update_active_0_list[625] = &particle_61_instances;
-    update_active_0_list[626] = &gimmickdownhillplatformwheel_3413_instances;
-    update_active_0_list[627] = &bosshovercopsiren1_2336_instances;
-    update_active_0_list[628] = &gimmickairballoon_1972_instances;
-    update_active_0_list[629] = &bossgunshipmissilerackleft_2523_instances;
-    update_active_0_list[630] = &recordback_204_instances;
-    update_active_0_list[631] = &mapicon_265_instances;
-    update_active_0_list[632] = &char5_135_instances;
-    update_active_0_list[633] = &monitorinvincibility_408_instances;
-    update_active_0_list[634] = &computerterminal3_3667_instances;
-    update_active_0_list[635] = &bossholodragonhitspot1_3069_instances;
-    update_active_0_list[636] = &aquatreeoverlay_750_instances;
-    update_active_0_list[637] = &furniturewall_535_instances;
-    update_active_0_list[638] = &npcdail_4017_instances;
-    update_active_0_list[639] = &objectpinwheel_2956_instances;
-    update_active_0_list[640] = &flag_1739_instances;
-    update_active_0_list[641] = &brevonmechbackwing_2538_instances;
-    update_active_0_list[642] = &bgstar_4_instances;
-    update_active_0_list[643] = &bossdailspawnpoint_3356_instances;
-    update_active_0_list[644] = &bosstbplatform2_2874_instances;
-    update_active_0_list[645] = &bossmmillaearfront_3682_instances;
-    update_active_0_list[646] = &caravanengine_1395_instances;
-    update_active_0_list[647] = &furniturefloor6_550_instances;
-    update_active_0_list[648] = &enemycoilpiece4_1754_instances;
-    update_active_0_list[649] = &bosscancerforcehandtop_4164_instances;
-    update_active_0_list[650] = &levelbackgroundplane_864_instances;
-    update_active_0_list[651] = &halfcorkscrewleft_941_instances;
-    update_active_0_list[652] = &bosscrystalbasherface_3192_instances;
-    update_active_0_list[653] = &bossmeteor_2338_instances;
-    update_active_0_list[654] = &carouselplatform_2015_instances;
-    update_active_0_list[655] = &active2_247_instances;
-    update_active_0_list[656] = &objecttransporterstart_3412_instances;
-    update_active_0_list[657] = &pressuredoor3_3473_instances;
-    update_active_0_list[658] = &monitor1up_410_instances;
-    update_active_0_list[659] = &bosssyntaxspiderlegback_2738_instances;
-    update_active_0_list[660] = &enemyplantturretushat_2366_instances;
-    update_active_0_list[661] = &customtile14_3812_instances;
-    update_active_0_list[662] = &npcdinnerlilac2_4107_instances;
-    update_active_0_list[663] = &pllayer01_2958_instances;
-    update_active_0_list[664] = &bosskujackerleg2_2105_instances;
-    update_active_0_list[665] = &gimmickhanginglongsensor2_1741_instances;
-    update_active_0_list[666] = &minibosschompertail_810_instances;
-    update_active_0_list[667] = &bossgroundcut2_1595_instances;
-    update_active_0_list[668] = &levellayer0loop04_997_instances;
-    update_active_0_list[669] = &schmupfloor_4016_instances;
-    update_active_0_list[670] = &brevonmechcharge_3325_instances;
-    update_active_0_list[671] = &playerassistprojectile_2030_instances;
-    update_active_0_list[672] = &layer0loop4_1945_instances;
-    update_active_0_list[673] = &scrolldot_6_instances;
-    update_active_0_list[674] = &filesaveslotcopy_116_instances;
-    update_active_0_list[675] = &buildingwindow_4042_instances;
-    update_active_0_list[676] = &bossshadebeastcrown_3358_instances;
-    update_active_0_list[677] = &moon_47_instances;
-    update_active_0_list[678] = &gimmickelevator_1397_instances;
-    update_active_0_list[679] = &minibossgolem2_1251_instances;
-    update_active_0_list[680] = &enemymetalpup_3149_instances;
-    update_active_0_list[681] = &brevondummycape_3758_instances;
-    update_active_0_list[682] = &bosssyntaxsquidarmright_2868_instances;
-    update_active_0_list[683] = &basementlight_1269_instances;
-    update_active_0_list[684] = &bossholodragoneye_3055_instances;
-    update_active_0_list[685] = &breakableaquabrickpiece_651_instances;
-    update_active_0_list[686] = &particle2_62_instances;
-    update_active_0_list[687] = &dragontunnelhide2_1871_instances;
-    update_active_0_list[688] = &objecttransporterwave_3414_instances;
-    update_active_0_list[689] = &bosssparkyrightarm_3329_instances;
-    update_active_0_list[690] = &bossgunshipmissilerackright_2524_instances;
-    update_active_0_list[691] = &header_266_instances;
-    update_active_0_list[692] = &minibosstreddleft1_1051_instances;
-    update_active_0_list[693] = &guipause_453_instances;
-    update_active_0_list[694] = &bossgunshiplight_2530_instances;
-    update_active_0_list[695] = &gongshield_633_instances;
-    update_active_0_list[696] = &customtile16_3814_instances;
-    update_active_0_list[697] = &computerterminal2_3668_instances;
-    update_active_0_list[698] = &npcdinnermilla_4109_instances;
-    update_active_0_list[699] = &enemyspiderbeamer_3729_instances;
-    update_active_0_list[700] = &bossholodragonhitspot2_3070_instances;
-    update_active_0_list[701] = &tbbackwindow_3966_instances;
-    update_active_0_list[702] = &bosssatellitethrusters_2250_instances;
-    update_active_0_list[703] = &bosskujackertail_2104_instances;
-    update_active_0_list[704] = &npcdinnercarol2_4108_instances;
-    update_active_0_list[705] = &gimmickchainwallup_2291_instances;
-    update_active_0_list[706] = &levellayer016_996_instances;
-    update_active_0_list[707] = &breakabledebris1_1066_instances;
-    update_active_0_list[708] = &discolight_1944_instances;
-    update_active_0_list[709] = &objectbike_322_instances;
-    update_active_0_list[710] = &bossmorpherpelvis_3459_instances;
-    update_active_0_list[711] = &active_1396_instances;
-    update_active_0_list[712] = &playersensorbottom_396_instances;
-    update_active_0_list[713] = &bosscancerforcehandbottom_4165_instances;
-    update_active_0_list[714] = &bosssyntaxsquidclawright_2870_instances;
-    update_active_0_list[715] = &hazardgiantswordmask_3041_instances;
-    update_active_0_list[716] = &brevonimage_576_instances;
-    update_active_0_list[717] = &brevondistant_4005_instances;
-    update_active_0_list[718] = &layer0loop3_1857_instances;
-    update_active_0_list[719] = &halfcorkscrewright_942_instances;
-    update_active_0_list[720] = &gimmicklanternbridge1_1727_instances;
-    update_active_0_list[721] = &gimmickrollingarch2_1726_instances;
-    update_active_0_list[722] = &thflame_3124_instances;
-    update_active_0_list[723] = &bossgunshipbladeright_2526_instances;
-    update_active_0_list[724] = &playericedeath_2441_instances;
-    update_active_0_list[725] = &minibosspushbeamcannon_3474_instances;
-    update_active_0_list[726] = &bosssparkyleftarm_3328_instances;
-    update_active_0_list[727] = &scrollingfloor2_3440_instances;
-    update_active_0_list[728] = &torquerocket_632_instances;
-    update_active_0_list[729] = &bossmmillaearback_3674_instances;
-    update_active_0_list[730] = &monitorbomb_563_instances;
-    update_active_0_list[731] = &bosskujackerleg1_2106_instances;
-    update_active_0_list[732] = &enemyterreonrightleg_2984_instances;
-    update_active_0_list[733] = &layer0loop_1742_instances;
-    update_active_0_list[734] = &hazardspinmine_3326_instances;
-    update_active_0_list[735] = &layer0loop5_1946_instances;
-    update_active_0_list[736] = &bossmorpherwheel3_3461_instances;
-    update_active_0_list[737] = &gimmickelevator2_1398_instances;
-    update_active_0_list[738] = &playersensorslopes_398_instances;
-    update_active_0_list[739] = &fdlooplayer02_3641_instances;
-    update_active_0_list[740] = &bosssyntaxhook_2726_instances;
-    update_active_0_list[741] = &redspringupleft_439_instances;
-    update_active_0_list[742] = &furniturefloor4_540_instances;
-    update_active_0_list[743] = &customtile20_3818_instances;
-    update_active_0_list[744] = &gimmickbreakoutwallleft_3040_instances;
-    update_active_0_list[745] = &breakableplrockpiece_2971_instances;
-    update_active_0_list[746] = &minibossbonegolemneck4_1583_instances;
-    update_active_0_list[747] = &brevonproxymine_3749_instances;
-    update_active_0_list[748] = &enemydnalaser_2236_instances;
-    update_active_0_list[749] = &ramp2_1856_instances;
-    update_active_0_list[750] = &enemysharktorpedo_2423_instances;
-    update_active_0_list[751] = &npcdinnercarol_4112_instances;
-    update_active_0_list[752] = &bgloop1_3330_instances;
-    update_active_0_list[753] = &generaledge01_3894_instances;
-    update_active_0_list[754] = &bosshovercophook2_2440_instances;
-    update_active_0_list[755] = &layerchangeswitch2_1239_instances;
-    update_active_0_list[756] = &npcgong_634_instances;
-    update_active_0_list[757] = &bossmserpleftarm_3584_instances;
-    update_active_0_list[758] = &effectterreonwarning_2986_instances;
-    update_active_0_list[759] = &gimmickchainwalldown_2292_instances;
-    update_active_0_list[760] = &gachaponwheel_1843_instances;
-    update_active_0_list[761] = &fdrotatingbarrier_3573_instances;
-    update_active_0_list[762] = &switchcolumnfront1_1169_instances;
-    update_active_0_list[763] = &minibosstreddright2_1039_instances;
-    update_active_0_list[764] = &bossmorpherwheel4_3460_instances;
-    update_active_0_list[765] = &bossrobosquidjet_2753_instances;
-    update_active_0_list[766] = &bosscancerforceclawtop1_4166_instances;
-    update_active_0_list[767] = &furniturefloor10_552_instances;
-    update_active_0_list[768] = &breakablerelicwall_1384_instances;
-    update_active_0_list[769] = &lightstonebase_1569_instances;
-    update_active_0_list[770] = &soldierwagon_4006_instances;
-    update_active_0_list[771] = &levelcardready2_3860_instances;
-    update_active_0_list[772] = &enemybladeorbiter_3153_instances;
-    update_active_0_list[773] = &gachapondoor_1858_instances;
-    update_active_0_list[774] = &cameralimitbosstop_423_instances;
-    update_active_0_list[775] = &inputsp1_21_instances;
-    update_active_0_list[776] = &gimmickbubblespringspawner_2442_instances;
-    update_active_0_list[777] = &switchtrapdoor_1054_instances;
-    update_active_0_list[778] = &tbpipeloop6_2809_instances;
-    update_active_0_list[779] = &brevoncrosshair_3789_instances;
-    update_active_0_list[780] = &npcdisgruntledservant_4137_instances;
-    update_active_0_list[781] = &brevonsuitbackarm_3766_instances;
-    update_active_0_list[782] = &npcsyntaxleftarm_2517_instances;
-    update_active_0_list[783] = &objectwhispmaker_751_instances;
-    update_active_0_list[784] = &tbtorturechamberglass_3977_instances;
-    update_active_0_list[785] = &levelferriswheel4_1768_instances;
-    update_active_0_list[786] = &sensitivity_77_instances;
-    update_active_0_list[787] = &spiraltunnelfront_955_instances;
-    update_active_0_list[788] = &objectlowspring_3429_instances;
-    update_active_0_list[789] = &carousel_1988_instances;
-    update_active_0_list[790] = &brevonmechfrontleg_2539_instances;
-    update_active_0_list[791] = &hazardtorpedolauncher_2496_instances;
-    update_active_0_list[792] = &npcsyntaxeye_2609_instances;
-    update_active_0_list[793] = &effecttubeshade_3503_instances;
-    update_active_0_list[794] = &gimmickwaterturbinebubble_2829_instances;
-    update_active_0_list[795] = &objecttententrance_551_instances;
-    update_active_0_list[796] = &enemyterreondebris_2972_instances;
-    update_active_0_list[797] = &enemycoil_1755_instances;
-    update_active_0_list[798] = &enemybladeorbiterright_3152_instances;
-    update_active_0_list[799] = &obj1up_337_instances;
-    update_active_0_list[800] = &mahjong_207_instances;
-    update_active_0_list[801] = &levelscrollingplatformstart_2665_instances;
-    update_active_0_list[802] = &objecttent_480_instances;
-    update_active_0_list[803] = &tbpipeloop4_2808_instances;
-    update_active_0_list[804] = &dialogbox_566_instances;
-    update_active_0_list[805] = &food2_4136_instances;
-    update_active_0_list[806] = &brevonsuitfrontleg_3772_instances;
-    update_active_0_list[807] = &dragontunnelhide3_1770_instances;
-    update_active_0_list[808] = &minibossbulldozerdebris_1624_instances;
-    update_active_0_list[809] = &pllayer02_2959_instances;
-    update_active_0_list[810] = &redspringdown_443_instances;
-    update_active_0_list[811] = &spiraltunnelbottom_957_instances;
-    update_active_0_list[812] = &brevonmechfrontleg2_2541_instances;
-    update_active_0_list[813] = &okay_76_instances;
-    update_active_0_list[814] = &char3_137_instances;
-    update_active_0_list[815] = &objectbiglift_3574_instances;
-    update_active_0_list[816] = &objecttransporternode90_3428_instances;
-    update_active_0_list[817] = &customtile11_3809_instances;
-    update_active_0_list[818] = &gimmickrollingplatform2_1170_instances;
-    update_active_0_list[819] = &obj500pts_426_instances;
-    update_active_0_list[820] = &bossmmillatailend_3685_instances;
-    update_active_0_list[821] = &bosssyntaxgrappleline_2754_instances;
-    update_active_0_list[822] = &levelscrollingplatformmask2_2608_instances;
-    update_active_0_list[823] = &gimmickbowstring_2974_instances;
-    update_active_0_list[824] = &enemytrafficle1_1757_instances;
-    update_active_0_list[825] = &bosscancerforceclawtop2_4168_instances;
-    update_active_0_list[826] = &npcmayor_3950_instances;
-    update_active_0_list[827] = &guigoalmessage_3195_instances;
-    update_active_0_list[828] = &enemydnacannon_2264_instances;
-    update_active_0_list[829] = &enemyspawntube_2195_instances;
-    update_active_0_list[830] = &star_63_instances;
-    update_active_0_list[831] = &objecttransporternode0_3415_instances;
-    update_active_0_list[832] = &playergimmickactions_413_instances;
-    update_active_0_list[833] = &enemysaucerleg4_2810_instances;
-    update_active_0_list[834] = &levelscrollingplatformend_2664_instances;
-    update_active_0_list[835] = &bosssyntaxspiderarm_2741_instances;
-    update_active_0_list[836] = &levelelectriccrushermask_3501_instances;
-    update_active_0_list[837] = &levellayer117_1487_instances;
-    update_active_0_list[838] = &gimmickspinballchain_3030_instances;
-    update_active_0_list[839] = &customtile17_3815_instances;
-    update_active_0_list[840] = &bossholodragonhitspot3_3071_instances;
-    update_active_0_list[841] = &torturelightning_3978_instances;
-    update_active_0_list[842] = &floorlight_3883_instances;
-    update_active_0_list[843] = &okay2_78_instances;
-    update_active_0_list[844] = &spiraltunneltop_956_instances;
-    update_active_0_list[845] = &borderbottom_249_instances;
-    update_active_0_list[846] = &enemyelitespawnerspawner_3430_instances;
-    update_active_0_list[847] = &filesaveslotcharactercopy_119_instances;
-    update_active_0_list[848] = &enemyelitespawner_3345_instances;
-    update_active_0_list[849] = &brevonmechabdomen_2540_instances;
-    update_active_0_list[850] = &char4_136_instances;
-    update_active_0_list[851] = &brevonknifearm_3684_instances;
-    update_active_0_list[852] = &bgfireplace2_4008_instances;
-    update_active_0_list[853] = &effectbrevonsuitwarning_3745_instances;
-    update_active_0_list[854] = &bosssyntaxsquidclawleft_2871_instances;
-    update_active_0_list[855] = &furniturewall2_536_instances;
-    update_active_0_list[856] = &pushableblock2_1012_instances;
-    update_active_0_list[857] = &stars_49_instances;
-    update_active_0_list[858] = &turningspring_1960_instances;
-    update_active_0_list[859] = &obj200pts_338_instances;
-    update_active_0_list[860] = &arrow1_269_instances;
-    update_active_0_list[861] = &bossmmillabody_3676_instances;
-    update_active_0_list[862] = &customtile3_3801_instances;
-    update_active_0_list[863] = &bossmmillafootback_3671_instances;
-    update_active_0_list[864] = &bosssyntaxspiderbody_2740_instances;
-    update_active_0_list[865] = &bossholodragonneck_3057_instances;
-    update_active_0_list[866] = &npcmillabody_3686_instances;
-    update_active_0_list[867] = &minibossufobeam2_2253_instances;
-    update_active_0_list[868] = &bosskujackerbase_2107_instances;
-    update_active_0_list[869] = &minibosssamuwheel_1873_instances;
-    update_active_0_list[870] = &spiraltunnelmask_958_instances;
-    update_active_0_list[871] = &layer0loop2_1743_instances;
-    update_active_0_list[872] = &filelabel2_105_instances;
-    update_active_0_list[873] = &brevonmechfrontknee_2542_instances;
-    update_active_0_list[874] = &customtile13_3811_instances;
-    update_active_0_list[875] = &gimmickflyingseed_2327_instances;
-    update_active_0_list[876] = &char2_138_instances;
-    update_active_0_list[877] = &bordertop_248_instances;
-    update_active_0_list[878] = &monitorwoodshield_325_instances;
-    update_active_0_list[879] = &hazardshurikenturn_3156_instances;
-    update_active_0_list[880] = &objecttransporter_3344_instances;
-    update_active_0_list[881] = &enemypushuphitbox_2653_instances;
-    update_active_0_list[882] = &minibossbonegolemneck3_1582_instances;
-    update_active_0_list[883] = &playersensorplatform_399_instances;
-    update_active_0_list[884] = &furniturefloor3_538_instances;
-    update_active_0_list[885] = &levelhandcartop_1416_instances;
-    update_active_0_list[886] = &creditstorquerocket_579_instances;
-    update_active_0_list[887] = &bosslightning_2053_instances;
-    update_active_0_list[888] = &gimmickflamethrower_2196_instances;
-    update_active_0_list[889] = &gimmickhangingmovingsensor_1962_instances;
-    update_active_0_list[890] = &bosspanthervalues_2003_instances;
-    update_active_0_list[891] = &planetavalice_48_instances;
-    update_active_0_list[892] = &bgloop2_3331_instances;
-    update_active_0_list[893] = &generalwater_414_instances;
-    update_active_0_list[894] = &bossmorphernode2_3468_instances;
-    update_active_0_list[895] = &treehousedoor_525_instances;
-    update_active_0_list[896] = &customtile2_3800_instances;
-    update_active_0_list[897] = &npcfallenhero_4111_instances;
-    update_active_0_list[898] = &bossholodragonpupil_3056_instances;
-    update_active_0_list[899] = &breakableplrock_2987_instances;
-    update_active_0_list[900] = &gimmicklanternbridge3_1729_instances;
-    update_active_0_list[901] = &breakableshuigangpillarpiece_4020_instances;
-    update_active_0_list[902] = &enemybikeninjadefeated_3168_instances;
-    update_active_0_list[903] = &gate_4138_instances;
-    update_active_0_list[904] = &bosscrystalspike_3183_instances;
-    update_active_0_list[905] = &layer0block_1872_instances;
-    update_active_0_list[906] = &escalatorfront1_1949_instances;
-    update_active_0_list[907] = &card_250_instances;
-    update_active_0_list[908] = &filelabel_104_instances;
-    update_active_0_list[909] = &bossmserpleftclaw_3586_instances;
-    update_active_0_list[910] = &bosshovercopsiren2_2337_instances;
-    update_active_0_list[911] = &bossshadebeasteye_3346_instances;
-    update_active_0_list[912] = &bosslaseririswingleft_3099_instances;
-    update_active_0_list[913] = &monitorcrystals_324_instances;
-    update_active_0_list[914] = &active5_238_instances;
-    update_active_0_list[915] = &brevonsuitfrontknee_3773_instances;
-    update_active_0_list[916] = &bosscancerforceclawbottom1_4167_instances;
-    update_active_0_list[917] = &levelhideoutplatformflame_3158_instances;
-    update_active_0_list[918] = &gimmickcannonbase_2198_instances;
-    update_active_0_list[919] = &zaosnowmound_4007_instances;
-    update_active_0_list[920] = &effectschargebeam_2052_instances;
-    update_active_0_list[921] = &leveltrolleyplatform_1818_instances;
-    update_active_0_list[922] = &gachaponfront_1859_instances;
-    update_active_0_list[923] = &results_237_instances;
-    update_active_0_list[924] = &brevoncrosshair7_3791_instances;
-    update_active_0_list[925] = &levellightningbolt_2512_instances;
-    update_active_0_list[926] = &objectpot_1185_instances;
-    update_active_0_list[927] = &arrow2_270_instances;
-    update_active_0_list[928] = &redspringright_441_instances;
-    update_active_0_list[929] = &objectkeystone_311_instances;
-    update_active_0_list[930] = &alarmlight_3476_instances;
-    update_active_0_list[931] = &customtile4_3802_instances;
-    update_active_0_list[932] = &npckingaxe_4097_instances;
-    update_active_0_list[933] = &hazardlasertunnelglass1_3733_instances;
-    update_active_0_list[934] = &bossholodragonear_3058_instances;
-    update_active_0_list[935] = &bossenergypunch_3587_instances;
-    update_active_0_list[936] = &treehousedoor2_524_instances;
-    update_active_0_list[937] = &bosschompersnake_841_instances;
-    update_active_0_list[938] = &crystalcage_4022_instances;
-    update_active_0_list[939] = &switchbiglift1_3575_instances;
-    update_active_0_list[940] = &thspotlight_3169_instances;
-    update_active_0_list[941] = &bosskujackerhead2_2108_instances;
-    update_active_0_list[942] = &gimmicklanternbridge2_1728_instances;
-    update_active_0_list[943] = &objectteleblock_3202_instances;
-    update_active_0_list[944] = &bossgrapplerarmleft_2312_instances;
-    update_active_0_list[945] = &objectwastebin_1948_instances;
-    update_active_0_list[946] = &monitorearthshield_326_instances;
-    update_active_0_list[947] = &levelscrollingplatformflame1_2654_instances;
-    update_active_0_list[948] = &bossmorpherwheel1_3463_instances;
-    update_active_0_list[949] = &hazardlasertunnelglass3_3736_instances;
-    update_active_0_list[950] = &bossholodragonlaser_3045_instances;
-    update_active_0_list[951] = &torquerocket2_641_instances;
-    update_active_0_list[952] = &jeepwheel2_3993_instances;
-    update_active_0_list[953] = &largecolumn_1861_instances;
-    update_active_0_list[954] = &brevonmechbackshoulder_2514_instances;
-    update_active_0_list[955] = &jcloop1_2445_instances;
-    update_active_0_list[956] = &minibosstreddright6_1041_instances;
-    update_active_0_list[957] = &option1_297_instances;
-    update_active_0_list[958] = &bgloop3_3332_instances;
-    update_active_0_list[959] = &redspringup_440_instances;
-    update_active_0_list[960] = &bossgunshipplatform_2521_instances;
-    update_active_0_list[961] = &npcsgmerc2_4096_instances;
-    update_active_0_list[962] = &dialogbox2_567_instances;
-    update_active_0_list[963] = &bosskujackerwing1_2110_instances;
-    update_active_0_list[964] = &gimmicklanternbridge4_1730_instances;
-    update_active_0_list[965] = &minibossbonegolemhead_1584_instances;
-    update_active_0_list[966] = &bosschompersnakesegment_840_instances;
-    update_active_0_list[967] = &bossgrapplerhandright_2314_instances;
-    update_active_0_list[968] = &escalatorfront2_1950_instances;
-    update_active_0_list[969] = &npcdinnerneera_4119_instances;
-    update_active_0_list[970] = &gimmickrelicpanelpiece_1097_instances;
-    update_active_0_list[971] = &gimmickdragontunnelhead_1638_instances;
-    update_active_0_list[972] = &pressuredoor2_3447_instances;
-    update_active_0_list[973] = &character1_223_instances;
-    update_active_0_list[974] = &hazardzapbeam_3388_instances;
-    update_active_0_list[975] = &caravanwheel_1386_instances;
-    update_active_0_list[976] = &generalanglechanger75_386_instances;
-    update_active_0_list[977] = &hazardorbitbeamscan_3645_instances;
-    update_active_0_list[978] = &switchbuttonright_2714_instances;
-    update_active_0_list[979] = &path1_4194_instances;
-    update_active_0_list[980] = &levellavacascadeend_2755_instances;
-    update_active_0_list[981] = &minibossironwormbase_753_instances;
-    update_active_0_list[982] = &basketballhoop1_3849_instances;
-    update_active_0_list[983] = &bossmorpherwheel2_3462_instances;
-    update_active_0_list[984] = &gimmickdragontunnelhead2_1640_instances;
-    update_active_0_list[985] = &enemytrafficle_1717_instances;
-    update_active_0_list[986] = &lightstonetop_1571_instances;
-    update_active_0_list[987] = &jeepwheel1_3992_instances;
-    update_active_0_list[988] = &levelcrankferrismask_3301_instances;
-    update_active_0_list[989] = &hazardshurikenbase_3155_instances;
-    update_active_0_list[990] = &spaceheroship_3990_instances;
-    update_active_0_list[991] = &torquerocket3_640_instances;
-    update_active_0_list[992] = &fdconsole2_3505_instances;
-    update_active_0_list[993] = &hazardspiralspark_3375_instances;
-    update_active_0_list[994] = &digspothole_1186_instances;
-    update_active_0_list[995] = &minibosstreddright4_1040_instances;
-    update_active_0_list[996] = &redspringleft_442_instances;
-    update_active_0_list[997] = &guidifficulty_3879_instances;
-    update_active_0_list[998] = &syntaxprojection2_4098_instances;
-    update_active_0_list[999] = &furniturefloor7_553_instances;
-    update_active_0_list[1000] = &hazardlasertunnelglass2_3734_instances;
-    update_active_0_list[1001] = &acidfloor_4139_instances;
-    update_active_0_list[1002] = &breakableruinspiece2_3905_instances;
-    update_active_0_list[1003] = &gimmickhangingplswitch_2990_instances;
-    update_active_0_list[1004] = &gimmickspinballchain2_3031_instances;
-    update_active_0_list[1005] = &minibossbulldozerwheel1_1773_instances;
-    update_active_0_list[1006] = &bosschompersnakemouth_842_instances;
-    update_active_0_list[1007] = &waterjetmaker_773_instances;
-    update_active_0_list[1008] = &effectbikeninjawarning_3170_instances;
-    update_active_0_list[1009] = &bosslaseririscannon_3101_instances;
-    update_active_0_list[1010] = &recordcolon2_209_instances;
-    update_active_0_list[1011] = &type_79_instances;
-    update_active_0_list[1012] = &levelheatsky_2757_instances;
-    update_active_0_list[1013] = &brevoncrosshair6_3790_instances;
-    update_active_0_list[1014] = &gimmickdrillplatform_1503_instances;
-    update_active_0_list[1015] = &hazardorbitbeam_3644_instances;
-    update_active_0_list[1016] = &path2_4195_instances;
-    update_active_0_list[1017] = &npccarolcling_3961_instances;
-    update_active_0_list[1018] = &enemystingernest_2961_instances;
-    update_active_0_list[1019] = &switchwallplate2_1421_instances;
-    update_active_0_list[1020] = &levelhideoutplatform1_3157_instances;
-    update_active_0_list[1021] = &hazardfireup_2226_instances;
-    update_active_0_list[1022] = &largecolumn2_1862_instances;
-    update_active_0_list[1023] = &signstop_1716_instances;
-    update_active_0_list[1024] = &jcwaterstream2_2413_instances;
-    update_active_0_list[1025] = &gimmickspincuplandpoint_2267_instances;
-    update_active_0_list[1026] = &controlnamelist_94_instances;
-    update_active_0_list[1027] = &pressuredoor1_3446_instances;
-    update_active_0_list[1028] = &bossshadebeastmouth_3361_instances;
-    update_active_0_list[1029] = &jcloop4_2446_instances;
-    update_active_0_list[1030] = &minibosstreddright5_1042_instances;
-    update_active_0_list[1031] = &option2_298_instances;
-    update_active_0_list[1032] = &bosstunnel_1083_instances;
-    update_active_0_list[1033] = &fdconsole1_3504_instances;
-    update_active_0_list[1034] = &enemysaucerleg2_2813_instances;
-    update_active_0_list[1035] = &lockeddoorbarrier_2667_instances;
-    update_active_0_list[1036] = &bosshealthbar2_3761_instances;
-    update_active_0_list[1037] = &brevonsuitspeedline_3743_instances;
-    update_active_0_list[1038] = &minibossbulldozerarm_1772_instances;
-    update_active_0_list[1039] = &bosschopperbars2_2213_instances;
-    update_active_0_list[1040] = &switchplatformmask_2067_instances;
-    update_active_0_list[1041] = &levelcrusher1_772_instances;
-    update_active_0_list[1042] = &objectteleblockmask_3246_instances;
-    update_active_0_list[1043] = &bosslaseririswingright_3100_instances;
-    update_active_0_list[1044] = &objecttransporternode270_3417_instances;
-    update_active_0_list[1045] = &brevonmechtorso_2543_instances;
-    update_active_0_list[1046] = &objectcodec_354_instances;
-    update_active_0_list[1047] = &start_208_instances;
-    update_active_0_list[1048] = &tile_285_instances;
-    update_active_0_list[1049] = &sbbackeye2_2242_instances;
-    update_active_0_list[1050] = &bossdoor_3191_instances;
-    update_active_0_list[1051] = &enemyshockpuppet_3150_instances;
-    update_active_0_list[1052] = &customtile19_3817_instances;
-    update_active_0_list[1053] = &playerblocker_2756_instances;
-    update_active_0_list[1054] = &gimmickbubblewavespawner2_2817_instances;
-    update_active_0_list[1055] = &switchdoor2_754_instances;
-    update_active_0_list[1056] = &levelcrankferrismask3_3303_instances;
-    update_active_0_list[1057] = &enemytrafficle3_1759_instances;
-    update_active_0_list[1058] = &levelcrankferrismask2_3302_instances;
-    update_active_0_list[1059] = &gimmickhangingmovingbar_1963_instances;
-    update_active_0_list[1060] = &customtile28_3826_instances;
-    update_active_0_list[1061] = &lockedlabdoorback_3506_instances;
-    update_active_0_list[1062] = &customtile29_3837_instances;
-    update_active_0_list[1063] = &generalwaterhorizon_415_instances;
-    update_active_0_list[1064] = &enemysaucer_2812_instances;
-    update_active_0_list[1065] = &npccouchmilla_554_instances;
-    update_active_0_list[1066] = &enemyslime_741_instances;
-    update_active_0_list[1067] = &bosshealthbar1_3760_instances;
-    update_active_0_list[1068] = &minibossbulldozerwheel2_1774_instances;
-    update_active_0_list[1069] = &leveldarksky_2069_instances;
-    update_active_0_list[1070] = &frontrock1_945_instances;
-    update_active_0_list[1071] = &gimmickrotatingpipebase2_815_instances;
-    update_active_0_list[1072] = &npclilacbath_4116_instances;
-    update_active_0_list[1073] = &gimmickleafplatformback_2358_instances;
-    update_active_0_list[1074] = &bosschopperbars_2212_instances;
-    update_active_0_list[1075] = &bossgunshipturbineright_2529_instances;
-    update_active_0_list[1076] = &char1_141_instances;
-    update_active_0_list[1077] = &objecttransporterstart2_3416_instances;
-    update_active_0_list[1078] = &fallencharacter_3882_instances;
-    update_active_0_list[1079] = &jukebox_284_instances;
-    update_active_0_list[1080] = &bossmmillapawback_3673_instances;
-    update_active_0_list[1081] = &gimmickrollingplatformcave2_1488_instances;
-    update_active_0_list[1082] = &customtile18_3816_instances;
-    update_active_0_list[1083] = &active_2962_instances;
-    update_active_0_list[1084] = &gimmickbubblewavespawner_2816_instances;
-    update_active_0_list[1085] = &layer1loop_1745_instances;
-    update_active_0_list[1086] = &fragment_4094_instances;
-    update_active_0_list[1087] = &npcpangu_3073_instances;
-    update_active_0_list[1088] = &gimmickspincupstartpoint_2268_instances;
-    update_active_0_list[1089] = &bosshovercopsiren4_2329_instances;
-    update_active_0_list[1090] = &gimmickcannon_2199_instances;
-    update_active_0_list[1091] = &leveltrolleyplatform2_1819_instances;
-    update_active_0_list[1092] = &copyarrow_120_instances;
-    update_active_0_list[1093] = &bossvortex1_3362_instances;
-    update_active_0_list[1094] = &introstar_51_instances;
-    update_active_0_list[1095] = &bosstunnel3_1084_instances;
-    update_active_0_list[1096] = &gimmickpickaxebase_1401_instances;
-    update_active_0_list[1097] = &playersensorrightangle_401_instances;
-    update_active_0_list[1098] = &enemysaucerleg3_2814_instances;
-    update_active_0_list[1099] = &blackborder_271_instances;
-    update_active_0_list[1100] = &airventplatform_2668_instances;
-    update_active_0_list[1101] = &hazardlavafall3_2729_instances;
-    update_active_0_list[1102] = &customtile5_3803_instances;
-    update_active_0_list[1103] = &bossholodragonbrow_3059_instances;
-    update_active_0_list[1104] = &bosschoppertailblade2_2214_instances;
-    update_active_0_list[1105] = &parallaxthermalbase_4023_instances;
-    update_active_0_list[1106] = &levelzaoflag_2068_instances;
-    update_active_0_list[1107] = &scrollingfloor_2021_instances;
-    update_active_0_list[1108] = &enemydragonfly_944_instances;
-    update_active_0_list[1109] = &newrecord_253_instances;
-    update_active_0_list[1110] = &enemycrane_3418_instances;
-    update_active_0_list[1111] = &bossgunshipturbineleft_2528_instances;
-    update_active_0_list[1112] = &monitorwatershield_327_instances;
-    update_active_0_list[1113] = &levelscrollingplatformflame2_2655_instances;
-    update_active_0_list[1114] = &npcdinnertorque_4113_instances;
-    update_active_0_list[1115] = &gimmickconveyorbeltright_2818_instances;
-    update_active_0_list[1116] = &hazardlasertunnel_3735_instances;
-    update_active_0_list[1117] = &enemywallstingerspawn_3005_instances;
-    update_active_0_list[1118] = &npchookline_1601_instances;
-    update_active_0_list[1119] = &bosscrystalbasherhead_3185_instances;
-    update_active_0_list[1120] = &breakablefloorpiece2_2124_instances;
-    update_active_0_list[1121] = &layer1loop2_1744_instances;
-    update_active_0_list[1122] = &effectsgust_2055_instances;
-    update_active_0_list[1123] = &pressstart_53_instances;
-    update_active_0_list[1124] = &bossholodragoneye2_3072_instances;
-    update_active_0_list[1125] = &brevonmechbackclaw_2515_instances;
-    update_active_0_list[1126] = &achievement_257_instances;
-    update_active_0_list[1127] = &metaldoorfront_2670_instances;
-    update_active_0_list[1128] = &gimmickpickaxehandle_1400_instances;
-    update_active_0_list[1129] = &playersensorleftangle_400_instances;
-    update_active_0_list[1130] = &bosscancerforceclawbottom2_4169_instances;
-    update_active_0_list[1131] = &customtile7_3805_instances;
-    update_active_0_list[1132] = &enemyfirefly_742_instances;
-    update_active_0_list[1133] = &paperlantern_527_instances;
-    update_active_0_list[1134] = &bossmserptail_3579_instances;
-    update_active_0_list[1135] = &sbbackeye_2241_instances;
-    update_active_0_list[1136] = &bosskujackerwing2_2111_instances;
-    update_active_0_list[1137] = &bossserpentinebody_946_instances;
-    update_active_0_list[1138] = &gimmicklanternbridge5_1731_instances;
-    update_active_0_list[1139] = &basketballhoop_3851_instances;
-    update_active_0_list[1140] = &bossgrapplerhandleft_2315_instances;
-    update_active_0_list[1141] = &escalatorleft_1951_instances;
-    update_active_0_list[1142] = &continue_252_instances;
-    update_active_0_list[1143] = &shieldwood_313_instances;
-    update_active_0_list[1144] = &bossvortexstar_3348_instances;
-    update_active_0_list[1145] = &switchbuttonleft_2715_instances;
-    update_active_0_list[1146] = &objectcouchspot_542_instances;
-    update_active_0_list[1147] = &brevonwingbeam2_3748_instances;
-    update_active_0_list[1148] = &enemyrotorbladedeath_2126_instances;
-    update_active_0_list[1149] = &layer1loop3_1746_instances;
-    update_active_0_list[1150] = &npchologram2_3074_instances;
-    update_active_0_list[1151] = &bosscrystalspike2_3184_instances;
-    update_active_0_list[1152] = &bosshovercopsiren3_2330_instances;
-    update_active_0_list[1153] = &escalatorright_1966_instances;
-    update_active_0_list[1154] = &bonusstagecrystalfront2_369_instances;
-    update_active_0_list[1155] = &enemythundercarrierarm_4154_instances;
-    update_active_0_list[1156] = &bossmorphertube2_3465_instances;
-    update_active_0_list[1157] = &customtile15_3813_instances;
-    update_active_0_list[1158] = &shine_256_instances;
-    update_active_0_list[1159] = &customtile6_3804_instances;
-    update_active_0_list[1160] = &npcking_4099_instances;
-    update_active_0_list[1161] = &npchologram1_3060_instances;
-    update_active_0_list[1162] = &levelsbplatformflame1_2097_instances;
-    update_active_0_list[1163] = &gimmicklanternbridge7_1733_instances;
-    update_active_0_list[1164] = &unlocked_254_instances;
-    update_active_0_list[1165] = &filesaveslot_108_instances;
-    update_active_0_list[1166] = &airlock2_3451_instances;
-    update_active_0_list[1167] = &gimmickflyingleafplatform_2460_instances;
-    update_active_0_list[1168] = &gimmickbamboospike3_1056_instances;
-    update_active_0_list[1169] = &bossclaw_1389_instances;
-    update_active_0_list[1170] = &enemygatlingguntable_3604_instances;
-    update_active_0_list[1171] = &enemywallstinger_3006_instances;
-    update_active_0_list[1172] = &dragontailpath_3995_instances;
-    update_active_0_list[1173] = &hazardfiredown_2227_instances;
-    update_active_0_list[1174] = &fade_54_instances;
-    update_active_0_list[1175] = &bossserpentinearm_1863_instances;
-    update_active_0_list[1176] = &character3_225_instances;
-    update_active_0_list[1177] = &warningbox_95_instances;
-    update_active_0_list[1178] = &bossmserpbackshoulder_3577_instances;
-    update_active_0_list[1179] = &brevonmechbackarm_2516_instances;
-    update_active_0_list[1180] = &gimmickhangingmover_1258_instances;
-    update_active_0_list[1181] = &jcloop2_2447_instances;
-    update_active_0_list[1182] = &minibosstreddright3_1043_instances;
-    update_active_0_list[1183] = &bonusstagecrystalfront1_368_instances;
-    update_active_0_list[1184] = &bossmorphertube1_3464_instances;
-    update_active_0_list[1185] = &gimmickcrankplatformbase2_2773_instances;
-    update_active_0_list[1186] = &customtile8_3806_instances;
-    update_active_0_list[1187] = &syntaxprojection3_4101_instances;
-    update_active_0_list[1188] = &lightray_1589_instances;
-    update_active_0_list[1189] = &scrollingbrick_845_instances;
-    update_active_0_list[1190] = &newrecord_3864_instances;
-    update_active_0_list[1191] = &gimmicklanternbridge6_1732_instances;
-    update_active_0_list[1192] = &gimmickbubblespringfront2_2429_instances;
-    update_active_0_list[1193] = &leveltrollycarlight2_1793_instances;
-    update_active_0_list[1194] = &filesaveslotcharacter_110_instances;
-    update_active_0_list[1195] = &fdjumbotron2_3377_instances;
-    update_active_0_list[1196] = &gimmicksnowspiremask_3247_instances;
-    update_active_0_list[1197] = &gimmickbamboospike4_1058_instances;
-    update_active_0_list[1198] = &clockdial1_1245_instances;
-    update_active_0_list[1199] = &shieldearth_314_instances;
-    update_active_0_list[1200] = &switchcolumnback1_1099_instances;
-    update_active_0_list[1201] = &customtile12_3810_instances;
-    update_active_0_list[1202] = &bossroboshrimpblocker_2642_instances;
-    update_active_0_list[1203] = &breakablerockpiece_355_instances;
-    update_active_0_list[1204] = &effectparticleabsorb_4157_instances;
-    update_active_0_list[1205] = &brevonsuitfrontgun_3777_instances;
-    update_active_0_list[1206] = &gimmickspinballchain4_3033_instances;
-    update_active_0_list[1207] = &dialogarrow_568_instances;
-    update_active_0_list[1208] = &enemymagnetizerhand_2298_instances;
-    update_active_0_list[1209] = &effectflareburst_1788_instances;
-    update_active_0_list[1210] = &hazardfireleft_2229_instances;
-    update_active_0_list[1211] = &difficulty_81_instances;
-    update_active_0_list[1212] = &gimmickteleswitch_3338_instances;
-    update_active_0_list[1213] = &npcsyntaxrightarm_2518_instances;
-    update_active_0_list[1214] = &objectparasol_1959_instances;
-    update_active_0_list[1215] = &minibosstreddright1_1045_instances;
-    update_active_0_list[1216] = &bonusstagecrystalfront4_370_instances;
-    update_active_0_list[1217] = &character2_224_instances;
-    update_active_0_list[1218] = &bossmorphergrill2_3466_instances;
-    update_active_0_list[1219] = &switchbiglift2_3576_instances;
-    update_active_0_list[1220] = &labdoorfront_3507_instances;
-    update_active_0_list[1221] = &levellayer03_1505_instances;
-    update_active_0_list[1222] = &lightstonebase2_1570_instances;
-    update_active_0_list[1223] = &levelfdpushplatformmask_3502_instances;
-    update_active_0_list[1224] = &gimmickcrankplatformmid2_2772_instances;
-    update_active_0_list[1225] = &syntaxprojection1_4100_instances;
-    update_active_1_list[0] = &enemycacteon_990_instances;
-    update_active_1_list[1] = &minibossbulldozerclaw_1775_instances;
-    update_active_1_list[2] = &levelaxelplatform3_844_instances;
-    update_active_1_list[3] = &levelcardfade2_24_instances;
-    update_active_1_list[4] = &laddertop_357_instances;
-    update_active_1_list[5] = &shrine3_1390_instances;
-    update_active_1_list[6] = &gimmickspinball_1175_instances;
-    update_active_1_list[7] = &masterringloss_431_instances;
-    update_active_1_list[8] = &enemypushuplaser3_2572_instances;
-    update_active_1_list[9] = &enemysleepgas_2889_instances;
-    update_active_1_list[10] = &hand_292_instances;
-    update_active_1_list[11] = &enemybikeninja_3172_instances;
-    update_active_1_list[12] = &parallaxorb_3289_instances;
-    update_active_1_list[13] = &bosspantherfrontcannon_1994_instances;
-    update_active_1_list[14] = &jcslidingplatformlandpoint_2415_instances;
-    update_active_1_list[15] = &bosspanthertarget_2035_instances;
-    update_active_1_list[16] = &bosshovercopchargeglow_2432_instances;
-    update_active_1_list[17] = &minibosstredd_1044_instances;
-    update_active_1_list[18] = &playerskinmilla_446_instances;
-    update_active_1_list[19] = &sparkle1_300_instances;
-    update_active_1_list[20] = &enemysaucerlimiter_2815_instances;
-    update_active_1_list[21] = &playercharactersensor_383_instances;
-    update_active_1_list[22] = &breakablefloor2_1761_instances;
-    update_active_1_list[23] = &bossicecrystal_2430_instances;
-    update_active_1_list[24] = &gimmickpolepoddoor_1884_instances;
-    update_active_1_list[25] = &bossmissile_1835_instances;
-    update_active_1_list[26] = &enemypounder_3419_instances;
-    update_active_1_list[27] = &playerskinsashhair_417_instances;
-    update_active_1_list[28] = &bosscancerforcelaser_4158_instances;
-    update_active_1_list[29] = &minibossgansekicap_1491_instances;
-    update_active_1_list[30] = &breakableruinspiece_3904_instances;
-    update_active_1_list[31] = &highlighter_36_instances;
-    update_active_1_list[32] = &active2_2271_instances;
-    update_active_1_list[33] = &playerassistoffense_2037_instances;
-    update_active_1_list[34] = &gimmickrelicflippanel4_1244_instances;
-    update_active_1_list[35] = &bossgiantboulder_1087_instances;
-    update_active_1_list[36] = &gimmickcrankplatformtop1_2801_instances;
-    update_active_1_list[37] = &levelrmplatform_1506_instances;
-    update_active_1_list[38] = &gimmickhangingidlesensor_740_instances;
-    update_active_1_list[39] = &breakableaquabrick_743_instances;
-    update_active_1_list[40] = &breakablefloor1_1760_instances;
-    update_active_1_list[41] = &controlbox_69_instances;
-    update_active_1_list[42] = &npcserpentine_947_instances;
-    update_active_1_list[43] = &playerstartingpoint_358_instances;
-    update_active_1_list[44] = &minibossgansekispike2_1493_instances;
-    update_active_1_list[45] = &effectswatersplash_416_instances;
-    update_active_1_list[46] = &enemytankbot_2821_instances;
-    update_active_1_list[47] = &enemydronelaser_2127_instances;
-    update_active_1_list[48] = &gimmickboostblock_1747_instances;
-    update_active_1_list[49] = &guilifebasemeter_125_instances;
-    update_active_1_list[50] = &spinninglog_1003_instances;
-    update_active_1_list[51] = &bosspantherlaser_2036_instances;
-    update_active_1_list[52] = &bosshovercopturbine2_2331_instances;
-    update_active_1_list[53] = &enemylaser_1626_instances;
-    update_active_1_list[54] = &bossroboshrimpsegment_2657_instances;
-    update_active_1_list[55] = &playersensorrightedge_403_instances;
-    update_active_1_list[56] = &bossspikesphere2_2877_instances;
-    update_active_1_list[57] = &npcplane_3940_instances;
-    update_active_1_list[58] = &minibossufoborder_1762_instances;
-    update_active_1_list[59] = &levelmovingplatform3_949_instances;
-    update_active_1_list[60] = &switchmillablock_803_instances;
-    update_active_1_list[61] = &effectgunspark_1836_instances;
-    update_active_1_list[62] = &bossmantalithneck2_1536_instances;
-    update_active_1_list[63] = &playerskinsash_418_instances;
-    update_active_1_list[64] = &npclilac_529_instances;
-    update_active_1_list[65] = &bosskujackerhead_2113_instances;
-    update_active_1_list[66] = &gimmickboostblockturn_1749_instances;
-    update_active_1_list[67] = &minibosschomperhitbox_818_instances;
-    update_active_1_list[68] = &bossmantalithhitbox1_1603_instances;
-    update_active_1_list[69] = &fdlooplayer14_3646_instances;
-    update_active_1_list[70] = &enemysporepod_1005_instances;
-    update_active_1_list[71] = &gimmickverticalhalfpipe3_1823_instances;
-    update_active_1_list[72] = &guienergy_124_instances;
-    update_active_1_list[73] = &bossdailfall_3366_instances;
-    update_active_1_list[74] = &gimmickrisingswing_1405_instances;
-    update_active_1_list[75] = &gimmickhangingidlemover_1259_instances;
-    update_active_1_list[76] = &gimmickcrankplatformtop2_2802_instances;
-    update_active_1_list[77] = &fdlooplayer05_3648_instances;
-    update_active_1_list[78] = &aquabrickplatform_744_instances;
-    update_active_1_list[79] = &levelicebarrierpiece_2463_instances;
-    update_active_1_list[80] = &enemytreddpushleft2_1059_instances;
-    update_active_1_list[81] = &levelcardfade_461_instances;
-    update_active_1_list[82] = &minibossgansekispike3_1494_instances;
-    update_active_1_list[83] = &gimmickmovingpillar3_1409_instances;
-    update_active_1_list[84] = &bossmantalithleg2_1535_instances;
-    update_active_1_list[85] = &breakablewall_1748_instances;
-    update_active_1_list[86] = &spinninglogmask_1004_instances;
-    update_active_1_list[87] = &minibosswretchnidleftleg3_935_instances;
-    update_active_1_list[88] = &bossroboshrimp_2658_instances;
-    update_active_1_list[89] = &bossmserphead_3585_instances;
-    update_active_1_list[90] = &levelmovingplatform01_1404_instances;
-    update_active_1_list[91] = &bosstbplatform_2878_instances;
-    update_active_1_list[92] = &gimmickrotatingpipebase_804_instances;
-    update_active_1_list[93] = &switchpressureplate_752_instances;
-    update_active_1_list[94] = &enemyelitespawnerwave_3336_instances;
-    update_active_1_list[95] = &playersensorleftbig_391_instances;
-    update_active_1_list[96] = &objectjumppad_530_instances;
-    update_active_1_list[97] = &gimmickmovingpillar2_1408_instances;
-    update_active_1_list[98] = &dialogbox_571_instances;
-    update_active_1_list[99] = &bossmantalithhitbox2_1604_instances;
-    update_active_1_list[100] = &enemymagnetizercrate_2301_instances;
-    update_active_1_list[101] = &objectbombmaker_3832_instances;
-    update_active_1_list[102] = &bossserpentinehead_948_instances;
-    update_active_1_list[103] = &enemystarflounder_1006_instances;
-    update_active_1_list[104] = &gimmickspiralslideend_3249_instances;
-    update_active_1_list[105] = &bosspantherhipf_1995_instances;
-    update_active_1_list[106] = &levelelectriccrusherbolt_3538_instances;
-    update_active_1_list[107] = &brevonsuitspin_3763_instances;
-    update_active_1_list[108] = &playerreflect_447_instances;
-    update_active_1_list[109] = &gimmickhangingmovingbar_1173_instances;
-    update_active_1_list[110] = &gimmickbowarrow_2979_instances;
-    update_active_1_list[111] = &minibossufobeam_1721_instances;
-    update_active_1_list[112] = &bubblepatch_806_instances;
-    update_active_1_list[113] = &effectstickyice_2431_instances;
-    update_active_1_list[114] = &restroommen_1941_instances;
-    update_active_1_list[115] = &levelballtunnel3_2266_instances;
-    update_active_1_list[116] = &enemytreddpushleft_1060_instances;
-    update_active_1_list[117] = &gimmickhangingmovingsensor2_1247_instances;
-    update_active_1_list[118] = &enemyobelisk_3035_instances;
-    update_active_1_list[119] = &bossspademask_2231_instances;
-    update_active_1_list[120] = &bosspantherlegfl_1997_instances;
-    update_active_1_list[121] = &gimmickspiralslidestart_3248_instances;
-    update_active_1_list[122] = &enemyextractorhead_1177_instances;
-    update_active_1_list[123] = &enemysaucerdebris_2761_instances;
-    update_active_1_list[124] = &bossgunshipflare_2509_instances;
-    update_active_1_list[125] = &objectspiketrap_3835_instances;
-    update_active_1_list[126] = &switchplatform_2100_instances;
-    update_active_1_list[127] = &bossserpfloorcheck_1866_instances;
-    update_active_1_list[128] = &enemypelletizer_2304_instances;
-    update_active_1_list[129] = &waterfallfront4_1062_instances;
-    update_active_1_list[130] = &levelfireplatform1_2646_instances;
-    update_active_1_list[131] = &shieldinstashield_359_instances;
-    update_active_1_list[132] = &active_2270_instances;
-    update_active_1_list[133] = &brevonhitbox_3781_instances;
-    update_active_1_list[134] = &playerdragonrider_3985_instances;
-    update_active_1_list[135] = &minibossbulldozerhitbox_1776_instances;
-    update_active_1_list[136] = &effectshade_356_instances;
-    update_active_1_list[137] = &hazardscanlaserdown_3104_instances;
-    update_active_1_list[138] = &bosspantherkneef_1996_instances;
-    update_active_1_list[139] = &levelballtunnel1_1033_instances;
-    update_active_1_list[140] = &enemygatlinggun_3650_instances;
-    update_active_1_list[141] = &levellagoonplatform2_2980_instances;
-    update_active_1_list[142] = &active4_2273_instances;
-    update_active_1_list[143] = &minibossufo_1763_instances;
-    update_active_1_list[144] = &gimmickcrusherplatform_2306_instances;
-    update_active_1_list[145] = &jcwaterstream1_2416_instances;
-    update_active_1_list[146] = &playerskinspade_419_instances;
-    update_active_1_list[147] = &playerassistmillaradar_2560_instances;
-    update_active_1_list[148] = &parallaxthundercarrier_3291_instances;
-    update_active_1_list[149] = &levelmovingplatform2_940_instances;
-    update_active_1_list[150] = &levellagoonplatform1_2967_instances;
-    update_active_1_list[151] = &enemyorbshot_3293_instances;
-    update_active_1_list[152] = &bosschopper_2216_instances;
-    update_active_1_list[153] = &bosspanthershoulderf_1998_instances;
-    update_active_1_list[154] = &gimmickrelicpanel_1178_instances;
-    update_active_1_list[155] = &yellowspringup_434_instances;
-    update_active_1_list[156] = &enemybeastiris_3353_instances;
-    update_active_1_list[157] = &active3_2272_instances;
-    update_active_1_list[158] = &guiboss_1088_instances;
-    update_active_1_list[159] = &minibossrailing2_1165_instances;
-    update_active_1_list[160] = &minibossironworm_675_instances;
-    update_active_1_list[161] = &levelmovingplatform1_3840_instances;
-    update_active_1_list[162] = &parallaxufo_3292_instances;
-    update_active_1_list[163] = &treetrunk_1034_instances;
-    update_active_1_list[164] = &monitoricon_331_instances;
-    update_active_1_list[165] = &bossroboshrimplightning_2659_instances;
-    update_active_1_list[166] = &bossspadecard_2128_instances;
-    update_active_1_list[167] = &enemyrotorblade_2205_instances;
-    update_active_1_list[168] = &gimmickverticalhalfpipe2_1825_instances;
-    update_active_1_list[169] = &breakablerock_951_instances;
-    update_active_1_list[170] = &guikeycardicon_2674_instances;
-    update_active_1_list[171] = &laddertopmaker_3842_instances;
-    update_active_1_list[172] = &enemythundercarrierbolt_3294_instances;
-    update_active_1_list[173] = &breakablerock2_1007_instances;
-    update_active_1_list[174] = &bossneerahitbox_2465_instances;
-    update_active_1_list[175] = &sparkle2_333_instances;
-    update_active_1_list[176] = &bossdailcardeffect_3352_instances;
-    update_active_1_list[177] = &levelfdpushplatform_3539_instances;
-    update_active_1_list[178] = &gimmickmovingpillar1_1407_instances;
-    update_active_1_list[179] = &objectspinningbeam_807_instances;
-    update_active_1_list[180] = &enemyrotorbladespikes_2204_instances;
-    update_active_1_list[181] = &gimmickverticalhalfpipe6_1824_instances;
-    update_active_1_list[182] = &gimmickfireballturretback_1166_instances;
-    update_active_1_list[183] = &restroomwomen_1942_instances;
-    update_active_1_list[184] = &npcshellduck_533_instances;
-    update_active_1_list[185] = &bossboostmissile_3739_instances;
-    update_active_1_list[186] = &marker_3885_instances;
-    update_active_1_list[187] = &npcneera_2464_instances;
-    update_active_1_list[188] = &bossclawbase_1393_instances;
-    update_active_1_list[189] = &playersensorrightbig_393_instances;
-    update_active_1_list[190] = &bossmantalithneck1_1537_instances;
-    update_active_1_list[191] = &gimmickverticalhalfpipe5_1826_instances;
-    update_active_1_list[192] = &gimmickpolepodcaseinner_2013_instances;
-    update_active_1_list[193] = &bossserphitbox_1867_instances;
-    update_active_1_list[194] = &minibosswretchnidleftleg6_936_instances;
-    update_active_1_list[195] = &playermovementvalues_245_instances;
-    update_active_1_list[196] = &fileicon_99_instances;
-    update_active_1_list[197] = &playerskintorquearm_449_instances;
-    update_active_1_list[198] = &objecttarget_367_instances;
-    update_active_1_list[199] = &levellift_2647_instances;
-    update_active_1_list[200] = &levelminetrackswitch_1413_instances;
-    update_active_1_list[201] = &brevonsuitlaser_3741_instances;
-    update_active_1_list[202] = &gimmickwaterturbine_2851_instances;
-    update_active_1_list[203] = &levelcardactclear3_849_instances;
-    update_active_1_list[204] = &minibossrailing_923_instances;
-    update_active_1_list[205] = &levelglacierplatform1_3251_instances;
-    update_active_1_list[206] = &breakable2_1078_instances;
-    update_active_1_list[207] = &enemyelitechargeglow_2507_instances;
-    update_active_1_list[208] = &minibossgolempiece2_1249_instances;
-    update_active_1_list[209] = &sparkle3_334_instances;
-    update_active_1_list[210] = &levelelectriccrusher_3540_instances;
-    update_active_1_list[211] = &bossmorpherhead_3471_instances;
-    update_active_1_list[212] = &bossreflectobeam_1282_instances;
-    update_active_1_list[213] = &enemyturretus_938_instances;
-    update_active_1_list[214] = &gimmickelevatorpole_2012_instances;
-    update_active_1_list[215] = &enemyroller_1943_instances;
-    update_active_1_list[216] = &effectsdust_305_instances;
-    update_active_1_list[217] = &rmalternatepath2_1379_instances;
-    update_active_1_list[218] = &playerdig_448_instances;
-    update_active_1_list[219] = &gimmickwaterlevelmask2_2853_instances;
-    update_active_1_list[220] = &levelfloatingplatform3_1412_instances;
-    update_active_1_list[221] = &effectmissilewarning_3740_instances;
-    update_active_1_list[222] = &gimmickfireballturret2_1181_instances;
-    update_active_1_list[223] = &levelcardactclear2_848_instances;
-    update_active_1_list[224] = &minibosswretchnidrightleg2_925_instances;
-    update_active_1_list[225] = &enemyduster_1958_instances;
-    update_active_1_list[226] = &bosspanthershoulderf2_1999_instances;
-    update_active_1_list[227] = &fdplatform_3542_instances;
-    update_active_1_list[228] = &bossmorpherorb1_3457_instances;
-    update_active_1_list[229] = &gimmickhangingmovingbar2_736_instances;
-    update_active_1_list[230] = &gimmickfireballspawner_1179_instances;
-    update_active_1_list[231] = &gimmickrollingarchbase_1725_instances;
-    update_active_1_list[232] = &guikeystone_455_instances;
-    update_active_1_list[233] = &bossspadehitbox_2232_instances;
-    update_active_1_list[234] = &shieldserpentine_1868_instances;
-    update_active_1_list[235] = &enemybullfragmask_2419_instances;
-    update_active_1_list[236] = &playerskintorque_450_instances;
-    update_active_1_list[237] = &levelhandcarhandle_1414_instances;
-    update_active_1_list[238] = &brevonsuitflametrail_3742_instances;
-    update_active_1_list[239] = &gimmickwaterlevelmask1_2852_instances;
-    update_active_1_list[240] = &gimmickbreakoutball_3039_instances;
-    update_active_1_list[241] = &objectplatformmaker2_3839_instances;
-    update_active_1_list[242] = &hazardscanlasersweep_3109_instances;
-    update_active_1_list[243] = &minibossbarrier_924_instances;
-    update_active_1_list[244] = &enemytrooperlaser_2508_instances;
-    update_active_1_list[245] = &minibossgolempiece1_1250_instances;
-    update_active_1_list[246] = &waterfallfront2_1035_instances;
-    update_active_1_list[247] = &bossmorpherorb2_3456_instances;
-    update_active_1_list[248] = &enemyorb2_4162_instances;
-    update_active_1_list[249] = &levelaxelplatform2_654_instances;
-    update_active_1_list[250] = &gimmickspikechainmaker_3843_instances;
-    update_active_1_list[251] = &levelthcollapsingplatformpiece_3165_instances;
-    update_active_1_list[252] = &bosschomp_1526_instances;
-    update_active_1_list[253] = &objectexplosiveblock_2708_instances;
-    update_active_1_list[254] = &gimmickdragontunnel1_1637_instances;
-    update_active_1_list[255] = &minibosswretchnidrightleg5_926_instances;
-    update_active_1_list[256] = &playerskinmillatail_381_instances;
-    update_active_1_list[257] = &brevonmechlaser_3254_instances;
-    update_active_1_list[258] = &gimmickhangingmovingsensor_737_instances;
-    update_active_1_list[259] = &gimmickrollingplatformcave_1497_instances;
-    update_active_1_list[260] = &objectspiketrapmask_3836_instances;
-    update_active_1_list[261] = &levelthcollapsingplatform_3164_instances;
-    update_active_1_list[262] = &enemymeteorrollerflame_2420_instances;
-    update_active_1_list[263] = &enemyghettoshell_1971_instances;
-    update_active_1_list[264] = &enemylavasquiddebris_2677_instances;
-    update_active_1_list[265] = &breakablecolumn2_1382_instances;
-    update_active_1_list[266] = &enemyseeker3_2710_instances;
-    update_active_1_list[267] = &bossmserpflare_3556_instances;
-    update_active_1_list[268] = &bosssyntaxsquidhitbox_2881_instances;
-    update_active_1_list[269] = &enemycoilhead_1782_instances;
-    update_active_1_list[270] = &enemyelite_2510_instances;
-    update_active_1_list[271] = &minibosswretchnidturret_953_instances;
-    update_active_1_list[272] = &hazardscanlaserright_3110_instances;
-    update_active_1_list[273] = &enemydrillsat_3281_instances;
-    update_active_1_list[274] = &playerassistlilachair_2537_instances;
-    update_active_1_list[275] = &sparkle_3_instances;
-    update_active_1_list[276] = &enemyslug_1182_instances;
-    update_active_1_list[277] = &waterfallfront3_1036_instances;
-    update_active_1_list[278] = &enemysentinel_1496_instances;
-    update_active_1_list[279] = &bossbubblebomb_838_instances;
-    update_active_1_list[280] = &minibossboomerang_1623_instances;
-    update_active_1_list[281] = &hazardscanlaserleft_3111_instances;
-    update_active_1_list[282] = &brevonsuithead_3770_instances;
-    update_active_1_list[283] = &fdlooplayer03_3639_instances;
-    update_active_1_list[284] = &gimmickspikechain1_3844_instances;
-    update_active_1_list[285] = &enemydrone_2222_instances;
-    update_active_1_list[286] = &hazardlightningradial_2263_instances;
-    update_active_1_list[287] = &minibosswretchnidbase_952_instances;
-    update_active_1_list[288] = &effectswhiteburst_5_instances;
-    update_active_1_list[289] = &breakable1_1079_instances;
-    update_active_1_list[290] = &sparkle4_335_instances;
-    update_active_1_list[291] = &bossmmillahead_3680_instances;
-    update_active_1_list[292] = &levelvalleyplatform1_939_instances;
-    update_active_1_list[293] = &enemylimiter_350_instances;
-    update_active_1_list[294] = &objectexplosiveblockdestroyer_2678_instances;
-    update_active_1_list[295] = &bosslavasplashleft2_2882_instances;
-    update_active_1_list[296] = &gimmickspincup_2249_instances;
-    update_active_1_list[297] = &minibosswretchnidweakspot_954_instances;
-    update_active_1_list[298] = &levelglacierplatform2_3282_instances;
-    update_active_1_list[299] = &playerassist_2028_instances;
-    update_active_1_list[300] = &bosssyntaxspiderweb_2747_instances;
-    update_active_1_list[301] = &effectwarning_1065_instances;
-    update_active_1_list[302] = &enemyhoppermkii_2200_instances;
-    update_active_1_list[303] = &effectsspadeimage_321_instances;
-    update_active_1_list[304] = &enemyelitemask_2511_instances;
-    update_active_1_list[305] = &playersensortopbig_395_instances;
-    update_active_1_list[306] = &bosssyntaxsquidbody_2869_instances;
-    update_active_1_list[307] = &enemywallpusher_2723_instances;
-    update_active_1_list[308] = &enemyfragbomb_2049_instances;
-    update_active_1_list[309] = &enemysuperturretus_1828_instances;
-    update_active_1_list[310] = &effectfireball_3558_instances;
-    update_active_1_list[311] = &guiscoretimerings_451_instances;
-    update_active_1_list[312] = &levelhandcar_1415_instances;
-    update_active_1_list[313] = &bossdailcardtrail_3351_instances;
-    update_active_1_list[314] = &bossholodragonclaw_3068_instances;
-    update_active_1_list[315] = &levelcrystalspike_2248_instances;
-    update_active_1_list[316] = &enemybuoybullet_2325_instances;
-    update_active_1_list[317] = &enemyslimeburst_652_instances;
-    update_active_1_list[318] = &bossboulder_1064_instances;
-    update_active_1_list[319] = &playerprojectile_320_instances;
-    update_active_1_list[320] = &playersensorbottombig_397_instances;
-    update_active_1_list[321] = &enemyseeker_2648_instances;
-    update_active_1_list[322] = &bossspikelauncher_2725_instances;
-    update_active_1_list[323] = &breakablespike_1284_instances;
-    update_active_1_list[324] = &syntax_4163_instances;
-    update_active_1_list[325] = &bossspade_2194_instances;
-    update_active_1_list[326] = &bosspantherlegfr_2001_instances;
-    update_active_1_list[327] = &effectsheart_307_instances;
-    update_active_1_list[328] = &bossslash_1527_instances;
-    update_active_1_list[329] = &enemyterreon_2985_instances;
-    update_active_1_list[330] = &bossmantalithhead2_1597_instances;
-    update_active_1_list[331] = &gimmickclothesline2_1740_instances;
-    update_active_1_list[332] = &minibosswretchnidrightleg3_927_instances;
-    update_active_1_list[333] = &effectbrevonmechwarning_3255_instances;
-    update_active_1_list[334] = &enemybullfragbubble_2324_instances;
-    update_active_1_list[335] = &gimmickmovingfloor1_1253_instances;
-    update_active_1_list[336] = &levellifttop_2650_instances;
-    update_active_1_list[337] = &hazardlavafall2_2724_instances;
-    update_active_1_list[338] = &levelaxelplatform1_653_instances;
-    update_active_1_list[339] = &bosstrainbream_3441_instances;
-    update_active_1_list[340] = &bosspantherfootfr_2000_instances;
-    update_active_1_list[341] = &effectsexplosion01_309_instances;
-    update_active_1_list[342] = &breakablecolumn1_1383_instances;
-    update_active_1_list[343] = &guiicon_452_instances;
-    update_active_1_list[344] = &enemyseeker2_2711_instances;
-    update_active_1_list[345] = &fdlasertunnelplatform_3728_instances;
-    update_active_1_list[346] = &bossmantalithhead3_1596_instances;
-    update_active_1_list[347] = &bosscrystalspire_2293_instances;
-    update_active_1_list[348] = &levelgeyserplate_998_instances;
-    update_active_1_list[349] = &planeplatform_2038_instances;
-    update_active_1_list[350] = &objectplatformmaker1_3838_instances;
-    update_active_1_list[351] = &bosshovercopturbine1_2333_instances;
-    update_active_1_list[352] = &minibossgolem_1252_instances;
-    update_active_1_list[353] = &endingsparkle_578_instances;
-    update_active_1_list[354] = &shipplatform1_2093_instances;
-    update_active_1_list[355] = &slimefloor_839_instances;
-    update_active_1_list[356] = &bosspanthertail_2002_instances;
-    update_active_1_list[357] = &playerassistcaroltail_2553_instances;
-    update_active_1_list[358] = &playerinput_19_instances;
-    update_active_1_list[359] = &gimmickboulder_1052_instances;
-    update_active_1_list[360] = &effectscolordot_308_instances;
-    update_active_1_list[361] = &bossmantalithhead_1598_instances;
-    update_active_1_list[362] = &gimmickdragontunnel2_1639_instances;
-    update_active_1_list[363] = &mediumbubble_769_instances;
-    update_active_1_list[364] = &sbloop5_2223_instances;
-    update_active_1_list[365] = &bosspantherrider_1989_instances;
-    update_active_1_list[366] = &gimmickmovingfloor2_1254_instances;
-    update_active_1_list[367] = &scorevalues_425_instances;
-    update_active_1_list[368] = &fdlooplayer11_3640_instances;
-    update_active_1_list[369] = &gimmickhangingidlebar_3827_instances;
-    update_active_1_list[370] = &enemybladeorbiterleft_3151_instances;
-    update_active_1_list[371] = &jcwaterstream4_2409_instances;
-    update_active_1_list[372] = &bosscrystalspike_2279_instances;
-    update_active_1_list[373] = &bosssyntaxelecball_3442_instances;
-    update_active_1_list[374] = &enemythundercarrier_4153_instances;
-    update_active_1_list[375] = &sbloop7_2274_instances;
-    update_active_1_list[376] = &sign_351_instances;
-    update_active_1_list[377] = &fdlooplayer01_3643_instances;
-    update_active_1_list[378] = &bosslavasplashright2_2883_instances;
-    update_active_1_list[379] = &guitimer_564_instances;
-    update_active_1_list[380] = &inventory_3858_instances;
-    update_active_1_list[381] = &sbloop1_2209_instances;
-    update_active_1_list[382] = &gimmickdragontunnel1_1845_instances;
-    update_active_1_list[383] = &chancecube_366_instances;
-    update_active_1_list[384] = &enemyhopper_1168_instances;
-    update_active_1_list[385] = &cameratriggerboss_424_instances;
-    update_active_1_list[386] = &objecttargetmaker_3829_instances;
-    update_active_1_list[387] = &brevon_3683_instances;
-    update_active_1_list[388] = &bossrobosquid_2752_instances;
-    update_active_1_list[389] = &shipplatform2_2094_instances;
-    update_active_1_list[390] = &spikeceiling_1568_instances;
-    update_active_1_list[391] = &levelballtunnel2_2265_instances;
-    update_active_1_list[392] = &effectember_970_instances;
-    update_active_1_list[393] = &playerassistmillatail_2554_instances;
-    update_active_1_list[394] = &gimmickbridgelog_412_instances;
-    update_active_1_list[395] = &bossgeyseroverlap1_1001_instances;
-    update_active_1_list[396] = &masterinput_20_instances;
-    update_active_1_list[397] = &effectsexplosion02_411_instances;
-    update_active_1_list[398] = &levelfireplatform2_2739_instances;
-    update_active_1_list[399] = &gimmickspeedbooster_3638_instances;
-    update_active_1_list[400] = &minibosschomperball_811_instances;
-    update_active_1_list[401] = &enemymagmeon_2208_instances;
-    update_active_1_list[402] = &bosspantherribs_1990_instances;
-    update_active_1_list[403] = &bosspantherbackcannon_2031_instances;
-    update_active_1_list[404] = &bossdail_3359_instances;
-    update_active_1_list[405] = &effectsgroundspark_2025_instances;
-    update_active_1_list[406] = &guilinkbonus_280_instances;
-    update_active_1_list[407] = &laddermaker_3828_instances;
-    update_active_1_list[408] = &torqueshiptail_3889_instances;
-    update_active_1_list[409] = &waterfalllog_1013_instances;
-    update_active_1_list[410] = &jcwaterstream3_2410_instances;
-    update_active_1_list[411] = &gimmickhangingmovingstopper_1961_instances;
-    update_active_1_list[412] = &globalinputdata_22_instances;
-    update_active_1_list[413] = &breakablefdhangarwallpiece_3374_instances;
-    update_active_1_list[414] = &breakable3_1080_instances;
-    update_active_1_list[415] = &sparkle5_336_instances;
-    update_active_1_list[416] = &breakableaquabrick2_813_instances;
-    update_active_1_list[417] = &gimmickcollapsingplatformleftbrick02_667_instances;
-    update_active_1_list[418] = &sbloop2_2210_instances;
-    update_active_1_list[419] = &bosssatellite_2251_instances;
-    update_active_1_list[420] = &enemyufo_4156_instances;
-    update_active_1_list[421] = &levelliftbottom_2651_instances;
-    update_active_1_list[422] = &levelhandcarfloor1_1417_instances;
-    update_active_1_list[423] = &torqueship_3888_instances;
-    update_active_1_list[424] = &enemycoilflip_1756_instances;
-    update_active_1_list[425] = &levelsbplatform3_2197_instances;
-    update_active_1_list[426] = &minibosspushbeam_3475_instances;
-    update_active_1_list[427] = &gimmickhangingmovingchasis_738_instances;
-    update_active_1_list[428] = &levelfloatingplatform_523_instances;
-    update_active_1_list[429] = &npcsgmerc_4021_instances;
-    update_active_1_list[430] = &minibosschompermouth_812_instances;
-    update_active_1_list[431] = &bosssnakehitbox_999_instances;
-    update_active_1_list[432] = &bosssparky_3327_instances;
-    update_active_1_list[433] = &enemyballoon_1947_instances;
-    update_active_1_list[434] = &bossmantalithbody_1529_instances;
-    update_active_1_list[435] = &gimmickspinnycup_1399_instances;
-    update_active_1_list[436] = &brevonsuitspeedline2_3744_instances;
-    update_active_1_list[437] = &minibosswretchnidrightleg1_929_instances;
-    update_active_1_list[438] = &minibossflame_1199_instances;
-    update_active_1_list[439] = &bosssyntaxspiderlavacannon_2742_instances;
-    update_active_1_list[440] = &bossclawpiece1_1281_instances;
-    update_active_1_list[441] = &bosskujackertailtarget_2109_instances;
-    update_active_1_list[442] = &fdlooplayer15_3649_instances;
-    update_active_1_list[443] = &bossmantalitharm6_1599_instances;
-    update_active_1_list[444] = &bosssatellitearm_2252_instances;
-    update_active_1_list[445] = &levelicebarrier_2456_instances;
-    update_active_1_list[446] = &littlebubble_1068_instances;
-    update_active_1_list[447] = &enemyfirespitter_1385_instances;
-    update_active_1_list[448] = &effectsspringbeam_470_instances;
-    update_active_1_list[449] = &gimmickmovingfloor3_1255_instances;
-    update_active_1_list[450] = &mastergroupsb_385_instances;
-    update_active_1_list[451] = &levelhandcarfloor2_1418_instances;
-    update_active_1_list[452] = &bossmantalithleg1_1528_instances;
-    update_active_1_list[453] = &enemyobelisklaser_3002_instances;
-    update_active_1_list[454] = &hazardgiantsword_3043_instances;
-    update_active_1_list[455] = &effectswaterhit_655_instances;
-    update_active_1_list[456] = &hazardscanlaserhead_3113_instances;
-    update_active_1_list[457] = &minibosswretchnidrightleg6_928_instances;
-    update_active_1_list[458] = &enemybubblorbiter_2443_instances;
-    update_active_1_list[459] = &kingdomstonewave_3656_instances;
-    update_active_1_list[460] = &lightstonedoor1_1585_instances;
-    update_active_1_list[461] = &minibosssamulefthand_1874_instances;
-    update_active_1_list[462] = &bosscrystalspikespawner2_2295_instances;
-    update_active_1_list[463] = &masterlevel_37_instances;
-    update_active_1_list[464] = &bosscrystalspikespawner1_2294_instances;
-    update_active_1_list[465] = &bossmantalithneck4_1530_instances;
-    update_active_1_list[466] = &mastergroupsa_384_instances;
-    update_active_1_list[467] = &sbloop6_2225_instances;
-    update_active_1_list[468] = &shipplatform3_2095_instances;
-    update_active_1_list[469] = &minibosswretchnidrightleg4_930_instances;
-    update_active_1_list[470] = &gimmickrollingarch_1715_instances;
-    update_active_1_list[471] = &hazardscanlaserup_3112_instances;
-    update_active_1_list[472] = &playerassistlilacmask_2555_instances;
-    update_active_1_list[473] = &playerskincarolbike_382_instances;
-    update_active_1_list[474] = &gimmickclothesline_1970_instances;
-    update_active_1_list[475] = &breakableruins_1184_instances;
-    update_active_1_list[476] = &treehouseentrancetrigger_526_instances;
-    update_active_1_list[477] = &minibosslimiter_1771_instances;
-    update_active_1_list[478] = &levelcreekplatform_2424_instances;
-    update_active_1_list[479] = &bosspantherfootfl_1991_instances;
-    update_active_1_list[480] = &gimmickbridge12logs_353_instances;
-    update_active_1_list[481] = &gimmickrelicflippanel_1240_instances;
-    update_active_1_list[482] = &gimmickrollingplatform_1171_instances;
-    update_active_1_list[483] = &sbloop4_2224_instances;
-    update_active_1_list[484] = &playerassistmillamask_2557_instances;
-    update_active_1_list[485] = &jcwaterstream6_2411_instances;
-    update_active_1_list[486] = &leveljccollapsingplatform_2444_instances;
-    update_active_1_list[487] = &lightstonedoor2_1586_instances;
-    update_active_1_list[488] = &fdlooplayer13_3642_instances;
-    update_active_1_list[489] = &sbloop3_2211_instances;
-    update_active_1_list[490] = &gimmickrelicflippanel2_1242_instances;
-    update_active_1_list[491] = &link_352_instances;
-    update_active_1_list[492] = &bubblenumbers_429_instances;
-    update_active_1_list[493] = &playerassistcarolmask_2556_instances;
-    update_active_1_list[494] = &thunderspark_339_instances;
-    update_active_1_list[495] = &jellyspring_739_instances;
-    update_active_1_list[496] = &enemybuoybullet2_2326_instances;
-    update_active_1_list[497] = &ringsparkle_139_instances;
-    update_active_1_list[498] = &bigbubble_428_instances;
-    update_active_1_list[499] = &enemysunflora_2960_instances;
-    update_active_1_list[500] = &minibossbulldozerdoor_1718_instances;
-    update_active_1_list[501] = &breakablespike2_2123_instances;
-    update_active_1_list[502] = &minibosstreddbomb_1015_instances;
-    update_active_1_list[503] = &playerassistmilla_2558_instances;
-    update_active_1_list[504] = &jcwaterstream5_2412_instances;
-    update_active_1_list[505] = &levellayer115_1085_instances;
-    update_active_1_list[506] = &bossdailcard_3360_instances;
-    update_active_1_list[507] = &bosssyntaxspider_2743_instances;
-    update_active_1_list[508] = &minibossacidsplitpoint_3738_instances;
-    update_active_1_list[509] = &gimmickelevatordoor_2019_instances;
-    update_active_1_list[510] = &effectbossshade_3347_instances;
-    update_active_1_list[511] = &mastercamera_430_instances;
-    update_active_1_list[512] = &levelhandcarfloor3_1419_instances;
-    update_active_1_list[513] = &effectrebound_3003_instances;
-    update_active_1_list[514] = &jcslidingplatform_2414_instances;
-    update_active_1_list[515] = &bosspantherhitbox_2034_instances;
-    update_active_1_list[516] = &levelmovingplatform1_1965_instances;
-    update_active_1_list[517] = &gimmickrotatingpipe_801_instances;
-    update_active_1_list[518] = &bossrapidbullet_1834_instances;
-    update_active_1_list[519] = &fdlooplayer04_3647_instances;
-    update_active_1_list[520] = &minibosssamurighthand_1875_instances;
-    update_active_1_list[521] = &bossvortexhitzone_3349_instances;
-    update_active_1_list[522] = &guipowercard_457_instances;
-    update_active_1_list[523] = &minibossganseki_1490_instances;
-    update_active_1_list[524] = &bossmantalithneck3_1531_instances;
-    update_active_1_list[525] = &gimmickverticalhalfpipe1_1821_instances;
-    update_active_1_list[526] = &bossgeyseroverlap2_1000_instances;
-    update_active_1_list[527] = &minibosswretchnidleftleg1_931_instances;
-    update_active_1_list[528] = &enemysharktorpedo2_2328_instances;
-    update_active_1_list[529] = &levellayer1loop03_1086_instances;
-    update_active_1_list[530] = &gimmickhangingmovingwheel_1964_instances;
-    update_active_1_list[531] = &gimmickhangingidleswitch_1257_instances;
-    update_active_1_list[532] = &bossreflect_3659_instances;
-    update_active_1_list[533] = &minibosssamufloorcheck_1877_instances;
-    update_active_1_list[534] = &effectbrevonmechwarning2_3315_instances;
-    update_active_1_list[535] = &gimmickelevator_2020_instances;
-    update_active_1_list[536] = &gimmickbamboospike2_1057_instances;
-    update_active_1_list[537] = &bossmantalithrightknee_1533_instances;
-    update_active_1_list[538] = &levelfloatingplatform2_1387_instances;
-    update_active_1_list[539] = &playeractionvaluesa_387_instances;
-    update_active_1_list[540] = &bosslavasplashmain_2861_instances;
-    update_active_1_list[541] = &rmalternatepath_1420_instances;
-    update_active_1_list[542] = &effectrebound2_3004_instances;
-    update_active_1_list[543] = &bossmantalitharm3_1600_instances;
-    update_active_1_list[544] = &enemyflare_1787_instances;
-    update_active_1_list[545] = &minibosswretchnidleftleg2_933_instances;
-    update_active_1_list[546] = &enemyflarecannon_1820_instances;
-    update_active_1_list[547] = &gimmickpickaxe_1402_instances;
-    update_active_1_list[548] = &playersensorleftedge_402_instances;
-    update_active_1_list[549] = &minibosschomper_802_instances;
-    update_active_1_list[550] = &bosspantherhead_1992_instances;
-    update_active_1_list[551] = &slimeraft_843_instances;
-    update_active_1_list[552] = &objectmonitormaker_3831_instances;
-    update_active_1_list[553] = &bosshatchdoor_3317_instances;
-    update_active_1_list[554] = &enemybikeninjamask_3171_instances;
-    update_active_1_list[555] = &minibosssamu_1876_instances;
-    update_active_1_list[556] = &crystalplatform_2317_instances;
-    update_active_1_list[557] = &leveljccollapsingplatformpiece_2427_instances;
-    update_active_1_list[558] = &enemyorb_4152_instances;
-    update_active_1_list[559] = &effectvortexburst_3350_instances;
-    update_active_1_list[560] = &guikeystones_458_instances;
-    update_active_1_list[561] = &gimmickrelicflippanel3_1243_instances;
-    update_active_1_list[562] = &effectsexplosion06_312_instances;
-    update_active_1_list[563] = &player_389_instances;
-    update_active_1_list[564] = &levelpistonplatform1_2717_instances;
-    update_active_1_list[565] = &bossmantalithleftknee_1532_instances;
-    update_active_1_list[566] = &playerfireball_4155_instances;
-    update_active_1_list[567] = &bossmantalithdebris_1602_instances;
-    update_active_1_list[568] = &effectplasmaburst_3047_instances;
-    update_active_1_list[569] = &hazardscanlaserboss_3117_instances;
-    update_active_1_list[570] = &gimmickverticalhalfpipe4_1822_instances;
-    update_active_1_list[571] = &bosspantherjaw_1993_instances;
-    update_active_1_list[572] = &minibosswretchnidleftleg4_932_instances;
-    update_active_1_list[573] = &playerskincarol_445_instances;
-    update_active_1_list[574] = &enemysoundwave_1885_instances;
-    update_active_1_list[575] = &bosscancerforcehead_4170_instances;
-    update_active_1_list[576] = &enemyninjastar_3173_instances;
-    update_active_1_list[577] = &levelsbplatform1_2096_instances;
-    update_active_1_list[578] = &brevonmechweakspot_3316_instances;
-    update_active_1_list[579] = &gimmickflyingleafplatformmask_2462_instances;
-    update_active_1_list[580] = &bossgrappler_2316_instances;
-    update_active_1_list[581] = &bossmantalithleg3_1534_instances;
-    update_active_1_list[582] = &bossclawhitbox_1388_instances;
-    update_active_1_list[583] = &playeractionvaluesb_388_instances;
-    update_active_1_list[584] = &bosslavalaser_2862_instances;
-    update_active_1_list[585] = &minibosswretchnidleftleg5_934_instances;
-    update_active_1_list[586] = &minibossbulldozer_1719_instances;
-    update_active_1_list[587] = &bossicemissile_2433_instances;
-    update_active_1_list[588] = &playerassistcarol_2559_instances;
-    update_active_1_list[589] = &playerskincaroltail_444_instances;
-    update_active_1_list[590] = &gimmickdownhillplatform_3427_instances;
-    update_active_1_list[591] = &enemybullet_2098_instances;
-    update_counter_3_list[0] = &fileid_109_instances;
-    update_counter_3_list[1] = &timesec_288_instances;
-    update_counter_3_list[2] = &act2recordmin_239_instances;
-    update_counter_3_list[3] = &act2recordsec_240_instances;
-    update_counter_3_list[4] = &countdown_287_instances;
-    update_counter_3_list[5] = &levelcardbonus3_852_instances;
-    update_counter_3_list[6] = &controllersensitivity_90_instances;
-    update_counter_3_list[7] = &objectcodecid_303_instances;
-    update_counter_3_list[8] = &act2recordmil_241_instances;
-    update_counter_3_list[9] = &maptoload_3862_instances;
-    update_counter_3_list[10] = &filecurrentstage_97_instances;
-    update_counter_3_list[11] = &targetsleft_3861_instances;
-    update_counter_3_list[12] = &livessetting_87_instances;
-    update_counter_3_list[13] = &screenres_88_instances;
-    update_counter_3_list[14] = &totalbonus_853_instances;
-    update_counter_3_list[15] = &timemin_286_instances;
-    update_counter_3_list[16] = &act2recordcrystals2_242_instances;
-    update_counter_3_list[17] = &musicvolume_89_instances;
-    update_counter_3_list[18] = &mapselect_3863_instances;
-}
-void Frames::set_index(int index)
-{
-    static Frame1 frame1;
-    static Frame2 frame2;
-    static Frame3 frame3;
-    static Frame4 frame4;
-    static Frame5 frame5;
-    static Frame6 frame6;
-    static Frame7 frame7;
-    static Frame8 frame8;
-    static Frame9 frame9;
-    static Frame10 frame10;
-    static Frame11 frame11;
-    static Frame12 frame12;
-    static Frame13 frame13;
-    static Frame14 frame14;
-    static Frame15 frame15;
-    static Frame16 frame16;
-    static Frame17 frame17;
-    static Frame18 frame18;
-    static Frame19 frame19;
-    static Frame20 frame20;
-    static Frame21 frame21;
-    static Frame22 frame22;
-    static Frame23 frame23;
-    static Frame24 frame24;
-    static Frame25 frame25;
-    static Frame26 frame26;
-    static Frame27 frame27;
-    static Frame28 frame28;
-    static Frame29 frame29;
-    static Frame30 frame30;
-    static Frame31 frame31;
-    static Frame32 frame32;
-    static Frame33 frame33;
-    static Frame34 frame34;
-    static Frame35 frame35;
-    static Frame36 frame36;
-    static Frame37 frame37;
-    static Frame38 frame38;
-    static Frame39 frame39;
-    static Frame40 frame40;
-    static Frame41 frame41;
-    static Frame42 frame42;
-    static Frame43 frame43;
-    static Frame44 frame44;
-    static Frame45 frame45;
-    static Frame46 frame46;
-    static Frame47 frame47;
-    static Frame48 frame48;
-    static Frame49 frame49;
-    static Frame50 frame50;
-    static Frame51 frame51;
-    static Frame52 frame52;
-    static Frame53 frame53;
-    static Frame54 frame54;
-    static Frame55 frame55;
-    static Frame56 frame56;
-    static Frame57 frame57;
-    static Frame58 frame58;
-    static Frame59 frame59;
-    static Frame60 frame60;
-    static Frame61 frame61;
-    static Frame62 frame62;
-    static Frame63 frame63;
-    static Frame64 frame64;
-    static Frame65 frame65;
-    static Frame66 frame66;
-    static Frame67 frame67;
-    static Frame68 frame68;
-    static Frame69 frame69;
-    static Frame70 frame70;
-    static Frame71 frame71;
-    static Frame72 frame72;
-    static Frame73 frame73;
-    static Frame74 frame74;
-    static Frame75 frame75;
-    static Frame76 frame76;
-    static Frame77 frame77;
-    static Frame78 frame78;
-    static Frame79 frame79;
-    static Frame80 frame80;
-    static Frame81 frame81;
-    static Frame82 frame82;
-    static Frame83 frame83;
-    static Frame84 frame84;
-    static Frame85 frame85;
-    static Frame86 frame86;
-    static Frame87 frame87;
-    static Frame88 frame88;
-    static Frame89 frame89;
-    switch (index) {
-        case 0:
-            data = &frame1;
-            break;
-        case 1:
-            data = &frame2;
-            break;
-        case 2:
-            data = &frame3;
-            break;
-        case 3:
-            data = &frame4;
-            break;
-        case 4:
-            data = &frame5;
-            break;
-        case 5:
-            data = &frame6;
-            break;
-        case 6:
-            data = &frame7;
-            break;
-        case 7:
-            data = &frame8;
-            break;
-        case 8:
-            data = &frame9;
-            break;
-        case 9:
-            data = &frame10;
-            break;
-        case 10:
-            data = &frame11;
-            break;
-        case 11:
-            data = &frame12;
-            break;
-        case 12:
-            data = &frame13;
-            break;
-        case 13:
-            data = &frame14;
-            break;
-        case 14:
-            data = &frame15;
-            break;
-        case 15:
-            data = &frame16;
-            break;
-        case 16:
-            data = &frame17;
-            break;
-        case 17:
-            data = &frame18;
-            break;
-        case 18:
-            data = &frame19;
-            break;
-        case 19:
-            data = &frame20;
-            break;
-        case 20:
-            data = &frame21;
-            break;
-        case 21:
-            data = &frame22;
-            break;
-        case 22:
-            data = &frame23;
-            break;
-        case 23:
-            data = &frame24;
-            break;
-        case 24:
-            data = &frame25;
-            break;
-        case 25:
-            data = &frame26;
-            break;
-        case 26:
-            data = &frame27;
-            break;
-        case 27:
-            data = &frame28;
-            break;
-        case 28:
-            data = &frame29;
-            break;
-        case 29:
-            data = &frame30;
-            break;
-        case 30:
-            data = &frame31;
-            break;
-        case 31:
-            data = &frame32;
-            break;
-        case 32:
-            data = &frame33;
-            break;
-        case 33:
-            data = &frame34;
-            break;
-        case 34:
-            data = &frame35;
-            break;
-        case 35:
-            data = &frame36;
-            break;
-        case 36:
-            data = &frame37;
-            break;
-        case 37:
-            data = &frame38;
-            break;
-        case 38:
-            data = &frame39;
-            break;
-        case 39:
-            data = &frame40;
-            break;
-        case 40:
-            data = &frame41;
-            break;
-        case 41:
-            data = &frame42;
-            break;
-        case 42:
-            data = &frame43;
-            break;
-        case 43:
-            data = &frame44;
-            break;
-        case 44:
-            data = &frame45;
-            break;
-        case 45:
-            data = &frame46;
-            break;
-        case 46:
-            data = &frame47;
-            break;
-        case 47:
-            data = &frame48;
-            break;
-        case 48:
-            data = &frame49;
-            break;
-        case 49:
-            data = &frame50;
-            break;
-        case 50:
-            data = &frame51;
-            break;
-        case 51:
-            data = &frame52;
-            break;
-        case 52:
-            data = &frame53;
-            break;
-        case 53:
-            data = &frame54;
-            break;
-        case 54:
-            data = &frame55;
-            break;
-        case 55:
-            data = &frame56;
-            break;
-        case 56:
-            data = &frame57;
-            break;
-        case 57:
-            data = &frame58;
-            break;
-        case 58:
-            data = &frame59;
-            break;
-        case 59:
-            data = &frame60;
-            break;
-        case 60:
-            data = &frame61;
-            break;
-        case 61:
-            data = &frame62;
-            break;
-        case 62:
-            data = &frame63;
-            break;
-        case 63:
-            data = &frame64;
-            break;
-        case 64:
-            data = &frame65;
-            break;
-        case 65:
-            data = &frame66;
-            break;
-        case 66:
-            data = &frame67;
-            break;
-        case 67:
-            data = &frame68;
-            break;
-        case 68:
-            data = &frame69;
-            break;
-        case 69:
-            data = &frame70;
-            break;
-        case 70:
-            data = &frame71;
-            break;
-        case 71:
-            data = &frame72;
-            break;
-        case 72:
-            data = &frame73;
-            break;
-        case 73:
-            data = &frame74;
-            break;
-        case 74:
-            data = &frame75;
-            break;
-        case 75:
-            data = &frame76;
-            break;
-        case 76:
-            data = &frame77;
-            break;
-        case 77:
-            data = &frame78;
-            break;
-        case 78:
-            data = &frame79;
-            break;
-        case 79:
-            data = &frame80;
-            break;
-        case 80:
-            data = &frame81;
-            break;
-        case 81:
-            data = &frame82;
-            break;
-        case 82:
-            data = &frame83;
-            break;
-        case 83:
-            data = &frame84;
-            break;
-        case 84:
-            data = &frame85;
-            break;
-        case 85:
-            data = &frame86;
-            break;
-        case 86:
-            data = &frame87;
-            break;
-        case 87:
-            data = &frame88;
-            break;
-        case 88:
-            data = &frame89;
-            break;
-        default:
-            data = NULL;
-            break;
+    // event 21_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1 && group_main_engine_player_player_ship_dragon_dragon_movement_1)) goto event_21_85_end;
+        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(3)) == (1))) goto event_21_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.set(5, get_max(3, ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(5)));
     }
-    data->frame = this;
+    event_21_85_end: ;
+}
+void Frames::event_func_21034()
+{
+    // event 22_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1 && group_main_engine_player_player_ship_dragon_dragon_movement_1)) goto event_22_85_end;
+        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(2)) == (1))) goto event_22_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.set(5, get_min(-3, ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(5)));
+    }
+    event_22_85_end: ;
+}
+void Frames::event_func_21035()
+{
+    // event 23_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1 && group_main_engine_player_player_ship_dragon_dragon_movement_1)) goto event_23_85_end;
+        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(1)) == (1))) goto event_23_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.set(6, get_max(3, ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(6)));
+    }
+    event_23_85_end: ;
+}
+void Frames::event_func_21036()
+{
+    // event 24_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1 && group_main_engine_player_player_ship_dragon_dragon_movement_1)) goto event_24_85_end;
+        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(0)) == (1))) goto event_24_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.set(6, get_min(-3, ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(6)));
+    }
+    event_24_85_end: ;
+}
+void Frames::event_func_21037()
+{
+    // event 25_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1 && group_main_engine_player_player_ship_dragon_dragon_movement_1)) goto event_25_85_end;
+        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(3)) == (0))) goto event_25_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(5)) > (0))) goto event_25_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(5)) <= (3))) goto event_25_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.set(5, 0);
+    }
+    event_25_85_end: ;
+}
+void Frames::event_func_21038()
+{
+    // event 26_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1 && group_main_engine_player_player_ship_dragon_dragon_movement_1)) goto event_26_85_end;
+        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(2)) == (0))) goto event_26_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(5)) < (0))) goto event_26_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(5)) >= (-3))) goto event_26_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.set(5, 0);
+    }
+    event_26_85_end: ;
+}
+void Frames::event_func_21039()
+{
+    // event 27_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1 && group_main_engine_player_player_ship_dragon_dragon_movement_1)) goto event_27_85_end;
+        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(1)) == (0))) goto event_27_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(6)) > (0))) goto event_27_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(6)) <= (3))) goto event_27_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.set(6, 0);
+    }
+    event_27_85_end: ;
+}
+void Frames::event_func_21040()
+{
+    // event 28_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1 && group_main_engine_player_player_ship_dragon_dragon_movement_1)) goto event_28_85_end;
+        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(0)) == (0))) goto event_28_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(6)) < (0))) goto event_28_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(6)) >= (-3))) goto event_28_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.set(6, 0);
+    }
+    event_28_85_end: ;
+}
+void Frames::event_func_21041()
+{
+    // event 29_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1 && group_main_engine_player_player_ship_dragon_dragon_movement_1)) goto event_29_85_end;
+        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(10)) == (1))) goto event_29_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(7)) <= (0))) goto event_29_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.set(5, ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(5)*3);
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.set(6, ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(6)*3);
+    }
+    event_29_85_end: ;
+}
+void Frames::event_func_21042()
+{
+    // event 30_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1 && group_main_engine_player_player_ship_dragon_dragon_movement_1)) goto event_30_85_end;
+        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(10)) == (1))) goto event_30_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(7)) <= (0))) goto event_30_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(5)) == (0))) goto event_30_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(6)) == (0))) goto event_30_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.set(5, 9);
+    }
+    event_30_85_end: ;
+}
+void Frames::event_func_21043()
+{
+    // event 31_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1 && group_main_engine_player_player_ship_dragon_dragon_movement_1)) goto event_31_85_end;
+        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(10)) == (1))) goto event_31_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(7)) <= (0))) goto event_31_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.add(7, 30);
+    }
+    event_31_85_end: ;
+}
+void Frames::event_func_21044()
+{
+    // event 32_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1 && group_main_engine_player_player_ship_dragon_dragon_movement_1)) goto event_32_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(7)) > (0))) goto event_32_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.sub(7, 1);
+    }
+    event_32_85_end: ;
+}
+void Frames::event_func_21045()
+{
+    // event 33_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1 && group_main_engine_player_player_ship_dragon_dragon_movement_1)) goto event_33_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(5)) > (3))) goto event_33_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.sub(5, 0.2);
+    }
+    event_33_85_end: ;
+}
+void Frames::event_func_21046()
+{
+    // event 34_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1 && group_main_engine_player_player_ship_dragon_dragon_movement_1)) goto event_34_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(5)) < (-3))) goto event_34_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.add(5, 0.2);
+    }
+    event_34_85_end: ;
+}
+void Frames::event_func_21047()
+{
+    // event 35_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1 && group_main_engine_player_player_ship_dragon_dragon_movement_1)) goto event_35_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(6)) > (3))) goto event_35_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.sub(6, 0.2);
+    }
+    event_35_85_end: ;
+}
+void Frames::event_func_21048()
+{
+    // event 36_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1 && group_main_engine_player_player_ship_dragon_dragon_movement_1)) goto event_36_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(6)) < (-3))) goto event_36_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.add(6, 0.2);
+    }
+    event_36_85_end: ;
+}
+void Frames::event_func_21049()
+{
+    // event 37_85
+    bool or_result_37_85 = false;
+    bool or_temp_result_37_85_0 = false;
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1 && group_main_engine_player_player_ship_dragon_dragon_movement_1)) goto or_event_37_85_0_end;
+        if (!((get_abs(((Active*)get_instance(playerdragonhead_4125_instances, default_active_instance))->alterables->values.get(5))) > (5))) goto or_event_37_85_0_end;
+        or_result_37_85 = true;
+        or_temp_result_37_85_0 = true;
+    }
+    or_event_37_85_0_end: ;
+    // event 37_85
+    bool or_temp_result_37_85_1 = false;
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1 && group_main_engine_player_player_ship_dragon_dragon_movement_1)) goto or_event_37_85_1_end;
+        if (!((get_abs(((Active*)get_instance(playerdragonhead_4125_instances, default_active_instance))->alterables->values.get(6))) > (5))) goto or_event_37_85_1_end;
+        or_result_37_85 = true;
+        or_temp_result_37_85_1 = true;
+        or_event_37_85_1_end: ;
+        if (!or_result_37_85) goto or_final_or_event_37_85_1_end;
+        FrameObject * single_instance_37_85_0; single_instance_37_85_0 = NULL;
+        // select single: true false false
+        playerdragonhead_4125_instances.clear_selection();
+        for (ObjectIterator p_it(playerdragonhead_4125_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_effectspeedline_4303(parent->x + 72, parent->y + 0), parent->layer);
+                if (single_instance_37_85_0 == NULL)
+                    single_instance_37_85_0 = new_obj;
+            }
+        }
+        if (single_instance_37_85_0 == NULL) {
+            single_instance_37_85_0 = add_object(create_effectspeedline_4303(0, 0), 0);
+            single_instance_37_85_0->destroy();
+        }
+        ((Active*)((Active*)single_instance_37_85_0))->alterables->values.set(0, 96);
+        ((Active*)((Active*)single_instance_37_85_0))->alterables->values.set(1, -32+randrange_event(65));
+    }
+    or_final_or_event_37_85_1_end: ;
+}
+void Frames::event_func_21050()
+{
+    // event 38_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto event_38_85_end;
+        effectspeedline_2149_instances.clear_selection();
+        for (ObjectIterator it(effectspeedline_2149_instances); !it.end(); ++it) {
+            ((Active*)*it)->blend_color.set_semi_transparency(get_max(128-((Active*)*it)->alterables->values.get(2)*8, 0));
+        }
+        for (ObjectIterator it(effectspeedline_2149_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.add(2, 1);
+            ((Active*)*it)->set_x(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(0)+((Active*)*it)->alterables->values.get(0));
+            ((Active*)*it)->set_y(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(1)+((Active*)*it)->alterables->values.get(1));
+            ((Active*)*it)->alterables->values.sub(0, 20);
+        }
+    }
+    event_38_85_end: ;
+}
+void Frames::event_func_21051()
+{
+    // event 39_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto event_39_85_end;
+        effectspeedline_2149_instances.clear_selection();
+        for (ObjectIterator it(effectspeedline_2149_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(2)) > (30))) { it.deselect(); continue; }
+        }
+        if (!effectspeedline_2149_instances.has_selection()) goto event_39_85_end;
+        for (ObjectIterator it(effectspeedline_2149_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+    }
+    event_39_85_end: ;
+}
+void Frames::event_func_21052()
+{
+    // event 40_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto event_40_85_end;
+        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(11)) == (1))) goto event_40_85_end;
+        if (!(((Active*)get_instance(playerdragonrider_4126_instances))->alterables->flags.is_off(6))) goto event_40_85_end;
+        if (!((playerfireball_4297_instances.size()) < (9))) goto event_40_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->flags.enable(3);
+    }
+    event_40_85_end: ;
+}
+void Frames::event_func_21053()
+{
+    // event 41_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto event_41_85_end;
+        if (!(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->flags.is_on(3))) goto event_41_85_end;
+        FrameObject * single_instance_41_85_0; single_instance_41_85_0 = NULL;
+        // select single: true false false
+        playerholodragonlaser_4302_instances.clear_selection();
+        for (ObjectIterator p_it(playerholodragonlaser_4302_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_playerfireball_4297(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_41_85_0 == NULL)
+                    single_instance_41_85_0 = new_obj;
+            }
+        }
+        if (single_instance_41_85_0 == NULL) {
+            single_instance_41_85_0 = add_object(create_playerfireball_4297(0, 0), 0);
+            single_instance_41_85_0->destroy();
+        }
+        ((Active*)((Active*)single_instance_41_85_0))->alterables->values.set(0, ((Active*)single_instance_41_85_0)->get_x());
+        ((Active*)((Active*)single_instance_41_85_0))->alterables->values.set(1, ((Active*)single_instance_41_85_0)->get_y());
+        ((Active*)((Active*)single_instance_41_85_0))->alterables->values.set(2, 7);
+        ((Active*)((Active*)single_instance_41_85_0))->alterables->values.set(3, -3);
+    }
+    event_41_85_end: ;
+}
+void Frames::event_func_21054()
+{
+    // event 42_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto event_42_85_end;
+        if (!(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->flags.is_on(3))) goto event_42_85_end;
+        FrameObject * single_instance_42_85_0; single_instance_42_85_0 = NULL;
+        // select single: true false false
+        playerholodragonlaser_4302_instances.clear_selection();
+        for (ObjectIterator p_it(playerholodragonlaser_4302_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_playerfireball_4297(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_42_85_0 == NULL)
+                    single_instance_42_85_0 = new_obj;
+            }
+        }
+        if (single_instance_42_85_0 == NULL) {
+            single_instance_42_85_0 = add_object(create_playerfireball_4297(0, 0), 0);
+            single_instance_42_85_0->destroy();
+        }
+        ((Active*)((Active*)single_instance_42_85_0))->alterables->values.set(0, ((Active*)single_instance_42_85_0)->get_x());
+        ((Active*)((Active*)single_instance_42_85_0))->alterables->values.set(1, ((Active*)single_instance_42_85_0)->get_y());
+        ((Active*)((Active*)single_instance_42_85_0))->alterables->values.set(2, 8);
+        ((Active*)((Active*)single_instance_42_85_0))->alterables->values.set(3, 0);
+    }
+    event_42_85_end: ;
+}
+void Frames::event_func_21055()
+{
+    // event 43_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto event_43_85_end;
+        if (!(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->flags.is_on(3))) goto event_43_85_end;
+        FrameObject * single_instance_43_85_0; single_instance_43_85_0 = NULL;
+        // select single: true false false
+        playerholodragonlaser_4302_instances.clear_selection();
+        for (ObjectIterator p_it(playerholodragonlaser_4302_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_playerfireball_4297(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_43_85_0 == NULL)
+                    single_instance_43_85_0 = new_obj;
+            }
+        }
+        if (single_instance_43_85_0 == NULL) {
+            single_instance_43_85_0 = add_object(create_playerfireball_4297(0, 0), 0);
+            single_instance_43_85_0->destroy();
+        }
+        ((Active*)((Active*)single_instance_43_85_0))->alterables->values.set(0, ((Active*)single_instance_43_85_0)->get_x());
+        ((Active*)((Active*)single_instance_43_85_0))->alterables->values.set(1, ((Active*)single_instance_43_85_0)->get_y());
+        ((Active*)((Active*)single_instance_43_85_0))->alterables->values.set(2, 7);
+        ((Active*)((Active*)single_instance_43_85_0))->alterables->values.set(3, 3);
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->flags.disable(3);
+    }
+    event_43_85_end: ;
+}
+void Frames::event_func_21056()
+{
+    // event 44_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto event_44_85_end;
+        playerholodragonlaser_4302_instances.clear_selection();
+        for (ObjectIterator it(playerholodragonlaser_4302_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_x(((Active*)get_instance(playerdragonhead_4125_instances))->get_x()+12);
+            ((Active*)*it)->set_y(((Active*)get_instance(playerdragonhead_4125_instances))->get_y()+cos_deg(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(2))*4+8);
+        }
+        playerfireball_4297_instances.clear_selection();
+        for (ObjectIterator it(playerfireball_4297_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_x(((Active*)*it)->alterables->values.get(0));
+            ((Active*)*it)->set_y(((Active*)*it)->alterables->values.get(1));
+            ((Active*)*it)->alterables->values.add(0, ((Active*)*it)->alterables->values.get(2));
+            ((Active*)*it)->alterables->values.add(1, ((Active*)*it)->alterables->values.get(3));
+        }
+    }
+    event_44_85_end: ;
+}
+void Frames::event_func_21057()
+{
+    // event 45_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto event_45_85_end;
+        playerfireball_4297_instances.clear_selection();
+        for (ObjectIterator it(playerfireball_4297_instances); !it.end(); ++it) {
+            if (!(((Active*)(*it))->is_near_border(-40))) { it.deselect(); continue; }
+        }
+        if (!playerfireball_4297_instances.has_selection()) goto event_45_85_end;
+        for (ObjectIterator it(playerfireball_4297_instances); !it.end(); ++it) {
+            ((Active*)*it)->destroy();
+        }
+    }
+    event_45_85_end: ;
+}
+void Frames::event_func_21058()
+{
+    // event 46_85
+    bool or_result_46_85 = false;
+    bool or_temp_result_46_85_0 = false;
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto or_event_46_85_0_end;
+        playerinput_19_instances.clear_selection();
+        for (ObjectIterator it(playerinput_19_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(13)) == (0))) { it.deselect(); continue; }
+        }
+        if (!playerinput_19_instances.has_selection()) goto or_event_46_85_0_end;
+        or_result_46_85 = true;
+        or_temp_result_46_85_0 = true;
+    }
+    or_event_46_85_0_end: ;
+    playerinput_19_instances.clear_saved_selection();
+    if (or_temp_result_46_85_0) {
+        playerinput_19_instances.save_selection();
+    }
+    // event 46_85
+    bool or_temp_result_46_85_1 = false;
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto or_event_46_85_1_end;
+        playerdragonrider_4126_instances.clear_selection();
+        for (ObjectIterator it(playerdragonrider_4126_instances); !it.end(); ++it) {
+            if (!(((Active*)(*it))->alterables->flags.is_on(6))) { it.deselect(); continue; }
+        }
+        if (!playerdragonrider_4126_instances.has_selection()) goto or_event_46_85_1_end;
+        or_result_46_85 = true;
+        or_temp_result_46_85_1 = true;
+        or_event_46_85_1_end: ;
+        playerdragonrider_4126_instances.clear_saved_selection();
+        if (or_temp_result_46_85_1) {
+            playerdragonrider_4126_instances.save_selection();
+        }
+        if (!or_result_46_85) goto or_final_or_event_46_85_1_end;
+        playerdragonrider_4126_instances.empty_selection();
+        playerinput_19_instances.empty_selection();
+        if (or_temp_result_46_85_0) {
+            playerinput_19_instances.restore_selection();
+        }
+        if (or_temp_result_46_85_1) {
+            playerdragonrider_4126_instances.restore_selection();
+        }
+        playerholodragonlaser_4302_instances.clear_selection();
+        for (ObjectIterator it(playerholodragonlaser_4302_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_visible(false);
+        }
+        playerdragonhead_4125_instances.clear_selection();
+        for (ObjectIterator it(playerdragonhead_4125_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(3, get_max(((Active*)*it)->alterables->values.get(3)-0.2, 0));
+            ((Active*)*it)->alterables->values.set(4, get_min(((Active*)*it)->alterables->values.get(4)+2, 150));
+            ((Active*)*it)->alterables->flags.disable(2);
+        }
+    }
+    or_final_or_event_46_85_1_end: ;
+}
+void Frames::event_func_21059()
+{
+    // event 47_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto event_47_85_end;
+        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(13)) == (1))) goto event_47_85_end;
+        if (!(((Active*)get_instance(playerdragonrider_4126_instances))->alterables->flags.is_off(6))) goto event_47_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.set(3, get_min(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(3)+0.2, 2));
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->flags.enable(1);
+    }
+    event_47_85_end: ;
+}
+void Frames::event_func_21060()
+{
+    // event 48_85
+    {
+        if (!(group_main_engine_1 && group_main_engine_player_player_ship_dragon_1)) goto event_48_85_end;
+        if (!((((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(3)) >= (2))) goto event_48_85_end;
+        ((Active*)get_instance(playerdragonhead_4125_instances))->set_direction(1);
+        ((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.set(4, get_max(((Active*)get_instance(playerdragonhead_4125_instances))->alterables->values.get(4)-1, 20));
+        playerholodragonlaser_4302_instances.clear_selection();
+        for (ObjectIterator it(playerholodragonlaser_4302_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_visible(true);
+        }
+    }
+    event_48_85_end: ;
 }

@@ -5,2255 +5,1280 @@
 #include "objects.h"
 #include "bitarray.h"
 
-void Frames::event_func_12837()
-{
-    // event 1863_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_0_moving_1)) goto event_1863_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(8)) == (-1))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1863_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, get_max(((Active*)*it)->alterables->values.get(2)-0.1, -5));
-            ((Active*)*it)->alterables->values.set(7, -1);
-        }
-    }
-    event_1863_58_end: ;
-}
-void Frames::event_func_12838()
-{
-    // event 1864_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_0_moving_1)) goto event_1864_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(8)) == (1))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(2)) >= (0))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(2)) < (2))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1864_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, 2);
-        }
-    }
-    event_1864_58_end: ;
-}
-void Frames::event_func_12839()
-{
-    // event 1865_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_0_moving_1)) goto event_1865_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(8)) == (1))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(2)) < (0))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1865_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, get_min(((Active*)*it)->alterables->values.get(2)+0.2, 5));
-            ((Active*)*it)->alterables->values.set(7, 1);
-        }
-    }
-    event_1865_58_end: ;
-}
-void Frames::event_func_12840()
-{
-    // event 1866_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_0_moving_1)) goto event_1866_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(8)) == (1))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1866_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, get_min(((Active*)*it)->alterables->values.get(2)+0.1, 5));
-            ((Active*)*it)->alterables->values.set(7, 1);
-        }
-    }
-    event_1866_58_end: ;
-}
-void Frames::event_func_12841()
-{
-    // event 1867_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_0_moving_1)) goto event_1867_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(8)) == (0))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(2)) < (0))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1867_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, get_min(((Active*)*it)->alterables->values.get(2)+0.2, 0));
-        }
-    }
-    event_1867_58_end: ;
-}
-void Frames::event_func_12842()
-{
-    // event 1868_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_0_moving_1)) goto event_1868_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(8)) == (0))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(2)) > (0))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1868_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, get_max(((Active*)*it)->alterables->values.get(2)-0.2, 0));
-        }
-    }
-    event_1868_58_end: ;
-}
-void Frames::event_func_12843()
-{
-    // event 1869_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_0_moving_1)) goto event_1869_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(11)) == (0))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1869_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(11, 90);
-        }
-    }
-    event_1869_58_end: ;
-}
-void Frames::event_func_12844()
-{
-    // event 1870_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_0_moving_1)) goto event_1870_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(11)) > (0))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1870_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(11, 1);
-        }
-    }
-    event_1870_58_end: ;
-}
-void Frames::event_func_12845()
-{
-    // event 1871_58
-    bool or_result_1871_58 = false;
-    bool or_temp_result_1871_58_0 = false;
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_0_moving_1)) goto or_event_1871_58_0_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(11)) > (0))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(0)) > (((Active*)get_instance(player_389_instances, default_active_instance))->get_x()+300))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto or_event_1871_58_0_end;
-        or_result_1871_58 = true;
-        or_temp_result_1871_58_0 = true;
-    }
-    or_event_1871_58_0_end: ;
-    bossspademask_2231_instances.clear_saved_selection();
-    if (or_temp_result_1871_58_0) {
-        bossspademask_2231_instances.save_selection();
-    }
-    // event 1871_58
-    bool or_temp_result_1871_58_1 = false;
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_0_moving_1)) goto or_event_1871_58_1_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(11)) > (0))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(0)) < (((Active*)get_instance(player_389_instances, default_active_instance))->get_x()-300))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto or_event_1871_58_1_end;
-        or_result_1871_58 = true;
-        or_temp_result_1871_58_1 = true;
-        or_event_1871_58_1_end: ;
-        if (or_temp_result_1871_58_1) {
-            bossspademask_2231_instances.save_selection();
-        }
-        if (!or_result_1871_58) goto or_final_or_event_1871_58_1_end;
-        bossspademask_2231_instances.empty_selection();
-        if (or_temp_result_1871_58_0 || or_temp_result_1871_58_1) {
-            bossspademask_2231_instances.restore_selection();
-        }
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(11, 4);
-        }
-    }
-    or_final_or_event_1871_58_1_end: ;
-}
-void Frames::event_func_12846()
-{
-    // event 1872_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_0_moving_1)) goto event_1872_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(11)) > (120))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1872_58_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(12)) != (9))) goto event_1872_58_end;
-        if (!((((Active*)get_instance(player_389_instances))->get_x()) > (((Active*)get_instance(cameralimitbossleft_421_instances, default_active_instance))->get_x()+200))) goto event_1872_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) >= (((Active*)get_instance(player_389_instances))->get_x()))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1872_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(5, 2);
-            ((Active*)*it)->alterables->values.set(3, -8);
-            ((Active*)*it)->alterables->values.set(11, 0);
-        }
-        media.play_id(SOUND_COMMON_JUMP_8, -1, 1);
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(7, -1);
-        }
-    }
-    event_1872_58_end: ;
-}
-void Frames::event_func_12847()
-{
-    // event 1873_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_0_moving_1)) goto event_1873_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(11)) > (120))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1873_58_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(12)) != (9))) goto event_1873_58_end;
-        if (!((((Active*)get_instance(player_389_instances))->get_x()) > (((Active*)get_instance(cameralimitbossleft_421_instances, default_active_instance))->get_x()+200))) goto event_1873_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) < (((Active*)get_instance(player_389_instances))->get_x()))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1873_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(5, 2);
-            ((Active*)*it)->alterables->values.set(3, -8);
-            ((Active*)*it)->alterables->values.set(11, 0);
-        }
-        media.play_id(SOUND_COMMON_JUMP_8, -1, 1);
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(7, 1);
-        }
-    }
-    event_1873_58_end: ;
-}
-void Frames::event_func_12848()
-{
-    // event 1874_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_0_moving_1)) goto event_1874_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(1)) >= (((Active*)*it)->alterables->values.get(4)))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(8)) == (0))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(2)) == (0))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1874_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(0);
-            ((Active*)*it)->restore_frame();
-            ((Active*)*it)->restore_speed();
-        }
-    }
-    event_1874_58_end: ;
-}
-void Frames::event_func_12849()
-{
-    // event 1875_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_0_moving_1)) goto event_1875_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(1)) >= (((Active*)*it)->alterables->values.get(4)))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1875_58_end;
-        if (!((get_abs(((Active*)get_single(bossspademask_2231_instances, default_active_instance))->alterables->values.get(2))) > (0))) goto event_1875_58_end;
-        if (!((get_abs(((Active*)get_single(bossspademask_2231_instances, default_active_instance))->alterables->values.get(2))) < (5))) goto event_1875_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(1);
-            ((Active*)*it)->force_speed(14+get_abs(((Active*)get_single(bossspademask_2231_instances, it.current_index, default_active_instance))->alterables->values.get(2))*5);
-            ((Active*)*it)->restore_frame();
-        }
-    }
-    event_1875_58_end: ;
-}
-void Frames::event_func_12850()
-{
-    // event 1876_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_0_moving_1)) goto event_1876_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(1)) >= (((Active*)*it)->alterables->values.get(4)))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1876_58_end;
-        if (!((get_abs(((Active*)get_single(bossspademask_2231_instances, default_active_instance))->alterables->values.get(2))) >= (5))) goto event_1876_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(2);
-            ((Active*)*it)->force_speed(27+get_abs(((Active*)get_single(bossspademask_2231_instances, it.current_index, default_active_instance))->alterables->values.get(2))*2);
-            ((Active*)*it)->restore_frame();
-        }
-    }
-    event_1876_58_end: ;
-}
-void Frames::event_func_12851()
-{
-    // event 1877_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1)) goto event_1877_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) == (1))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1877_58_end;
-        if (!group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_1_punch_combo_1) {
-            group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_1_punch_combo_1 = true;
-        }
-    }
-    event_1877_58_end: ;
-}
-void Frames::event_func_12852()
-{
-    // event 1878_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1)) goto event_1878_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) == (2))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1878_58_end;
-        if (!group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_2_jump_1) {
-            group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_2_jump_1 = true;
-        }
-    }
-    event_1878_58_end: ;
-}
-void Frames::event_func_12853()
-{
-    // event 1879_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_2_jump_1)) goto event_1879_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(24);
-            ((Active*)*it)->restore_frame();
-            ((Active*)*it)->restore_speed();
-        }
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(3, get_min(((Active*)*it)->alterables->values.get(3)+0.3, 15));
-        }
-    }
-    event_1879_58_end: ;
-}
-void Frames::event_func_12854()
-{
-    // event 1880_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_2_jump_1)) goto event_1880_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(8)) == (0))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1880_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(8, randrange(2)*2-1);
-        }
-    }
-    event_1880_58_end: ;
-}
-void Frames::event_func_12855()
-{
-    // event 1881_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_2_jump_1)) goto event_1881_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(8)) == (-1))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1881_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, get_max(((Active*)*it)->alterables->values.get(2)-0.1, -5));
-            ((Active*)*it)->alterables->values.set(7, -1);
-        }
-    }
-    event_1881_58_end: ;
-}
-void Frames::event_func_12856()
-{
-    // event 1882_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_2_jump_1)) goto event_1882_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(8)) == (1))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1882_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, get_min(((Active*)*it)->alterables->values.get(2)+0.1, 5));
-            ((Active*)*it)->alterables->values.set(7, 1);
-        }
-    }
-    event_1882_58_end: ;
-}
-void Frames::event_func_12857()
-{
-    // event 1883_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_2_jump_1)) goto event_1883_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(12)) <= (0))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(3)) >= (-2))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1883_58_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(12)) != (9))) goto event_1883_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) >= (((Active*)get_instance(player_389_instances))->get_x()))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1883_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(12, 1);
-            ((Active*)*it)->alterables->values.set(3, get_min(((Active*)*it)->alterables->values.get(3), -5));
-            ((Active*)*it)->alterables->values.set(5, 5);
-            ((Active*)*it)->alterables->values.set(9, 0);
-            ((Active*)*it)->alterables->values.set(2, ((Active*)*it)->alterables->values.get(7)*3);
-            ((Active*)*it)->alterables->values.set(7, -1);
-        }
-    }
-    event_1883_58_end: ;
-}
-void Frames::event_func_12858()
-{
-    // event 1884_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_2_jump_1)) goto event_1884_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(12)) <= (0))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(3)) >= (-2))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1884_58_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(12)) != (9))) goto event_1884_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) < (((Active*)get_instance(player_389_instances))->get_x()))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1884_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(12, 1);
-            ((Active*)*it)->alterables->values.set(3, get_min(((Active*)*it)->alterables->values.get(3), -5));
-            ((Active*)*it)->alterables->values.set(5, 5);
-            ((Active*)*it)->alterables->values.set(9, 0);
-            ((Active*)*it)->alterables->values.set(2, ((Active*)*it)->alterables->values.get(7)*3);
-            ((Active*)*it)->alterables->values.set(7, 1);
-        }
-    }
-    event_1884_58_end: ;
-}
-void Frames::event_func_12859()
-{
-    // event 1885_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_2_jump_1)) goto event_1885_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) == (2))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(3)) >= (0))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(1)) >= (((Active*)*it)->alterables->values.get(4)))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(0)) > (((Active*)get_instance(player_389_instances))->get_x()-300))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(0)) < (((Active*)get_instance(player_389_instances))->get_x()+300))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1885_58_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(12)) != (9))) goto event_1885_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(1, ((Active*)*it)->alterables->values.get(4));
-            ((Active*)*it)->alterables->values.set(5, 4);
-            ((Active*)*it)->alterables->values.set(3, 0);
-        }
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(0);
-        }
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(11, 0);
-            ((Active*)*it)->alterables->values.set(10, 0);
-        }
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(0, 0);
-            ((Active*)*it)->alterables->values.set(1, 3);
-        }
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.sub(12, 1);
-        }
-    }
-    event_1885_58_end: ;
-}
-void Frames::event_func_12860()
-{
-    // event 1886_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_2_jump_1)) goto event_1886_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) == (2))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(3)) >= (0))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(1)) >= (((Active*)*it)->alterables->values.get(4)))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1886_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(1, ((Active*)*it)->alterables->values.get(4));
-            ((Active*)*it)->alterables->values.set(5, 0);
-            ((Active*)*it)->alterables->values.set(3, 0);
-        }
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(0);
-        }
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(11, 0);
-            ((Active*)*it)->alterables->values.set(10, 0);
-        }
-    }
-    event_1886_58_end: ;
-}
-void Frames::event_func_12861()
-{
-    // event 1887_58
-    bool or_result_1887_58 = false;
-    bool or_temp_result_1887_58_0 = false;
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_2_jump_1)) goto or_event_1887_58_0_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) == (2))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(10)) < (2))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(3)) >= (-2))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto or_event_1887_58_0_end;
-        or_result_1887_58 = true;
-        or_temp_result_1887_58_0 = true;
-    }
-    or_event_1887_58_0_end: ;
-    bossspademask_2231_instances.clear_saved_selection();
-    if (or_temp_result_1887_58_0) {
-        bossspademask_2231_instances.save_selection();
-    }
-    // event 1887_58
-    bool or_temp_result_1887_58_1 = false;
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_2_jump_1)) goto or_event_1887_58_1_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) == (2))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(10)) < (2))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(3)) >= (-6))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(1)) < (((Active*)get_instance(player_389_instances, default_active_instance))->get_y()))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(12)) > (0))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto or_event_1887_58_1_end;
-        or_result_1887_58 = true;
-        or_temp_result_1887_58_1 = true;
-        or_event_1887_58_1_end: ;
-        if (or_temp_result_1887_58_1) {
-            bossspademask_2231_instances.save_selection();
-        }
-        if (!or_result_1887_58) goto or_final_or_event_1887_58_1_end;
-        bossspademask_2231_instances.empty_selection();
-        if (or_temp_result_1887_58_0 || or_temp_result_1887_58_1) {
-            bossspademask_2231_instances.restore_selection();
-        }
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(5, 3);
-            ((Active*)*it)->alterables->values.set(3, 0);
-        }
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_frame(0);
-            ((Active*)*it)->restore_frame();
-        }
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(10, 1);
-        }
-    }
-    or_final_or_event_1887_58_1_end: ;
-}
-void Frames::event_func_12862()
-{
-    // event 1888_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1)) goto event_1888_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) == (3))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1888_58_end;
-        if (!group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_3_flash_step_1) {
-            group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_3_flash_step_1 = true;
-        }
-    }
-    event_1888_58_end: ;
-}
-void Frames::event_func_12863()
-{
-    // event 1889_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_3_flash_step_1)) goto event_1889_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(9, 1);
-        }
-    }
-    event_1889_58_end: ;
-}
-void Frames::event_func_12864()
-{
-    // event 1890_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_3_flash_step_1)) goto event_1890_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(9)) == (5))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1890_58_end;
-        FrameObject * single_instance_1890_58_0; single_instance_1890_58_0 = NULL;
-        // select single: true false false
-        for (ObjectIterator p_it(bossspademask_2231_instances); !p_it.end(); ++p_it) {
-            FrameObject * parent = ((Active*)*p_it);
-            {
-                FrameObject * new_obj;
-                new_obj = add_object(create_effectsexplosion01_309(parent->x + 0, parent->y + -12), parent->layer);
-                if (single_instance_1890_58_0 == NULL)
-                    single_instance_1890_58_0 = new_obj;
-            }
-        }
-        media.play_id(SOUND_SPADE_DASH_155, -1, 1);
-    }
-    event_1890_58_end: ;
-}
-void Frames::event_func_12865()
-{
-    // event 1891_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_3_flash_step_1)) goto event_1891_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(9)) > (5))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1891_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(29);
-        }
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, ((Active*)*it)->alterables->values.get(7)*15);
-        }
-    }
-    event_1891_58_end: ;
-}
-void Frames::event_func_12866()
-{
-    // event 1892_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_3_flash_step_1)) goto event_1892_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(9)) > (5))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1892_58_end;
-        if (!((((Active*)get_single(bossspademask_2231_instances, default_active_instance))->alterables->values.get(9)%math_helper%2) == (1))) goto event_1892_58_end;
-        FrameObject * single_instance_1892_58_0; single_instance_1892_58_0 = NULL;
-        // select single: true false false
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator p_it(bossspade_2194_instances); !p_it.end(); ++p_it) {
-            FrameObject * parent = ((Active*)*p_it);
-            {
-                FrameObject * new_obj;
-                new_obj = add_object(create_effectsspadeimage_321(parent->x + 0, parent->y + 0), parent->layer);
-                if (single_instance_1892_58_0 == NULL)
-                    single_instance_1892_58_0 = new_obj;
-            }
-        }
-        ((Active*)((Active*)single_instance_1892_58_0))->set_direction(((Active*)get_single(bossspade_2194_instances, default_active_instance))->get_direction());
-        ((Active*)single_instance_1892_58_0)->move_back(((Active*)get_single(bossspade_2194_instances)));
-    }
-    event_1892_58_end: ;
-}
-void Frames::event_func_12867()
-{
-    // event 1893_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_3_flash_step_1)) goto event_1893_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(9)) > (13))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1893_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(24);
-            ((Active*)*it)->force_frame(3);
-            ((Active*)*it)->restore_frame();
-        }
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(5, 2);
-            ((Active*)*it)->alterables->values.set(2, get_min(5, get_max(-5, ((Active*)*it)->alterables->values.get(2))));
-            ((Active*)*it)->alterables->values.set(9, 0);
-        }
-    }
-    event_1893_58_end: ;
-}
-void Frames::event_func_12868()
-{
-    // event 1894_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1)) goto event_1894_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) == (4))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1894_58_end;
-        if (!group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_4_card_throw_1) {
-            group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_4_card_throw_1 = true;
-        }
-    }
-    event_1894_58_end: ;
-}
-void Frames::event_func_12869()
-{
-    // event 1895_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_4_card_throw_1)) goto event_1895_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (((Active*)(*it))->test_animation(25)) { it.deselect(); continue; }
-            if (((Active*)(*it))->test_animation(26)) { it.deselect(); continue; }
-            if (((Active*)(*it))->test_animation(28)) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(0)) <= (0))) { it.deselect(); continue; }
-        }
-        if (!bossspade_2194_instances.has_selection()) goto event_1895_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) >= (((Active*)get_instance(player_389_instances))->get_x()))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1895_58_end;
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(26);
-        }
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(7, -1);
-        }
-    }
-    event_1895_58_end: ;
-}
-void Frames::event_func_12870()
-{
-    // event 1896_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_4_card_throw_1)) goto event_1896_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (((Active*)(*it))->test_animation(25)) { it.deselect(); continue; }
-            if (((Active*)(*it))->test_animation(26)) { it.deselect(); continue; }
-            if (((Active*)(*it))->test_animation(28)) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(0)) <= (0))) { it.deselect(); continue; }
-        }
-        if (!bossspade_2194_instances.has_selection()) goto event_1896_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) < (((Active*)get_instance(player_389_instances))->get_x()))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1896_58_end;
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(26);
-        }
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(7, 1);
-        }
-    }
-    event_1896_58_end: ;
-}
-void Frames::event_func_12871()
-{
-    // event 1897_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_4_card_throw_1)) goto event_1897_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(2)) < (0))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1897_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, get_min(((Active*)*it)->alterables->values.get(2)+0.2, 0));
-        }
-    }
-    event_1897_58_end: ;
-}
-void Frames::event_func_12872()
-{
-    // event 1898_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_4_card_throw_1)) goto event_1898_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(2)) > (0))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1898_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, get_max(((Active*)*it)->alterables->values.get(2)-0.2, 0));
-        }
-    }
-    event_1898_58_end: ;
-}
-void Frames::event_func_12873()
-{
-    // event 1899_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_4_card_throw_1)) goto event_1899_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->get_frame()) < (2))) { it.deselect(); continue; }
-        }
-        if (!bossspade_2194_instances.has_selection()) goto event_1899_58_end;
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(0, 0);
-        }
-    }
-    event_1899_58_end: ;
-}
-void Frames::event_func_12874()
-{
-    // event 1900_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_4_card_throw_1)) goto event_1900_58_end;
-        if (!((global_values->get(3)%math_helper%(3-get_floor(((Active*)get_instance(bossspade_2194_instances, default_active_instance))->alterables->values.get(1)*0.25))) == (0))) goto event_1900_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->get_frame()) >= (2))) { it.deselect(); continue; }
-        }
-        if (!bossspade_2194_instances.has_selection()) goto event_1900_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(7)) == (1))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1900_58_end;
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) < (((Active*)*it)->alterables->values.get(1)*10))) { it.deselect(); continue; }
-        }
-        if (!bossspade_2194_instances.has_selection()) goto event_1900_58_end;
-        media.play_id(SOUND_SPADE_DRAW_71, -1, 1);
-        FrameObject * single_instance_1900_58_0; single_instance_1900_58_0 = NULL;
-        // select single: true false false
-        for (ObjectIterator p_it(bossspade_2194_instances); !p_it.end(); ++p_it) {
-            FrameObject * parent = ((Active*)*p_it);
-            {
-                FrameObject * new_obj;
-                new_obj = add_object(create_bossspadecard_2128(parent->get_action_x() - parent->layer->off_x + 0, parent->get_action_y() - parent->layer->off_y + 0), parent->layer);
-                if (single_instance_1900_58_0 == NULL)
-                    single_instance_1900_58_0 = new_obj;
-            }
-        }
-        ((Active*)((Active*)single_instance_1900_58_0))->alterables->values.set(0, ((Active*)single_instance_1900_58_0)->get_x());
-        ((Active*)((Active*)single_instance_1900_58_0))->alterables->values.set(1, ((Active*)single_instance_1900_58_0)->get_y());
-        ((Active*)((Active*)single_instance_1900_58_0))->alterables->values.set(2, cos_deg(0+((Active*)get_single(bossspade_2194_instances, default_active_instance))->alterables->values.get(1)*2-((Active*)get_single(bossspade_2194_instances, default_active_instance))->alterables->values.get(0))*(8+((Active*)get_single(bossspademask_2231_instances, default_active_instance))->alterables->values.get(2)*0.5)*((Active*)get_single(bossspademask_2231_instances, default_active_instance))->alterables->values.get(7));
-        ((Active*)((Active*)single_instance_1900_58_0))->alterables->values.set(3, sin_deg(0-0+((Active*)get_single(bossspade_2194_instances, default_active_instance))->alterables->values.get(1)*2-((Active*)get_single(bossspade_2194_instances, default_active_instance))->alterables->values.get(0))*(8+((Active*)get_single(bossspademask_2231_instances, default_active_instance))->alterables->values.get(2)*0.5)*((Active*)get_single(bossspademask_2231_instances, default_active_instance))->alterables->values.get(7));
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(0, 10);
-        }
-        ((Active*)((Active*)single_instance_1900_58_0))->set_layer(((Active*)get_single(bossspade_2194_instances, default_active_instance))->layer->index+1-1);
-        ((Active*)((Active*)single_instance_1900_58_0))->alterables->values.set(8, ((Active*)single_instance_1900_58_0)->alterables->values.get(8)+((Active*)get_single(bossspade_2194_instances, default_active_instance))->alterables->flags.get(1)*2);
-    }
-    event_1900_58_end: ;
-}
 void Frames::event_func_12875()
 {
-    // event 1901_58
+    // event 2170_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_4_card_throw_1)) goto event_1901_58_end;
-        if (!((global_values->get(3)%math_helper%(3-get_floor(((Active*)get_instance(bossspade_2194_instances, default_active_instance))->alterables->values.get(1)*0.25))) == (0))) goto event_1901_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->get_frame()) >= (2))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_2170_58_end;
+        if (!((global_values->get(4)) >= (5))) goto event_2170_58_end;
+        controllermusic_136_instances.clear_selection();
+        for (ObjectIterator it(controllermusic_136_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(0, 0);
+            ((Active*)*it)->alterables->values.set(1, 0);
         }
-        if (!bossspade_2194_instances.has_selection()) goto event_1901_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(7)) != (1))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1901_58_end;
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) < (((Active*)*it)->alterables->values.get(1)*10))) { it.deselect(); continue; }
-        }
-        if (!bossspade_2194_instances.has_selection()) goto event_1901_58_end;
-        FrameObject * single_instance_1901_58_0; single_instance_1901_58_0 = NULL;
-        // select single: true false false
-        for (ObjectIterator p_it(bossspade_2194_instances); !p_it.end(); ++p_it) {
-            FrameObject * parent = ((Active*)*p_it);
-            {
-                FrameObject * new_obj;
-                new_obj = add_object(create_bossspadecard_2128(parent->get_action_x() - parent->layer->off_x + 0, parent->get_action_y() - parent->layer->off_y + 0), parent->layer);
-                if (single_instance_1901_58_0 == NULL)
-                    single_instance_1901_58_0 = new_obj;
-            }
-        }
-        ((Active*)((Active*)single_instance_1901_58_0))->alterables->values.set(0, ((Active*)single_instance_1901_58_0)->get_x());
-        ((Active*)((Active*)single_instance_1901_58_0))->alterables->values.set(1, ((Active*)single_instance_1901_58_0)->get_y());
-        ((Active*)((Active*)single_instance_1901_58_0))->alterables->values.set(2, cos_deg(0+((Active*)get_single(bossspade_2194_instances, default_active_instance))->alterables->values.get(1)*-2+((Active*)get_single(bossspade_2194_instances, default_active_instance))->alterables->values.get(0))*(8+((Active*)get_single(bossspademask_2231_instances, default_active_instance))->alterables->values.get(2)*-0.5)*((Active*)get_single(bossspademask_2231_instances, default_active_instance))->alterables->values.get(7));
-        media.play_id(SOUND_SPADE_DRAW_71, -1, 1);
-        ((Active*)((Active*)single_instance_1901_58_0))->alterables->values.set(3, sin_deg(0-0+((Active*)get_single(bossspade_2194_instances, default_active_instance))->alterables->values.get(1)*-2+((Active*)get_single(bossspade_2194_instances, default_active_instance))->alterables->values.get(0))*(8+((Active*)get_single(bossspademask_2231_instances, default_active_instance))->alterables->values.get(2)*-0.5)*((Active*)get_single(bossspademask_2231_instances, default_active_instance))->alterables->values.get(7));
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(0, 10);
-        }
-        ((Active*)((Active*)single_instance_1901_58_0))->set_layer(((Active*)get_single(bossspade_2194_instances, default_active_instance))->layer->index+1-1);
-        ((Active*)((Active*)single_instance_1901_58_0))->alterables->values.set(8, ((Active*)single_instance_1901_58_0)->alterables->values.get(8)+((Active*)get_single(bossspade_2194_instances, default_active_instance))->alterables->flags.get(1)*2);
+        media.play(str_data_bgm_m_boss2_ogg_127, 32-1, ((Active*)get_single(controllermusic_136_instances, default_active_instance))->alterables->values.get(2));
     }
-    event_1901_58_end: ;
+    event_2170_58_end: ;
+}
+void Frames::loop_play_music_4_58()
+{
+    event_func_12874();
+    event_func_12875();
 }
 void Frames::event_func_12876()
 {
-    // event 1902_58
+    // event 1731_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_4_card_throw_1)) goto event_1902_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->is_animation_finished(25))) { it.deselect(); continue; }
-        }
-        if (!bossspade_2194_instances.has_selection()) goto event_1902_58_end;
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(24);
-            ((Active*)*it)->force_frame(6);
-            ((Active*)*it)->restore_frame();
-        }
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_cutscenes_asking_spade_for_help_1 && group_main_engine_level_specific_methods_cutscenes_asking_spade_for_help_dialog_system_dialog_voices_voice_acting_1)) goto event_1731_58_end;
+        if (!((global_values->get(26)) == (0))) goto event_1731_58_end;
+        if (!((((Active*)get_instance(dialogbox_583_instances))->alterables->values.get(8)) == (0))) goto event_1731_58_end;
+        media.play(str_data_voices_88+global_strings->get(11)+str__89+mid_string(((Active*)get_instance(dialogbox_583_instances))->alterables->strings.get(0), 6, 2)+str__89+mid_string(((Active*)get_instance(dialogbox_583_instances))->alterables->strings.get(0), 6, 8)+str_ogg_90, 20-1);
     }
-    event_1902_58_end: ;
+    event_1731_58_end: ;
 }
 void Frames::event_func_12877()
 {
-    // event 1903_58
+    // event 1732_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_4_card_throw_1)) goto event_1903_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->is_animation_finished(26))) { it.deselect(); continue; }
-        }
-        if (!bossspade_2194_instances.has_selection()) goto event_1903_58_end;
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(24);
-            ((Active*)*it)->force_frame(6);
-            ((Active*)*it)->restore_frame();
-        }
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_cutscenes_asking_spade_for_help_1 && group_main_engine_level_specific_methods_cutscenes_asking_spade_for_help_dialog_system_dialog_voices_voice_acting_1)) goto event_1732_58_end;
+        ((Active*)get_instance(dialogbox_583_instances))->alterables->values.set(9, 0);
     }
-    event_1903_58_end: ;
+    event_1732_58_end: ;
 }
 void Frames::event_func_12878()
 {
-    // event 1904_58
+    // event 1733_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_4_card_throw_1)) goto event_1904_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->is_animation_finished(28))) { it.deselect(); continue; }
-        }
-        if (!bossspade_2194_instances.has_selection()) goto event_1904_58_end;
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(24);
-            ((Active*)*it)->force_frame(6);
-            ((Active*)*it)->restore_frame();
-        }
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_cutscenes_asking_spade_for_help_1 && group_main_engine_level_specific_methods_cutscenes_asking_spade_for_help_dialog_system_dialog_voices_voice_acting_1)) goto event_1733_58_end;
+        if (!((((Active*)get_instance(dialogbox_583_instances))->alterables->values.get(1)) < (6))) goto event_1733_58_end;
+        ((Active*)get_instance(dialogbox_583_instances))->alterables->values.set(9, 1);
     }
-    event_1904_58_end: ;
+    event_1733_58_end: ;
 }
 void Frames::event_func_12879()
 {
-    // event 1905_58
+    // event 1765_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_4_card_throw_1)) goto event_1905_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (((Active*)(*it))->test_animation(25)) { it.deselect(); continue; }
-            if (((Active*)(*it))->test_animation(26)) { it.deselect(); continue; }
-            if (((Active*)(*it))->test_animation(28)) { it.deselect(); continue; }
-        }
-        if (!bossspade_2194_instances.has_selection()) goto event_1905_58_end;
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(24);
-            ((Active*)*it)->force_frame(6);
-            ((Active*)*it)->restore_frame();
-        }
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(5, 0);
-        }
+        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_cutscenes_asking_spade_for_help_1)) goto event_1765_58_end;
+        ((Active*)get_instance(dialogbox_583_instances))->alterables->values.set(6, string_to_number(mid_string(((Active*)get_instance(dialogbox_583_instances))->alterables->strings.get(0), 3, 2)));
     }
-    event_1905_58_end: ;
+    event_1765_58_end: ;
+}
+void Frames::loop_voice_58()
+{
+    event_func_12876();
+    event_func_12877();
+    event_func_12878();
+    event_func_12879();
+}
+void Frames::loop_wrapper_sound_hurt1_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_hurt1_8();
+}
+void Frames::loop_wrapper_sound_kick1_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_kick1_0();
+}
+void Frames::loop_wrapper_sound_kick0_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_kick0_0();
+}
+void Frames::loop_wrapper_sound_kick2_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_kick2_0();
+}
+void Frames::loop_wrapper_sound_idle3_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_idle3_0();
+}
+void Frames::loop_wrapper_sound_idle5_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_idle5_0();
+}
+void Frames::loop_wrapper_process_call_resume_music_58(void * frame)
+{
+    ((Frames*)frame)->loop_process_call_resume_music_13();
+}
+void Frames::loop_wrapper_sound_idle7_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_idle7_0();
+}
+void Frames::loop_wrapper_camera_mode2_58(void * frame)
+{
+    ((Frames*)frame)->loop_camera_mode2_13();
+}
+void Frames::loop_wrapper_sound_dig2_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_dig2_0();
+}
+void Frames::loop_wrapper_sound_dig3_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_dig3_0();
+}
+void Frames::loop_wrapper_sound_dig0_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_dig0_0();
+}
+void Frames::loop_wrapper_sound_dig1_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_dig1_0();
+}
+void Frames::loop_wrapper_sound_explode5_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_explode5_0();
+}
+void Frames::loop_wrapper_sound_explode4_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_explode4_0();
+}
+void Frames::loop_wrapper_process_call_unlock_music_58(void * frame)
+{
+    ((Frames*)frame)->loop_process_call_unlock_music_13();
+}
+void Frames::loop_wrapper_process_call_fadeout_music_58(void * frame)
+{
+    ((Frames*)frame)->loop_process_call_fadeout_music_13();
+}
+void Frames::loop_wrapper_sound_explode8_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_explode8_0();
+}
+void Frames::loop_wrapper_process_call_reset_music_58(void * frame)
+{
+    ((Frames*)frame)->loop_process_call_reset_music_13();
+}
+void Frames::loop_wrapper_sound_hurt2_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_hurt2_8();
+}
+void Frames::loop_wrapper_sound_hurt3_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_hurt3_8();
+}
+void Frames::loop_wrapper_sound_hurt0_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_hurt0_8();
+}
+void Frames::loop_wrapper_sound_explode0_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_explode3_0();
+}
+void Frames::loop_wrapper_sound_explode7_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_explode7_0();
+}
+void Frames::loop_wrapper_sound_explode6_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_explode6_0();
+}
+void Frames::loop_wrapper_camera_mode1_58(void * frame)
+{
+    ((Frames*)frame)->loop_camera_mode1_13();
+}
+void Frames::loop_wrapper_camera_mode0_58(void * frame)
+{
+    ((Frames*)frame)->loop_camera_mode0_13();
+}
+void Frames::loop_wrapper_process_call_play_music_58(void * frame)
+{
+    ((Frames*)frame)->loop_process_call_play_music_13();
+}
+void Frames::loop_wrapper_play_music_2_58(void * frame)
+{
+    ((Frames*)frame)->loop_play_music_2_13();
+}
+void Frames::loop_wrapper_sound_attack1_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_attack1_8();
+}
+void Frames::loop_wrapper_sound_attack0_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_attack0_8();
+}
+void Frames::loop_wrapper_sound_attack3_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_attack3_0();
+}
+void Frames::loop_wrapper_sound_attack2_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_attack2_0();
+}
+void Frames::loop_wrapper_play_music_8_58(void * frame)
+{
+    ((Frames*)frame)->loop_play_music_8_13();
+}
+void Frames::loop_wrapper_sound_uppercut3_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_uppercut3_0();
+}
+void Frames::loop_wrapper_sound_uppercut1_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_uppercut1_0();
+}
+void Frames::loop_wrapper_sound_uppercut0_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_uppercut0_0();
+}
+void Frames::loop_wrapper_process_call_fadein_music_58(void * frame)
+{
+    ((Frames*)frame)->loop_process_call_fadein_music_13();
+}
+void Frames::loop_wrapper_play_music_0_58(void * frame)
+{
+    ((Frames*)frame)->loop_play_music_0_13();
+}
+void Frames::loop_wrapper_play_music_1_58(void * frame)
+{
+    ((Frames*)frame)->loop_play_music_1_13();
+}
+void Frames::loop_wrapper_process_call_lock_music_58(void * frame)
+{
+    ((Frames*)frame)->loop_process_call_lock_music_13();
+}
+void Frames::loop_wrapper_play_music_3_58(void * frame)
+{
+    ((Frames*)frame)->loop_play_music_3_13();
+}
+void Frames::loop_wrapper_play_music_4_58(void * frame)
+{
+    ((Frames*)frame)->loop_play_music_4_58();
+}
+void Frames::loop_wrapper_play_music_5_58(void * frame)
+{
+    ((Frames*)frame)->loop_play_music_5_56();
+}
+void Frames::loop_wrapper_play_music_6_58(void * frame)
+{
+    ((Frames*)frame)->loop_play_music_5_56();
+}
+void Frames::loop_wrapper_sound_go0_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_go0_0();
+}
+void Frames::loop_wrapper_process_call_unqueue_music_58(void * frame)
+{
+    ((Frames*)frame)->loop_process_call_unqueue_music_13();
+}
+void Frames::loop_wrapper_process_call_me_58(void * frame)
+{
+    ((Frames*)frame)->loop_process_call_me_13();
+}
+void Frames::loop_wrapper_play_music_7_58(void * frame)
+{
+    ((Frames*)frame)->loop_play_music_5_56();
+}
+void Frames::loop_wrapper_sound_explode3_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_explode3_0();
+}
+void Frames::loop_wrapper_sound_cyclone0_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_cyclone0_0();
+}
+void Frames::loop_wrapper_sound_explode2_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_explode2_0();
+}
+void Frames::loop_wrapper_sound_explode1_58(void * frame)
+{
+    ((Frames*)frame)->loop_sound_explode1_0();
+}
+void Frames::loop_wrapper_process_call_stop_music_58(void * frame)
+{
+    ((Frames*)frame)->loop_process_call_stop_music_13();
 }
 void Frames::event_func_12880()
 {
-    // event 1906_58
+    // event 1448_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1)) goto event_1906_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) == (5))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1906_58_end;
-        if (!group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_5_dual_crash_1) {
-            group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_5_dual_crash_1 = true;
-        }
+        if (!(group_main_engine_1)) goto event_1448_58_end;
+        if (!((((Active*)get_instance(hazardshurikenturn_3281_instances))->get_x()) == (((Active*)foreach_instance_s)->get_x()))) goto event_1448_58_end;
+        if (!((((Active*)get_instance(hazardshurikenturn_3281_instances))->get_y()) == (((Active*)foreach_instance_s)->get_y()))) goto event_1448_58_end;
+        ((Active*)((Active*)foreach_instance_s))->alterables->values.set(0, (((Active*)foreach_instance_s)->alterables->values.get(0)+270)%MathHelper()%360);
+        ((Active*)((Active*)foreach_instance_s))->set_x(((Active*)foreach_instance_s)->get_x()+cos_deg(((Active*)foreach_instance_s)->alterables->values.get(0))*((Active*)foreach_instance_s)->alterables->values.get(1));
+        ((Active*)((Active*)foreach_instance_s))->set_y(((Active*)foreach_instance_s)->get_y()+sin_deg(((Active*)foreach_instance_s)->alterables->values.get(0))*((Active*)foreach_instance_s)->alterables->values.get(1)*-1);
     }
-    event_1906_58_end: ;
+    event_1448_58_end: ;
+}
+void Frames::foreach_s_58()
+{
+    event_func_12880();
 }
 void Frames::event_func_12881()
 {
-    // event 1907_58
+    // event 1657_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_5_dual_crash_1)) goto event_1907_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(21);
+        if (!(group_main_engine_1)) goto event_1657_58_end;
+        if (((Active*)foreach_instance_biker)->is_near_border(-60)) goto event_1657_58_end;
+        if (!((global_values->get_int(3)%MathHelper()%4) == (0))) goto event_1657_58_end;
+        FrameObject * single_instance_1657_58_0; single_instance_1657_58_0 = NULL;
+        // select single: true false false
+        {
+            FrameObject * new_obj;
+            new_obj = add_object(create_effectsdust01_349(((Active*)foreach_instance_biker)->get_action_x() - ((Active*)foreach_instance_biker)->layer->off_x + 0, ((Active*)foreach_instance_biker)->get_action_y() - ((Active*)foreach_instance_biker)->layer->off_y + 0), ((Active*)foreach_instance_biker)->layer);
+            if (single_instance_1657_58_0 == NULL)
+                single_instance_1657_58_0 = new_obj;
         }
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(9, 1);
-            ((Active*)*it)->alterables->values.set(3, get_min(((Active*)*it)->alterables->values.get(3)+0.3, 2));
-        }
+        ((Active*)((Active*)single_instance_1657_58_0))->get_movement()->set_speed(8);
+        ((Active*)((Active*)single_instance_1657_58_0))->set_direction(get_direction_int(((Active*)single_instance_1657_58_0)->x, ((Active*)single_instance_1657_58_0)->y, ((Active*)foreach_instance_biker)->x + 0, ((Active*)foreach_instance_biker)->y + 9));
+        ((Active*)((Active*)single_instance_1657_58_0))->set_direction(((Active*)single_instance_1657_58_0)->get_direction()+16);
+        ((Active*)((Active*)single_instance_1657_58_0))->set_scale(0.7);
     }
-    event_1907_58_end: ;
+    event_1657_58_end: ;
+}
+void Frames::foreach_biker_58()
+{
+    event_func_12881();
 }
 void Frames::event_func_12882()
 {
-    // event 1908_58
+    // event 1636_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_5_dual_crash_1)) goto event_1908_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(2)) >= (0))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(0)) > (((Active*)get_instance(player_389_instances))->get_x()+((Active*)*it)->alterables->values.get(7)*-80))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1908_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, 0-((Active*)*it)->alterables->values.get(2));
-        }
+        if (!(group_main_engine_1)) goto event_1636_58_end;
+        if (!(((Active*)col_instance_2)->alterables->flags.is_on(2))) goto event_1636_58_end;
+        ((Active*)((Active*)col_instance_2))->destroy();
+        ((Active*)((Active*)col_instance_1))->alterables->values.sub(0, 5);
     }
-    event_1908_58_end: ;
+    event_1636_58_end: ;
+}
+void Frames::col_5_58()
+{
+    event_func_12882();
+}
+void Frames::test_collisions_58()
+{
+    test_collisions(qualifier_8, effectsdebris_336_instances, 2147483648, 1, (EventFunction)&Frames::col_2_13);
+    test_collisions(objectcrystal_296_instances, gimmickbarrel_3284_instances, 1, 1, (EventFunction)&Frames::col_0_57);
+    test_collisions(qualifier_20, playerprojectile_337_instances, 1073741824, 1, (EventFunction)&Frames::col_0_13);
+    test_collisions(gimmickbarrel_3284_instances, enemyrocketpunchershield_3287_instances, 2, 1, (EventFunction)&Frames::col_2_57);
+    test_collisions(qualifier_19, qualifier_19, 2147483648, 2147483648, (EventFunction)&Frames::col_1_13);
+    test_collisions(enemybikeninjamask_3296_instances, enemyninjastar_3298_instances, 1, 1, (EventFunction)&Frames::col_5_58);
+    test_collisions(qualifier_19, enemybladeorbiterleft_3276_instances, 1073741824, 1, (EventFunction)&Frames::col_5_51);
+    test_collisions(qualifier_7, effectsdebris_336_instances, 536870912, 2, (EventFunction)&Frames::col_2_13);
+    test_collisions(qualifier_19, enemybikeninjamask_3296_instances, 268435456, 2, (EventFunction)&Frames::col_5_51);
+    test_collisions(qualifier_7, playerreflect_464_instances, 134217728, 1, (EventFunction)&Frames::col_3_13);
+    test_collisions(qualifier_7, playerprojectile_337_instances, 67108864, 2, (EventFunction)&Frames::col_4_13);
+    test_collisions(qualifier_19, enemybladeorbiterright_3277_instances, 33554432, 1, (EventFunction)&Frames::col_5_51);
+    test_collisions(monitoricon_348_instances, player_406_instances, 1, 1, (EventFunction)&Frames::col_5_13);
+    test_collisions(qualifier_20, objectcrystal_296_instances, 268435456, 2, (EventFunction)&Frames::col_6_13);
+    test_collisions(qualifier_8, playerreflect_464_instances, 33554432, 2, (EventFunction)&Frames::col_3_13);
+    test_collisions(qualifier_7, objectcrystal_296_instances, 16777216, 4, (EventFunction)&Frames::col_8_13);
+    test_collisions(qualifier_19, enemyrocketpuncherhand_3286_instances, 8388608, 1, (EventFunction)&Frames::col_5_51);
+    test_collisions(qualifier_8, objectcrystal_296_instances, 8388608, 8, (EventFunction)&Frames::col_8_13);
+    ObjectList::iterator it1, it2;
+    for (it1 = objectcrystal_296_instances.begin(); it1 != objectcrystal_296_instances.end(); ++it1) {
+        col_instance_1 = it1->obj;
+        if (!col_instance_1->overlaps_background()) {
+            col_instance_1->flags &= ~REPEAT_BACK_COLLISION;
+            continue;
+        }
+        if (col_instance_1->flags & REPEAT_BACK_COLLISION) continue;
+        col_instance_1->flags |= REPEAT_BACK_COLLISION;
+        col_14_13();
+    }
+    for (it1 = playerprojectile_337_instances.begin(); it1 != playerprojectile_337_instances.end(); ++it1) {
+        col_instance_1 = it1->obj;
+        if (!col_instance_1->overlaps_background()) {
+            col_instance_1->flags &= ~REPEAT_BACK_COLLISION;
+            continue;
+        }
+        if (col_instance_1->flags & REPEAT_BACK_COLLISION) continue;
+        col_instance_1->flags |= REPEAT_BACK_COLLISION;
+        col_12_13();
+    }
+    for (it1 = effectsdebris_336_instances.begin(); it1 != effectsdebris_336_instances.end(); ++it1) {
+        col_instance_1 = it1->obj;
+        if (!col_instance_1->overlaps_background()) {
+            col_instance_1->flags &= ~REPEAT_BACK_COLLISION;
+            continue;
+        }
+        if (col_instance_1->flags & REPEAT_BACK_COLLISION) continue;
+        col_instance_1->flags |= REPEAT_BACK_COLLISION;
+        col_11_13();
+    }
+    for (it1 = playerreflect_464_instances.begin(); it1 != playerreflect_464_instances.end(); ++it1) {
+        col_instance_1 = it1->obj;
+        if (!col_instance_1->overlaps_background()) {
+            col_instance_1->flags &= ~REPEAT_BACK_COLLISION;
+            continue;
+        }
+        if (col_instance_1->flags & REPEAT_BACK_COLLISION) continue;
+        col_instance_1->flags |= REPEAT_BACK_COLLISION;
+        col_13_13();
+    }
 }
 void Frames::event_func_12883()
 {
-    // event 1909_58
+    // event 542_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_5_dual_crash_1)) goto event_1909_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(2)) < (0))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(0)) < (((Active*)get_instance(player_389_instances))->get_x()+((Active*)*it)->alterables->values.get(7)*-80))) { it.deselect(); continue; }
+        if (!(group_main_engine_1 && group_main_engine_global_methods_player_1 && group_main_engine_global_methods_player_player_control_actions_death_actions_actions_09_die_1)) goto event_542_58_end;
+        objectbike_339_instances.clear_selection();
+        for (ObjectIterator it(objectbike_339_instances); !it.end(); ++it) {
+            if (!(((Active*)(*it))->alterables->flags.is_on(6))) { it.deselect(); continue; }
         }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1909_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, 0-((Active*)*it)->alterables->values.get(2));
+        if (!objectbike_339_instances.has_selection()) goto event_542_58_end;
+        FrameObject * single_instance_542_58_0; single_instance_542_58_0 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(objectbike_339_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_effectsexplosion01_326(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_542_58_0 == NULL)
+                    single_instance_542_58_0 = new_obj;
+            }
         }
+        if (single_instance_542_58_0 == NULL) {
+            single_instance_542_58_0 = add_object(create_effectsexplosion01_326(0, 0), 0);
+            single_instance_542_58_0->destroy();
+        }
+        media.play_id(SOUND_ENEMY_BOTKILL_2_29, -1, 1);
+        for (ObjectIterator it(objectbike_339_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(1, -5);
+        }
+        {
+            loop_spawndebris_running = true;
+            int times = int(5);
+            loop_spawndebris_index = 0;
+            while (loop_spawndebris_index < times) {
+                loop_spawndebris_58();
+                if (!loop_spawndebris_running) break;
+                loop_spawndebris_index++;
+            }
+        }
+        // {}
+        // {(339, 2): 'objectbike_339_instances'}
     }
-    event_1909_58_end: ;
+    event_542_58_end: ;
 }
 void Frames::event_func_12884()
 {
-    // event 1910_58
+    // event 559_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_5_dual_crash_1)) goto event_1910_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->test_animation(21))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->get_frame()) != (0))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->get_frame()) != (3))) { it.deselect(); continue; }
+        if (!(group_main_engine_1 && group_main_engine_global_methods_player_1 && group_main_engine_global_methods_player_player_control_actions_death_actions_actions_10_drown_1)) goto event_559_58_end;
+        objectbike_339_instances.clear_selection();
+        for (ObjectIterator it(objectbike_339_instances); !it.end(); ++it) {
+            if (!(((Active*)(*it))->alterables->flags.is_on(6))) { it.deselect(); continue; }
         }
-        if (!bossspade_2194_instances.has_selection()) goto event_1910_58_end;
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->flags.disable(1);
+        if (!objectbike_339_instances.has_selection()) goto event_559_58_end;
+        FrameObject * single_instance_559_58_0; single_instance_559_58_0 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(objectbike_339_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_effectsexplosion01_326(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_559_58_0 == NULL)
+                    single_instance_559_58_0 = new_obj;
+            }
         }
+        if (single_instance_559_58_0 == NULL) {
+            single_instance_559_58_0 = add_object(create_effectsexplosion01_326(0, 0), 0);
+            single_instance_559_58_0->destroy();
+        }
+        media.play_id(SOUND_ENEMY_BOTKILL_2_29, -1, 1);
+        for (ObjectIterator it(objectbike_339_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(1, -5);
+        }
+        {
+            loop_spawndebris_running = true;
+            int times = int(5);
+            loop_spawndebris_index = 0;
+            while (loop_spawndebris_index < times) {
+                loop_spawndebris_58();
+                if (!loop_spawndebris_running) break;
+                loop_spawndebris_index++;
+            }
+        }
+        // {}
+        // {(339, 2): 'objectbike_339_instances'}
     }
-    event_1910_58_end: ;
+    event_559_58_end: ;
 }
 void Frames::event_func_12885()
 {
-    // event 1911_58
-    bool or_result_1911_58 = false;
-    bool or_temp_result_1911_58_0 = false;
+    // event 693_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_5_dual_crash_1)) goto or_event_1911_58_0_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->test_animation(21))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->get_frame()) == (0))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(1))) { it.deselect(); continue; }
+        if (!(group_main_engine_1 && group_main_engine_global_methods_player_1 && group_main_engine_global_methods_player_player_control_actions_carol_actions_1)) goto event_693_58_end;
+        objectbike_339_instances.clear_selection();
+        for (ObjectIterator it(objectbike_339_instances); !it.end(); ++it) {
+            if (!(((Active*)(*it))->alterables->flags.is_on(6))) { it.deselect(); continue; }
         }
-        if (!bossspade_2194_instances.has_selection()) goto or_event_1911_58_0_end;
-        or_result_1911_58 = true;
-        or_temp_result_1911_58_0 = true;
-    }
-    or_event_1911_58_0_end: ;
-    bossspade_2194_instances.clear_saved_selection();
-    if (or_temp_result_1911_58_0) {
-        bossspade_2194_instances.save_selection();
-    }
-    // event 1911_58
-    bool or_temp_result_1911_58_1 = false;
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_5_dual_crash_1)) goto or_event_1911_58_1_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->test_animation(21))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->get_frame()) == (3))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(1))) { it.deselect(); continue; }
-        }
-        if (!bossspade_2194_instances.has_selection()) goto or_event_1911_58_1_end;
-        or_result_1911_58 = true;
-        or_temp_result_1911_58_1 = true;
-        or_event_1911_58_1_end: ;
-        if (or_temp_result_1911_58_1) {
-            bossspade_2194_instances.save_selection();
-        }
-        if (!or_result_1911_58) goto or_final_or_event_1911_58_1_end;
-        bossspade_2194_instances.empty_selection();
-        if (or_temp_result_1911_58_0 || or_temp_result_1911_58_1) {
-            bossspade_2194_instances.restore_selection();
-        }
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->flags.enable(1);
-        }
-        FrameObject * single_instance_1911_58_0; single_instance_1911_58_0 = NULL;
+        if (!objectbike_339_instances.has_selection()) goto event_693_58_end;
+        FrameObject * single_instance_693_58_0; single_instance_693_58_0 = NULL;
         // select single: true false false
-        for (ObjectIterator p_it(bossspade_2194_instances); !p_it.end(); ++p_it) {
+        for (ObjectIterator p_it(objectbike_339_instances); !p_it.end(); ++p_it) {
             FrameObject * parent = ((Active*)*p_it);
             {
                 FrameObject * new_obj;
-                new_obj = add_object(create_bossspadecard_2128(parent->get_action_x() - parent->layer->off_x + 0, parent->get_action_y() - parent->layer->off_y + 0), parent->layer);
-                if (single_instance_1911_58_0 == NULL)
-                    single_instance_1911_58_0 = new_obj;
+                new_obj = add_object(create_effectsexplosion01_326(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_693_58_0 == NULL)
+                    single_instance_693_58_0 = new_obj;
             }
         }
-        ((Active*)((Active*)single_instance_1911_58_0))->alterables->values.set(0, ((Active*)single_instance_1911_58_0)->get_x());
-        ((Active*)((Active*)single_instance_1911_58_0))->alterables->values.set(1, ((Active*)single_instance_1911_58_0)->get_y());
-        ((Active*)((Active*)single_instance_1911_58_0))->alterables->values.set(2, 8*((Active*)get_instance(bossspademask_2231_instances, default_active_instance))->alterables->values.get(7));
-        ((Active*)((Active*)single_instance_1911_58_0))->alterables->values.set(3, 8);
-        ((Active*)((Active*)single_instance_1911_58_0))->set_layer(((Active*)get_single(bossspade_2194_instances, default_active_instance))->layer->index+1-1);
-        ((Active*)((Active*)single_instance_1911_58_0))->alterables->values.set(6, 1);
-        media.play_id(SOUND_SPADE_DUALCRASH_447, -1, 1);
+        if (single_instance_693_58_0 == NULL) {
+            single_instance_693_58_0 = add_object(create_effectsexplosion01_326(0, 0), 0);
+            single_instance_693_58_0->destroy();
+        }
+        media.play_id(SOUND_ENEMY_BOTKILL_2_29, -1, 1);
+        for (ObjectIterator it(objectbike_339_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(1, -5);
+        }
+        {
+            loop_spawndebris_running = true;
+            int times = int(5);
+            loop_spawndebris_index = 0;
+            while (loop_spawndebris_index < times) {
+                loop_spawndebris_58();
+                if (!loop_spawndebris_running) break;
+                loop_spawndebris_index++;
+            }
+        }
+        // {}
+        // {(339, 2): 'objectbike_339_instances'}
     }
-    or_final_or_event_1911_58_1_end: ;
+    event_693_58_end: ;
 }
 void Frames::event_func_12886()
 {
-    // event 1912_58
+    // event 1417_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_5_dual_crash_1)) goto event_1912_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(9)) > (60))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_1417_58_end;
+        objectjumppad_547_instances.clear_selection();
+        for (ObjectIterator it(objectjumppad_547_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) == (4))) { it.deselect(); continue; }
         }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1912_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->get_frame()) >= (7))) { it.deselect(); continue; }
+        if (!objectjumppad_547_instances.has_selection()) goto event_1417_58_end;
+        if (not_always_1417_58 > loop_count) {
+            not_always_1417_58 = loop_count + 2;
+            goto event_1417_58_end;
         }
-        if (!bossspade_2194_instances.has_selection()) goto event_1912_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(5, 2);
-            ((Active*)*it)->alterables->values.set(9, 0);
+        not_always_1417_58 = loop_count + 2;
+        for (ObjectIterator it(objectjumppad_547_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(4, 1);
+            ((Active*)*it)->alterables->values.set(1, 90);
         }
     }
-    event_1912_58_end: ;
+    event_1417_58_end: ;
 }
 void Frames::event_func_12887()
 {
-    // event 1913_58
+    // event 1420_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1)) goto event_1913_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) >= (6))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(5)) <= (7))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_1420_58_end;
+        objectjumppad_547_instances.clear_selection();
+        for (ObjectIterator it(objectjumppad_547_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) == (7))) { it.deselect(); continue; }
         }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1913_58_end;
-        if (!group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_6_7_flinch_1) {
-            group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_6_7_flinch_1 = true;
+        if (!objectjumppad_547_instances.has_selection()) goto event_1420_58_end;
+        if (not_always_1420_58 > loop_count) {
+            not_always_1420_58 = loop_count + 2;
+            goto event_1420_58_end;
+        }
+        not_always_1420_58 = loop_count + 2;
+        for (ObjectIterator it(objectjumppad_547_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(3, 1);
+            ((Active*)*it)->alterables->values.set(1, 270);
         }
     }
-    event_1913_58_end: ;
+    event_1420_58_end: ;
 }
 void Frames::event_func_12888()
 {
-    // event 1914_58
+    // event 1421_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_6_7_flinch_1)) goto event_1914_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) == (6))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_1421_58_end;
+        objectjumppad_547_instances.clear_selection();
+        for (ObjectIterator it(objectjumppad_547_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) == (8))) { it.deselect(); continue; }
         }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1914_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->get_x()) >= (((Active*)get_instance(player_389_instances))->get_x()))) { it.deselect(); continue; }
+        if (!objectjumppad_547_instances.has_selection()) goto event_1421_58_end;
+        if (not_always_1421_58 > loop_count) {
+            not_always_1421_58 = loop_count + 2;
+            goto event_1421_58_end;
         }
-        if (!bossspade_2194_instances.has_selection()) goto event_1914_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(7, -1);
+        not_always_1421_58 = loop_count + 2;
+        for (ObjectIterator it(objectjumppad_547_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(4, 1);
         }
     }
-    event_1914_58_end: ;
+    event_1421_58_end: ;
 }
 void Frames::event_func_12889()
 {
-    // event 1915_58
+    // event 1424_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_6_7_flinch_1)) goto event_1915_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) == (6))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_1424_58_end;
+        objectjumppad_547_instances.clear_selection();
+        for (ObjectIterator it(objectjumppad_547_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) == (11))) { it.deselect(); continue; }
         }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1915_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->get_x()) < (((Active*)get_instance(player_389_instances))->get_x()))) { it.deselect(); continue; }
+        if (!objectjumppad_547_instances.has_selection()) goto event_1424_58_end;
+        if (not_always_1424_58 > loop_count) {
+            not_always_1424_58 = loop_count + 2;
+            goto event_1424_58_end;
         }
-        if (!bossspade_2194_instances.has_selection()) goto event_1915_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(7, 1);
+        not_always_1424_58 = loop_count + 2;
+        for (ObjectIterator it(objectjumppad_547_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(3, 1);
         }
     }
-    event_1915_58_end: ;
+    event_1424_58_end: ;
 }
 void Frames::event_func_12890()
 {
-    // event 1916_58
+    // event 1447_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_6_7_flinch_1)) goto event_1916_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) == (6))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_1447_58_end;
+        hazardshurikenbase_3280_instances.clear_selection();
+        for (ObjectIterator it(hazardshurikenbase_3280_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_x(((Active*)*it)->get_x()+cos_deg(((Active*)*it)->alterables->values.get(0))*((Active*)*it)->alterables->values.get(1));
+            ((Active*)*it)->set_y(((Active*)*it)->get_y()+sin_deg(((Active*)*it)->alterables->values.get(0))*((Active*)*it)->alterables->values.get(1)*-1);
         }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1916_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(8);
-            ((Active*)*it)->alterables->values.set(5, 0);
+        levelhideoutplatformflame_3283_instances.clear_selection();
+        for (ObjectIterator it(levelhideoutplatformflame_3283_instances); !it.end(); ++it) {
+            FrameObject * parent = ((Active*)get_instance(levelhideoutplatform1_3282_instances, it.current_index));
+            if (parent == NULL) goto pos_end_1447_58_0;
+            ((Active*)*it)->set_global_position(parent->get_x() + 0, parent->get_y() + 64);
+            pos_end_1447_58_0: ;
         }
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(5, 1);
-            ((Active*)*it)->alterables->values.set(2, ((Active*)get_instance(bossspadehitbox_2232_instances, it.current_index, default_active_instance))->alterables->values.get(23));
-            ((Active*)*it)->alterables->values.set(3, ((Active*)get_instance(bossspadehitbox_2232_instances, it.current_index, default_active_instance))->alterables->values.get(24));
+        {
+            SavedSelection extra_hazardshurikenbase_3280_instances(hazardshurikenbase_3280_instances);
+            for (SavedIterator it(extra_hazardshurikenbase_3280_instances); !it.end(); ++it) {
+                foreach_instance_s = ((Active*)*it);
+                foreach_s_58();
+            }
         }
     }
-    event_1916_58_end: ;
+    event_1447_58_end: ;
 }
 void Frames::event_func_12891()
 {
-    // event 1917_58
+    // event 1459_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_6_7_flinch_1)) goto event_1917_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) == (7))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_1459_58_end;
+        gimmickbarrel_3284_instances.clear_selection();
+        for (ObjectIterator it(gimmickbarrel_3284_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(8)) == (1))) { it.deselect(); continue; }
         }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1917_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(5, 1);
+        if (!gimmickbarrel_3284_instances.has_selection()) goto event_1459_58_end;
+        ((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.set(23, ((Active*)get_single(gimmickbarrel_3284_instances, default_active_instance))->alterables->values.get(3));
+        ((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.set(24, ((Active*)get_single(gimmickbarrel_3284_instances, default_active_instance))->alterables->values.get(4)-54);
+        ((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.set(6, 0);
+        ((Active*)get_instance(mastercamera_447_instances))->alterables->values.set(25, get_max(((Active*)get_instance(mastercamera_447_instances))->alterables->values.get(25), (get_abs(((Active*)get_single(gimmickbarrel_3284_instances, default_active_instance))->alterables->values.get(5))-5)*0.2));
+        {
+            loop_reposition_skin_running = true;
+            int times = int(1);
+            loop_reposition_skin_index = 0;
+            while (loop_reposition_skin_index < times) {
+                loop_reposition_skin_14();
+                if (!loop_reposition_skin_running) break;
+                loop_reposition_skin_index++;
+            }
         }
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_shader(NULL);
-        }
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(3, get_min(((Active*)*it)->alterables->values.get(3)+0.3, 15));
-        }
-        bossspadehitbox_2232_instances.clear_selection();
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, 20);
-        }
+        // {}
+        // {(3284, 2): 'gimmickbarrel_3284_instances'}
     }
-    event_1917_58_end: ;
+    event_1459_58_end: ;
 }
 void Frames::event_func_12892()
 {
-    // event 1918_58
+    // event 1460_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_6_7_flinch_1)) goto event_1918_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) == (7))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_1460_58_end;
+        gimmickbarrel_3284_instances.clear_selection();
+        for (ObjectIterator it(gimmickbarrel_3284_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(8)) == (1))) { it.deselect(); continue; }
         }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1918_58_end;
-        bossspadehitbox_2232_instances.clear_selection();
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->alterables->flags.is_off(6))) { it.deselect(); continue; }
+        if (!gimmickbarrel_3284_instances.has_selection()) goto event_1460_58_end;
+        if (!((get_abs(((Active*)get_single(gimmickbarrel_3284_instances, default_active_instance))->alterables->values.get(5))) > (2))) goto event_1460_58_end;
+        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(24, 50);
+        playerskinsash_435_instances.clear_selection();
+        for (ObjectIterator it(playerskinsash_435_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(40);
+            ((Active*)*it)->set_direction((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(16)+1)*-8-2);
+            ((Active*)*it)->force_speed(14+get_abs(((Active*)get_single(gimmickbarrel_3284_instances, it.current_index, default_active_instance))->alterables->values.get(5))*3);
         }
-        if (!bossspadehitbox_2232_instances.has_selection()) goto event_1918_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(1, get_min(((Active*)*it)->alterables->values.get(1), ((Active*)*it)->alterables->values.get(4)));
+        playerskinspade_436_instances.clear_selection();
+        for (ObjectIterator it(playerskinspade_436_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(40);
+            ((Active*)*it)->set_direction((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(16)+1)*-8-2);
+            ((Active*)*it)->force_speed(14+get_abs(((Active*)get_single(gimmickbarrel_3284_instances, it.current_index, default_active_instance))->alterables->values.get(5))*3);
+        }
+        playerskincarol_462_instances.clear_selection();
+        for (ObjectIterator it(playerskincarol_462_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(40);
+            ((Active*)*it)->set_direction((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(16)+1)*-8-2);
+            ((Active*)*it)->force_speed(14+get_abs(((Active*)get_single(gimmickbarrel_3284_instances, it.current_index, default_active_instance))->alterables->values.get(5))*3);
+        }
+        playerskincarolbike_399_instances.clear_selection();
+        for (ObjectIterator it(playerskincarolbike_399_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(40);
+            ((Active*)*it)->set_direction((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(16)+1)*-8-2);
+        }
+        playerskinmilla_463_instances.clear_selection();
+        for (ObjectIterator it(playerskinmilla_463_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(40);
+            ((Active*)*it)->set_direction((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(16)+1)*-8-2);
+            ((Active*)*it)->force_speed(14+get_abs(((Active*)get_single(gimmickbarrel_3284_instances, it.current_index, default_active_instance))->alterables->values.get(5))*3);
+        }
+        playerskintorque_467_instances.clear_selection();
+        for (ObjectIterator it(playerskintorque_467_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(40);
+            ((Active*)*it)->set_direction((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(16)+1)*-8-2);
+            ((Active*)*it)->force_speed(14+get_abs(((Active*)get_single(gimmickbarrel_3284_instances, it.current_index, default_active_instance))->alterables->values.get(5))*3);
         }
     }
-    event_1918_58_end: ;
+    event_1460_58_end: ;
 }
 void Frames::event_func_12893()
 {
-    // event 1919_58
+    // event 1461_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_6_7_flinch_1)) goto event_1919_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) == (7))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_1461_58_end;
+        gimmickbarrel_3284_instances.clear_selection();
+        for (ObjectIterator it(gimmickbarrel_3284_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(8)) == (1))) { it.deselect(); continue; }
         }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1919_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->get_frame()) >= (7))) { it.deselect(); continue; }
+        if (!gimmickbarrel_3284_instances.has_selection()) goto event_1461_58_end;
+        if (!((get_abs(((Active*)get_single(gimmickbarrel_3284_instances, default_active_instance))->alterables->values.get(5))) <= (2))) goto event_1461_58_end;
+        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(2)+((Active*)get_instance(playerinput_19_instances))->alterables->values.get(3)) > (0))) goto event_1461_58_end;
+        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(24, 50);
+        playerskinsash_435_instances.clear_selection();
+        for (ObjectIterator it(playerskinsash_435_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(40);
+            ((Active*)*it)->set_direction((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(16)+1)*-8-2);
+            ((Active*)*it)->force_speed(14+get_abs(((Active*)get_single(gimmickbarrel_3284_instances, it.current_index, default_active_instance))->alterables->values.get(5))*3);
         }
-        if (!bossspade_2194_instances.has_selection()) goto event_1919_58_end;
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_frame(7);
+        playerskinspade_436_instances.clear_selection();
+        for (ObjectIterator it(playerskinspade_436_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(40);
+            ((Active*)*it)->set_direction((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(16)+1)*-8-2);
+            ((Active*)*it)->force_speed(14+get_abs(((Active*)get_single(gimmickbarrel_3284_instances, it.current_index, default_active_instance))->alterables->values.get(5))*3);
+        }
+        playerskincarol_462_instances.clear_selection();
+        for (ObjectIterator it(playerskincarol_462_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(40);
+            ((Active*)*it)->set_direction((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(16)+1)*-8-2);
+            ((Active*)*it)->force_speed(14+get_abs(((Active*)get_single(gimmickbarrel_3284_instances, it.current_index, default_active_instance))->alterables->values.get(5))*3);
+        }
+        playerskincarolbike_399_instances.clear_selection();
+        for (ObjectIterator it(playerskincarolbike_399_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(40);
+            ((Active*)*it)->set_direction((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(16)+1)*-8-2);
+        }
+        playerskinmilla_463_instances.clear_selection();
+        for (ObjectIterator it(playerskinmilla_463_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(40);
+            ((Active*)*it)->set_direction((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(16)+1)*-8-2);
+            ((Active*)*it)->force_speed(14+get_abs(((Active*)get_single(gimmickbarrel_3284_instances, it.current_index, default_active_instance))->alterables->values.get(5))*3);
+        }
+        playerskintorque_467_instances.clear_selection();
+        for (ObjectIterator it(playerskintorque_467_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(40);
+            ((Active*)*it)->set_direction((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(16)+1)*-8-2);
+            ((Active*)*it)->force_speed(14+get_abs(((Active*)get_single(gimmickbarrel_3284_instances, it.current_index, default_active_instance))->alterables->values.get(5))*3);
         }
     }
-    event_1919_58_end: ;
+    event_1461_58_end: ;
 }
 void Frames::event_func_12894()
 {
-    // event 1920_58
+    // event 1462_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_6_7_flinch_1)) goto event_1920_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) == (7))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_1462_58_end;
+        gimmickbarrel_3284_instances.clear_selection();
+        for (ObjectIterator it(gimmickbarrel_3284_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(8)) == (1))) { it.deselect(); continue; }
         }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1920_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) > (18))) { it.deselect(); continue; }
+        if (!gimmickbarrel_3284_instances.has_selection()) goto event_1462_58_end;
+        if (!((get_abs(((Active*)get_single(gimmickbarrel_3284_instances, default_active_instance))->alterables->values.get(5))) <= (2))) goto event_1462_58_end;
+        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(3)) == (0))) goto event_1462_58_end;
+        if (!((((Active*)get_instance(playerinput_19_instances))->alterables->values.get(2)) == (0))) goto event_1462_58_end;
+        ((Active*)get_instance(playerothers_131_instances))->alterables->values.set(24, 99);
+        playerskincarol_462_instances.clear_selection();
+        for (ObjectIterator it(playerskincarol_462_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(0);
+            ((Active*)*it)->restore_animation();
         }
-        if (!bossspade_2194_instances.has_selection()) goto event_1920_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(1)) >= (((Active*)*it)->alterables->values.get(4)))) { it.deselect(); continue; }
+        playerskinspade_436_instances.clear_selection();
+        for (ObjectIterator it(playerskinspade_436_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(0);
+            ((Active*)*it)->restore_animation();
         }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1920_58_end;
-        bossspadehitbox_2232_instances.clear_selection();
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->alterables->flags.is_off(6))) { it.deselect(); continue; }
+        playerskinsash_435_instances.clear_selection();
+        for (ObjectIterator it(playerskinsash_435_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(0);
+            ((Active*)*it)->restore_animation();
         }
-        if (!bossspadehitbox_2232_instances.has_selection()) goto event_1920_58_end;
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(10);
-            ((Active*)*it)->alterables->values.set(5, 0);
+        playerskincarolbike_399_instances.clear_selection();
+        for (ObjectIterator it(playerskincarolbike_399_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(0);
+            ((Active*)*it)->restore_animation();
         }
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, 0);
-            ((Active*)*it)->alterables->values.set(3, 0);
-            ((Active*)*it)->alterables->values.set(1, ((Active*)*it)->alterables->values.get(4));
-            ((Active*)*it)->alterables->values.set(5, 4);
-            ((Active*)*it)->alterables->values.set(11, 0);
-            ((Active*)*it)->alterables->values.set(10, 0);
-            ((Active*)*it)->alterables->values.sub(12, 1);
+        playerskinmilla_463_instances.clear_selection();
+        for (ObjectIterator it(playerskinmilla_463_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(0);
+            ((Active*)*it)->restore_animation();
         }
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->restore_frame();
+        playerskintorque_467_instances.clear_selection();
+        for (ObjectIterator it(playerskintorque_467_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(0);
+            ((Active*)*it)->restore_animation();
+        }
+        for (ObjectIterator it(playerskinmilla_463_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_direction((((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(16)+1)*-8);
         }
     }
-    event_1920_58_end: ;
+    event_1462_58_end: ;
 }
 void Frames::event_func_12895()
 {
-    // event 1921_58
+    // event 1515_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_6_7_flinch_1)) goto event_1921_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) == (7))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(1)) >= (((Active*)*it)->alterables->values.get(4)))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1921_58_end;
-        bossspadehitbox_2232_instances.clear_selection();
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
+        if (!(group_main_engine_1)) goto event_1515_58_end;
+        enemytotematic_3228_instances.clear_selection();
+        for (ObjectIterator it(enemytotematic_3228_instances); !it.end(); ++it) {
             if (!(((Active*)(*it))->alterables->flags.is_on(6))) { it.deselect(); continue; }
+            if (!(((Active*)(*it))->alterables->flags.is_off(1))) { it.deselect(); continue; }
         }
-        if (!bossspadehitbox_2232_instances.has_selection()) goto event_1921_58_end;
-        functionmusic_231_instances.clear_selection();
-        for (ObjectIterator it(functionmusic_231_instances); !it.end(); ++it) {
-            ((ArrayObject*)*it)->set_string(str_fadeout_music_1500_126);
-            ((ArrayObject*)*it)->data.x_pos++;
-            ((ArrayObject*)*it)->set_string(str_lock_music_71);
-            ((ArrayObject*)*it)->data.x_pos++;
+        if (!enemytotematic_3228_instances.has_selection()) goto event_1515_58_end;
+        media.play_id(SOUND_COMMON_EXPLODE7B_2_316, -1, 1);
+        FrameObject * single_instance_1515_58_0; single_instance_1515_58_0 = NULL;
+        // select single: true false false
+        for (ObjectIterator p_it(enemytotematic_3228_instances); !p_it.end(); ++p_it) {
+            FrameObject * parent = ((Active*)*p_it);
+            {
+                FrameObject * new_obj;
+                new_obj = add_object(create_effectsexplosion01_326(parent->x + 0, parent->y + 0), parent->layer);
+                if (single_instance_1515_58_0 == NULL)
+                    single_instance_1515_58_0 = new_obj;
+            }
         }
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, 0);
-            ((Active*)*it)->alterables->values.set(3, 0);
-            ((Active*)*it)->alterables->values.set(5, 9);
-            ((Active*)*it)->alterables->values.set(7, -1);
-            ((Active*)*it)->alterables->values.set(9, 0);
+        if (single_instance_1515_58_0 == NULL) {
+            single_instance_1515_58_0 = add_object(create_effectsexplosion01_326(0, 0), 0);
+            single_instance_1515_58_0->destroy();
         }
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(38);
+        for (ObjectIterator it(enemytotematic_3228_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(0, -5);
+        }
+        SavedSelection extra_enemytotematic_3228_instances(enemytotematic_3228_instances);
+        // Problem objs: set([(3228, 2)])
+        {
+            loop_spawndebris_running = true;
+            int times = int(5);
+            loop_spawndebris_index = 0;
+            while (loop_spawndebris_index < times) {
+                loop_spawndebris_58();
+                if (!loop_spawndebris_running) break;
+                loop_spawndebris_index++;
+            }
+        }
+        // {(3228, 2): 'extra_enemytotematic_3228_instances'}
+        // {(3228, 2): 'extra_enemytotematic_3228_instances'}
+        for (SavedIterator it(extra_enemytotematic_3228_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->flags.enable(1);
         }
     }
-    event_1921_58_end: ;
+    event_1515_58_end: ;
 }
 void Frames::event_func_12896()
 {
-    // event 1922_58
+    // event 1588_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1)) goto event_1922_58_end;
-        bossspadehitbox_2232_instances.clear_selection();
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(9)) > (1))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_1588_58_end;
+        enemyrocketpuncher_3285_instances.clear_selection();
+        for (ObjectIterator it(enemyrocketpuncher_3285_instances); !it.end(); ++it) {
+            if (!(((Active*)(*it))->alterables->flags.is_on(6))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(16)) == (10))) { it.deselect(); continue; }
         }
-        if (!bossspadehitbox_2232_instances.has_selection()) goto event_1922_58_end;
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.sub(9, 1);
+        if (!enemyrocketpuncher_3285_instances.has_selection()) goto event_1588_58_end;
+        for (ObjectIterator it(enemyrocketpuncher_3285_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(0, -8);
         }
+        {
+            loop_spawndebris_running = true;
+            int times = int(8);
+            loop_spawndebris_index = 0;
+            while (loop_spawndebris_index < times) {
+                loop_spawndebris_58();
+                if (!loop_spawndebris_running) break;
+                loop_spawndebris_index++;
+            }
+        }
+        // {}
+        // {(3285, 2): 'enemyrocketpuncher_3285_instances'}
+        {
+            if (loops == NULL) goto dynamic_1588_58_0_end;
+            DynamicLoops::iterator dyn_it = (*loops).find(str_sound_explode_6+number_to_string(3+randrange_event(3)));
+            if (dyn_it == (*loops).end()) goto dynamic_1588_58_0_end;
+            DynamicLoop & dyn_loop = dyn_it->second;
+            (*dyn_loop.running) = true;
+            int times = int(1);
+            (*dyn_loop.index) = 0;
+            while ((*dyn_loop.index) < times) {
+                dyn_loop.callback(this);
+                if (!(*dyn_loop.running)) break;
+                (*dyn_loop.index)++;
+            }
+        }
+        dynamic_1588_58_0_end: ;
+        // {}
+        // {(3285, 2): 'enemyrocketpuncher_3285_instances'}
     }
-    event_1922_58_end: ;
+    event_1588_58_end: ;
 }
 void Frames::event_func_12897()
 {
-    // event 1923_58
+    // event 1595_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1)) goto event_1923_58_end;
-        bossspadehitbox_2232_instances.clear_selection();
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(9)) == (1))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_1595_58_end;
+        {
+            enemybikeninja_3297_instances.clear_selection();
+            SavedSelection extra_enemybikeninja_3297_instances(enemybikeninja_3297_instances);
+            for (SavedIterator it(extra_enemybikeninja_3297_instances); !it.end(); ++it) {
+                foreach_instance_biker = ((Active*)*it);
+                foreach_biker_58();
+            }
         }
-        if (!bossspadehitbox_2232_instances.has_selection()) goto event_1923_58_end;
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.sub(9, 1);
-        }
-        ((Active*)get_instance(guipause_453_instances))->alterables->values.set(1, 0);
     }
-    event_1923_58_end: ;
+    event_1595_58_end: ;
 }
 void Frames::event_func_12898()
 {
-    // event 1924_58
+    // event 1596_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1)) goto event_1924_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) == (9))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_1596_58_end;
+        enemybikeninja_3297_instances.clear_selection();
+        for (ObjectIterator it(enemybikeninja_3297_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(1)) == (1))) { it.deselect(); continue; }
         }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1924_58_end;
-        if (!group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_9_defeated_1) {
-            group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_9_defeated_1 = true;
-        }
-    }
-    event_1924_58_end: ;
-}
-void Frames::event_func_12899()
-{
-    // event 1925_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_9_defeated_1)) goto event_1925_58_end;
-            group_main_engine_level_specific_methods_play_bgm_1 = false;
-    
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(1, ((Active*)*it)->alterables->values.get(4));
-            ((Active*)*it)->alterables->values.add(9, 1);
-        }
-    }
-    event_1925_58_end: ;
-}
-void Frames::event_func_12900()
-{
-    // event 1926_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_9_defeated_1)) goto event_1926_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(9)) < (120))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1926_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(38);
-        }
-    }
-    event_1926_58_end: ;
-}
-void Frames::event_func_12901()
-{
-    // event 1927_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_9_defeated_1)) goto event_1927_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(9)) > (120))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1927_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_animation(10);
-        }
-    }
-    event_1927_58_end: ;
-}
-void Frames::event_func_12902()
-{
-    // event 1928_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_boss_spade_ai_states_boss_spade_9_defeated_1)) goto event_1928_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(9)) > (180))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1928_58_end;
-        ((Active*)get_instance(playerinput_19_instances))->alterables->values.set(12, 1);
-        ((Active*)get_instance(sign_351_instances))->alterables->flags.enable(0);
-        ((Active*)get_instance(sign_351_instances))->alterables->values.set(1, 179);
-            group_pause_1 = false;
-    
-            group_main_engine_level_specific_methods_bosses_boss_spade_1 = false;
-    
-    }
-    event_1928_58_end: ;
-}
-void Frames::event_func_12903()
-{
-    // event 1929_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1)) goto event_1929_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) < (11712))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1929_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(0, 11712);
-            ((Active*)*it)->alterables->values.set(8, 1);
-        }
-    }
-    event_1929_58_end: ;
-}
-void Frames::event_func_12904()
-{
-    // event 1930_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1)) goto event_1930_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) > (12784))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1930_58_end;
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(0, 12784);
-            ((Active*)*it)->alterables->values.set(8, -1);
-        }
-    }
-    event_1930_58_end: ;
-}
-void Frames::event_func_12905()
-{
-    // event 1931_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1)) goto event_1931_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) > (-1))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1931_58_end;
-        if (!group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_spade_hit_1) {
-            group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_spade_hit_1 = true;
-        }
-        bossspadehitbox_2232_instances.clear_selection();
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
-            FrameObject * parent = ((Active*)get_single(bossspademask_2231_instances, it.current_index));
-            if (parent == NULL) goto pos_end_1931_58_0;
-            ((Active*)*it)->set_global_position(parent->get_x() + 0, parent->get_y() + 0);
-            pos_end_1931_58_0: ;
-        }
-    }
-    event_1931_58_end: ;
-}
-void Frames::event_func_12906()
-{
-    // event 1932_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_spade_hit_1)) goto event_1932_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) > (-1))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(5)) < (9))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1932_58_end;
-        bossspadehitbox_2232_instances.clear_selection();
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->alterables->flags.is_off(6))) { it.deselect(); continue; }
-        }
-        if (!bossspadehitbox_2232_instances.has_selection()) goto event_1932_58_end;
-        if (!((((Active*)get_instance(guiicon_452_instances))->alterables->values.get(0)) > (0))) goto event_1932_58_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(12)) != (9))) goto event_1932_58_end;
-        {
-            loop_gui_shiftdown_running = true;
-            int times = int(1);
-            loop_gui_shiftdown_index = 0;
-            while (loop_gui_shiftdown_index < times) {
-                loop_gui_shiftdown_14();
-                if (!loop_gui_shiftdown_running) break;
-                loop_gui_shiftdown_index++;
-            }
-        }
-    }
-    event_1932_58_end: ;
-}
-void Frames::event_func_12907()
-{
-    // event 1933_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_spade_hit_1)) goto event_1933_58_end;
-        bossspadehitbox_2232_instances.clear_selection();
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(2)) > (1))) { it.deselect(); continue; }
-        }
-        if (!bossspadehitbox_2232_instances.has_selection()) goto event_1933_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->alterables->flags.is_off(3))) { it.deselect(); continue; }
-        }
-        if (!bossspade_2194_instances.has_selection()) goto event_1933_58_end;
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->alterables->flags.is_off(6))) { it.deselect(); continue; }
-        }
-        if (!bossspadehitbox_2232_instances.has_selection()) goto event_1933_58_end;
-        if (not_always_1933_58 > loop_count) {
-            not_always_1933_58 = loop_count + 2;
-            goto event_1933_58_end;
-        }
-        not_always_1933_58 = loop_count + 2;
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_shader(Render::INVERT);
-        }
-    }
-    event_1933_58_end: ;
-}
-void Frames::event_func_12908()
-{
-    // event 1934_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_spade_hit_1)) goto event_1934_58_end;
-        bossspadehitbox_2232_instances.clear_selection();
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(2)) > (1))) { it.deselect(); continue; }
-        }
-        if (!bossspadehitbox_2232_instances.has_selection()) goto event_1934_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->alterables->flags.is_on(3))) { it.deselect(); continue; }
-        }
-        if (!bossspade_2194_instances.has_selection()) goto event_1934_58_end;
-        if (not_always_1934_58 > loop_count) {
-            not_always_1934_58 = loop_count + 2;
-            goto event_1934_58_end;
-        }
-        not_always_1934_58 = loop_count + 2;
-        media.stop_sample(SOUND_COMMON_NULLHIT_2_30);
-    }
-    event_1934_58_end: ;
-}
-void Frames::event_func_12909()
-{
-    // event 1935_58
-    bool or_result_1935_58 = false;
-    bool or_temp_result_1935_58_0 = false;
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_spade_hit_1)) goto or_event_1935_58_0_end;
-        bossspadehitbox_2232_instances.clear_selection();
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(2)) <= (1))) { it.deselect(); continue; }
-        }
-        if (!bossspadehitbox_2232_instances.has_selection()) goto or_event_1935_58_0_end;
-        or_result_1935_58 = true;
-        or_temp_result_1935_58_0 = true;
-    }
-    or_event_1935_58_0_end: ;
-    bossspadehitbox_2232_instances.clear_saved_selection();
-    if (or_temp_result_1935_58_0) {
-        bossspadehitbox_2232_instances.save_selection();
-    }
-    // event 1935_58
-    bool or_temp_result_1935_58_1 = false;
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_spade_hit_1)) goto or_event_1935_58_1_end;
-        bossspadehitbox_2232_instances.clear_selection();
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(2)) > (25))) { it.deselect(); continue; }
-        }
-        if (!bossspadehitbox_2232_instances.has_selection()) goto or_event_1935_58_1_end;
-        or_result_1935_58 = true;
-        or_temp_result_1935_58_1 = true;
-        or_event_1935_58_1_end: ;
-        if (or_temp_result_1935_58_1) {
-            bossspadehitbox_2232_instances.save_selection();
-        }
-        if (!or_result_1935_58) goto or_final_or_event_1935_58_1_end;
-        bossspadehitbox_2232_instances.clear_selection();
-        if (or_temp_result_1935_58_0 || or_temp_result_1935_58_1) {
-            bossspadehitbox_2232_instances.restore_selection();
-        }
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_shader(NULL);
-        }
-    }
-    or_final_or_event_1935_58_1_end: ;
-}
-void Frames::event_func_12910()
-{
-    // event 1936_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_spade_hit_1)) goto event_1936_58_end;
-        bossspadehitbox_2232_instances.clear_selection();
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(0)) < (((Active*)*it)->alterables->values.get(3)*20))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(6))) { it.deselect(); continue; }
-        }
-        if (!bossspadehitbox_2232_instances.has_selection()) goto event_1936_58_end;
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.sub(3, 1);
-        }
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(5, 6);
-        }
-        media.play_id(SOUND_COMMON_PLAYERHIT_2_25, -1, 1);
-        media.play_id(SOUND_SPADE_HURT0_103, -1, 1);
-    }
-    event_1936_58_end: ;
-}
-void Frames::event_func_12911()
-{
-    // event 1937_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1 && group_main_engine_level_specific_methods_bosses_boss_spade_spade_main_spade_hit_1)) goto event_1937_58_end;
-        bossspadehitbox_2232_instances.clear_selection();
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->alterables->flags.is_on(6))) { it.deselect(); continue; }
-        }
-        if (!bossspadehitbox_2232_instances.has_selection()) goto event_1937_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) < (6))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1937_58_end;
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.sub(3, 1);
-        }
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(5, 6);
-        }
-        media.play_id(SOUND_SPADE_DIE_156, -1, 1);
-        functionmusic_231_instances.clear_selection();
-        for (ObjectIterator it(functionmusic_231_instances); !it.end(); ++it) {
-            ((ArrayObject*)*it)->set_string(str_fadeout_music_1500_126);
-            ((ArrayObject*)*it)->data.x_pos++;
-            ((ArrayObject*)*it)->set_string(str_lock_music_71);
-            ((ArrayObject*)*it)->data.x_pos++;
-        }
-            group_main_engine_interface_and_post_processing_methods_timer_1 = false;
-    
-        ((Active*)get_instance(guipause_453_instances))->alterables->values.set(1, 3);
-        for (ObjectIterator it(bossspadehitbox_2232_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(24, get_min(((Active*)*it)->alterables->values.get(24), -3));
-            ((Active*)*it)->alterables->values.set(9, 25);
-        }
-        media.stop_sample(SOUND_CROWD_CHEER_365);
-    }
-    event_1937_58_end: ;
-}
-void Frames::event_func_12912()
-{
-    // event 1938_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1)) goto event_1938_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.add(0, ((Active*)*it)->alterables->values.get(2));
-            ((Active*)*it)->alterables->values.add(1, ((Active*)*it)->alterables->values.get(3));
-            ((Active*)*it)->set_x(((Active*)*it)->alterables->values.get(0));
-            ((Active*)*it)->set_y(((Active*)*it)->alterables->values.get(1));
-        }
-    }
-    event_1938_58_end: ;
-}
-void Frames::event_func_12913()
-{
-    // event 1939_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1)) goto event_1939_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(7)) == (1))) { it.deselect(); continue; }
-        }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1939_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
+        if (!enemybikeninja_3297_instances.has_selection()) goto event_1596_58_end;
+        for (ObjectIterator it(enemybikeninja_3297_instances); !it.end(); ++it) {
             ((Active*)*it)->set_direction(0);
         }
     }
-    event_1939_58_end: ;
+    event_1596_58_end: ;
 }
-void Frames::event_func_12914()
+void Frames::event_func_12899()
 {
-    // event 1940_58
+    // event 1597_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1)) goto event_1940_58_end;
-        bossspademask_2231_instances.clear_selection();
-        for (ObjectIterator it(bossspademask_2231_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(7)) == (-1))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_1597_58_end;
+        enemybikeninja_3297_instances.clear_selection();
+        for (ObjectIterator it(enemybikeninja_3297_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(1)) == (-1))) { it.deselect(); continue; }
         }
-        if (!bossspademask_2231_instances.has_selection()) goto event_1940_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
+        if (!enemybikeninja_3297_instances.has_selection()) goto event_1597_58_end;
+        for (ObjectIterator it(enemybikeninja_3297_instances); !it.end(); ++it) {
             ((Active*)*it)->set_direction(16);
         }
     }
-    event_1940_58_end: ;
+    event_1597_58_end: ;
 }
-void Frames::event_func_12915()
+void Frames::event_func_12900()
 {
-    // event 1941_58
+    // event 1598_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1 && group_main_engine_level_specific_methods_bosses_boss_spade_1)) goto event_1941_58_end;
-        bossspade_2194_instances.clear_selection();
-        for (ObjectIterator it(bossspade_2194_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(((Active*)get_instance(bossspademask_2231_instances, it.current_index, default_active_instance))->get_x());
-            ((Active*)*it)->set_y(((Active*)get_instance(bossspademask_2231_instances, it.current_index, default_active_instance))->get_y());
+        if (!(group_main_engine_1)) goto event_1598_58_end;
+        enemybikeninja_3297_instances.clear_selection();
+        for (ObjectIterator it(enemybikeninja_3297_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) == (0))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (1))) { it.deselect(); continue; }
+        }
+        if (!enemybikeninja_3297_instances.has_selection()) goto event_1598_58_end;
+        for (ObjectIterator it(enemybikeninja_3297_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(0);
+            ((Active*)*it)->restore_speed();
         }
     }
-    event_1941_58_end: ;
+    event_1598_58_end: ;
 }
-void Frames::event_func_12916()
+void Frames::event_func_12901()
 {
-    // event 1942_58
+    // event 1599_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1942_58_end;
-        bossspadecard_2128_instances.clear_selection();
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(5)) <= (0))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_1599_58_end;
+        enemybikeninja_3297_instances.clear_selection();
+        for (ObjectIterator it(enemybikeninja_3297_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) == (0))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (0))) { it.deselect(); continue; }
         }
-        if (!bossspadecard_2128_instances.has_selection()) goto event_1942_58_end;
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(((Active*)*it)->alterables->values.get(0));
-            ((Active*)*it)->set_y(((Active*)*it)->alterables->values.get(1));
-            ((Active*)*it)->alterables->values.add(0, ((Active*)*it)->alterables->values.get(2));
-            ((Active*)*it)->alterables->values.add(1, ((Active*)*it)->alterables->values.get(3));
-        }
-    }
-    event_1942_58_end: ;
-}
-void Frames::event_func_12917()
-{
-    // event 1943_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1943_58_end;
-        bossspadecard_2128_instances.clear_selection();
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(5, get_max(((Active*)*it)->alterables->values.get(5)-1, 0));
-            ((Active*)*it)->alterables->values.add(7, 1);
-        }
-    }
-    event_1943_58_end: ;
-}
-void Frames::event_func_12918()
-{
-    // event 1944_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1944_58_end;
-        bossspadecard_2128_instances.clear_selection();
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->overlaps_background())) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(6)) != (1))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(1))) { it.deselect(); continue; }
-        }
-        if (!bossspadecard_2128_instances.has_selection()) goto event_1944_58_end;
-        media.play_id(SOUND_SPADE_CARDNULL_448, -1, 1);
-    }
-    event_1944_58_end: ;
-}
-void Frames::event_func_12919()
-{
-    // event 1945_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1945_58_end;
-        bossspadecard_2128_instances.clear_selection();
-        playerreflect_447_instances.clear_selection();
-        if (!check_overlap(bossspadecard_2128_instances, playerreflect_447_instances)) goto event_1945_58_end;
-        if (!(((Active*)get_instance(playerreflect_447_instances))->flags & VISIBLE)) goto event_1945_58_end;
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(6)) != (1))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(1))) { it.deselect(); continue; }
-        }
-        if (!bossspadecard_2128_instances.has_selection()) goto event_1945_58_end;
-        media.play_id(SOUND_SPADE_CARDNULL_448, -1, 1);
-    }
-    event_1945_58_end: ;
-}
-void Frames::event_func_12920()
-{
-    // event 1946_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1946_58_end;
-        bossspadecard_2128_instances.clear_selection();
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->overlaps_background())) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(6)) != (1))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(10)) <= (0))) { it.deselect(); continue; }
-        }
-        if (!bossspadecard_2128_instances.has_selection()) goto event_1946_58_end;
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            ((Active*)*it)->destroy();
-        }
-        FrameObject * single_instance_1946_58_0; single_instance_1946_58_0 = NULL;
-        // select single: true false false
-        for (ObjectIterator p_it(bossspadecard_2128_instances); !p_it.end(); ++p_it) {
-            FrameObject * parent = ((Active*)*p_it);
-            {
-                FrameObject * new_obj;
-                new_obj = add_object(create_thunderspark_339(parent->x + 0, parent->y + 0), parent->layer);
-                if (single_instance_1946_58_0 == NULL)
-                    single_instance_1946_58_0 = new_obj;
-            }
-        }
-    }
-    event_1946_58_end: ;
-}
-void Frames::event_func_12921()
-{
-    // event 1947_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1947_58_end;
-        bossspadecard_2128_instances.clear_selection();
-        playerreflect_447_instances.clear_selection();
-        if (!check_overlap(bossspadecard_2128_instances, playerreflect_447_instances)) goto event_1947_58_end;
-        if (!(((Active*)get_instance(playerreflect_447_instances))->flags & VISIBLE)) goto event_1947_58_end;
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(6)) != (1))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(10)) <= (0))) { it.deselect(); continue; }
-        }
-        if (!bossspadecard_2128_instances.has_selection()) goto event_1947_58_end;
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            ((Active*)*it)->destroy();
-        }
-        FrameObject * single_instance_1947_58_0; single_instance_1947_58_0 = NULL;
-        // select single: true false false
-        for (ObjectIterator p_it(bossspadecard_2128_instances); !p_it.end(); ++p_it) {
-            FrameObject * parent = ((Active*)*p_it);
-            {
-                FrameObject * new_obj;
-                new_obj = add_object(create_thunderspark_339(parent->x + 0, parent->y + 0), parent->layer);
-                if (single_instance_1947_58_0 == NULL)
-                    single_instance_1947_58_0 = new_obj;
-            }
-        }
-    }
-    event_1947_58_end: ;
-}
-void Frames::event_func_12922()
-{
-    // event 1948_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1948_58_end;
-        bossspadecard_2128_instances.clear_selection();
-        playercharactersensor_383_instances.clear_selection();
-        if (!check_overlap(bossspadecard_2128_instances, playercharactersensor_383_instances)) goto event_1948_58_end;
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(6)) != (1))) { it.deselect(); continue; }
-        }
-        if (!bossspadecard_2128_instances.has_selection()) goto event_1948_58_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(17)) == (0))) goto event_1948_58_end;
-        if (!((((Active*)get_instance(playerothers_123_instances))->alterables->values.get(4)) <= (0))) goto event_1948_58_end;
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(17, 1);
-        ((Active*)get_instance(guilifebasemeter_125_instances))->alterables->values.add(1, 5);
-    }
-    event_1948_58_end: ;
-}
-void Frames::event_func_12923()
-{
-    // event 1949_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1949_58_end;
-        bossspadecard_2128_instances.clear_selection();
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(6)) == (1))) { it.deselect(); continue; }
-        }
-        if (!bossspadecard_2128_instances.has_selection()) goto event_1949_58_end;
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
+        if (!enemybikeninja_3297_instances.has_selection()) goto event_1599_58_end;
+        for (ObjectIterator it(enemybikeninja_3297_instances); !it.end(); ++it) {
             ((Active*)*it)->force_animation(7);
-            ((Active*)*it)->set_angle(0-atan2_deg(((Active*)*it)->alterables->values.get(3), ((Active*)*it)->alterables->values.get(2)), 0);
-            ((Active*)*it)->alterables->values.add(13, 1);
         }
     }
-    event_1949_58_end: ;
+    event_1599_58_end: ;
 }
-void Frames::event_func_12924()
+void Frames::event_func_12902()
 {
-    // event 1950_58
+    // event 1600_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1950_58_end;
-        bossspadecard_2128_instances.clear_selection();
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->overlaps_background())) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(6)) == (1))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(13)) > (3))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_1600_58_end;
+        enemybikeninja_3297_instances.clear_selection();
+        for (ObjectIterator it(enemybikeninja_3297_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) == (1))) { it.deselect(); continue; }
         }
-        if (!bossspadecard_2128_instances.has_selection()) goto event_1950_58_end;
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->flags.enable(6);
+        if (!enemybikeninja_3297_instances.has_selection()) goto event_1600_58_end;
+        for (ObjectIterator it(enemybikeninja_3297_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(9);
         }
     }
-    event_1950_58_end: ;
+    event_1600_58_end: ;
 }
-void Frames::event_func_12925()
+void Frames::event_func_12903()
 {
-    // event 1951_58
+    // event 1601_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1951_58_end;
-        bossspadecard_2128_instances.clear_selection();
-        qualifier_7.clear_selection();
-        if (!check_overlap(bossspadecard_2128_instances, qualifier_7)) goto event_1951_58_end;
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(6)) == (1))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_1601_58_end;
+        enemybikeninja_3297_instances.clear_selection();
+        for (ObjectIterator it(enemybikeninja_3297_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(4)) > (1))) { it.deselect(); continue; }
+            if (!(((Active*)(*it))->alterables->flags.is_off(1))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(0)) != (-2))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(0)) < (3))) { it.deselect(); continue; }
         }
-        if (!bossspadecard_2128_instances.has_selection()) goto event_1951_58_end;
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->flags.enable(6);
+        if (!enemybikeninja_3297_instances.has_selection()) goto event_1601_58_end;
+        for (ObjectIterator it(enemybikeninja_3297_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->flags.enable(1);
+        }
+        for (ObjectIterator it(enemybikeninja_3297_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_shader(Render::INVERT);
         }
     }
-    event_1951_58_end: ;
+    event_1601_58_end: ;
 }
-void Frames::event_func_12926()
+void Frames::event_func_12904()
 {
-    // event 1952_58
+    // event 1602_58
+    bool or_result_1602_58 = false;
+    bool or_temp_result_1602_58_0 = false;
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1952_58_end;
-        bossspadecard_2128_instances.clear_selection();
-        playerreflect_447_instances.clear_selection();
-        if (!check_overlap(bossspadecard_2128_instances, playerreflect_447_instances)) goto event_1952_58_end;
-        if (!(((Active*)get_instance(playerreflect_447_instances))->flags & VISIBLE)) goto event_1952_58_end;
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(6)) == (1))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto or_event_1602_58_0_end;
+        enemybikeninja_3297_instances.clear_selection();
+        for (ObjectIterator it(enemybikeninja_3297_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(4)) <= (1))) { it.deselect(); continue; }
+            if (!(((Active*)(*it))->alterables->flags.is_on(1))) { it.deselect(); continue; }
         }
-        if (!bossspadecard_2128_instances.has_selection()) goto event_1952_58_end;
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->flags.enable(6);
+        if (!enemybikeninja_3297_instances.has_selection()) goto or_event_1602_58_0_end;
+        or_result_1602_58 = true;
+        or_temp_result_1602_58_0 = true;
+    }
+    or_event_1602_58_0_end: ;
+    enemybikeninja_3297_instances.clear_saved_selection();
+    if (or_temp_result_1602_58_0) {
+        enemybikeninja_3297_instances.save_selection();
+    }
+    // event 1602_58
+    bool or_temp_result_1602_58_1 = false;
+    {
+        if (!(group_main_engine_1)) goto or_event_1602_58_1_end;
+        enemybikeninja_3297_instances.clear_selection();
+        for (ObjectIterator it(enemybikeninja_3297_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) == (-2))) { it.deselect(); continue; }
+            if (!(((Active*)(*it))->alterables->flags.is_on(1))) { it.deselect(); continue; }
+        }
+        if (!enemybikeninja_3297_instances.has_selection()) goto or_event_1602_58_1_end;
+        or_result_1602_58 = true;
+        or_temp_result_1602_58_1 = true;
+        or_event_1602_58_1_end: ;
+        if (or_temp_result_1602_58_1) {
+            enemybikeninja_3297_instances.save_selection();
+        }
+        if (!or_result_1602_58) goto or_final_or_event_1602_58_1_end;
+        enemybikeninja_3297_instances.empty_selection();
+        if (or_temp_result_1602_58_0 || or_temp_result_1602_58_1) {
+            enemybikeninja_3297_instances.restore_selection();
+        }
+        for (ObjectIterator it(enemybikeninja_3297_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->flags.disable(1);
+        }
+        for (ObjectIterator it(enemybikeninja_3297_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_shader(Render::NONE);
         }
     }
-    event_1952_58_end: ;
+    or_final_or_event_1602_58_1_end: ;
 }
-void Frames::event_func_12927()
+void Frames::event_func_12905()
 {
-    // event 1953_58
+    // event 1603_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1953_58_end;
-        bossspadecard_2128_instances.clear_selection();
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->alterables->flags.is_on(6))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(6)) == (1))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_1603_58_end;
+        enemybikeninjamask_3296_instances.clear_selection();
+        for (ObjectIterator it(enemybikeninjamask_3296_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(16, 0);
         }
-        if (!bossspadecard_2128_instances.has_selection()) goto event_1953_58_end;
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            ((Active*)*it)->destroy();
+    }
+    event_1603_58_end: ;
+}
+void Frames::event_func_12906()
+{
+    // event 1604_58
+    {
+        if (!(group_main_engine_1)) goto event_1604_58_end;
+        enemybikeninjamask_3296_instances.clear_selection();
+        for (ObjectIterator it(enemybikeninjamask_3296_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (0))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->get_x()) > (frame_left()+global_values->get(16)+30))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->get_x()) < (frame_left()+global_values->get(16)+230))) { it.deselect(); continue; }
         }
-        media.play_id(SOUND_XPLODE_2_240, -1, 1);
-        ((Active*)get_instance(mastercamera_430_instances))->alterables->values.set(25, get_min(((Active*)get_instance(mastercamera_430_instances))->alterables->values.get(25)+3, 3));
-        FrameObject * single_instance_1953_58_0; single_instance_1953_58_0 = NULL;
+        if (!enemybikeninjamask_3296_instances.has_selection()) goto event_1604_58_end;
+        for (ObjectIterator it(enemybikeninjamask_3296_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(16, 1);
+        }
+    }
+    event_1604_58_end: ;
+}
+void Frames::event_func_12907()
+{
+    // event 1605_58
+    {
+        if (!(group_main_engine_1)) goto event_1605_58_end;
+        enemybikeninjamask_3296_instances.clear_selection();
+        for (ObjectIterator it(enemybikeninjamask_3296_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (0))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->get_x()) < (frame_left()-30))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->get_x()) > (frame_left()-230))) { it.deselect(); continue; }
+        }
+        if (!enemybikeninjamask_3296_instances.has_selection()) goto event_1605_58_end;
+        for (ObjectIterator it(enemybikeninjamask_3296_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(16, 1);
+        }
+    }
+    event_1605_58_end: ;
+}
+void Frames::event_func_12908()
+{
+    // event 1606_58
+    {
+        if (!(group_main_engine_1)) goto event_1606_58_end;
+        effectbikeninjawarning_3295_instances.clear_selection();
+        for (ObjectIterator it(effectbikeninjawarning_3295_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_visible(false);
+            ((Active*)*it)->alterables->values.set(2, ((Active*)get_instance(enemybikeninjamask_3296_instances, it.current_index, default_active_instance))->alterables->values.get(16));
+            ((Active*)*it)->alterables->values.set(0, ((Active*)get_instance(enemybikeninjamask_3296_instances, it.current_index, default_active_instance))->get_x());
+            ((Active*)*it)->alterables->values.set(1, ((Active*)get_instance(enemybikeninjamask_3296_instances, it.current_index, default_active_instance))->get_y());
+            ((Active*)*it)->set_x(get_max(frame_left()+20, get_min(((Active*)*it)->alterables->values.get(0), frame_left()+global_values->get(16)-20)));
+            ((Active*)*it)->set_y(((Active*)*it)->alterables->values.get(1));
+        }
+    }
+    event_1606_58_end: ;
+}
+void Frames::event_func_12909()
+{
+    // event 1607_58
+    {
+        if (!(group_main_engine_1)) goto event_1607_58_end;
+        effectbikeninjawarning_3295_instances.clear_selection();
+        for (ObjectIterator it(effectbikeninjawarning_3295_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(2)) == (1))) { it.deselect(); continue; }
+        }
+        if (!effectbikeninjawarning_3295_instances.has_selection()) goto event_1607_58_end;
+        for (ObjectIterator it(effectbikeninjawarning_3295_instances); !it.end(); ++it) {
+            ((Active*)*it)->set_visible(true);
+        }
+    }
+    event_1607_58_end: ;
+}
+void Frames::event_func_12910()
+{
+    // event 1608_58
+    {
+        if (!(group_main_engine_1)) goto event_1608_58_end;
+        enemybikeninja_3297_instances.clear_selection();
+        for (ObjectIterator it(enemybikeninja_3297_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(0)) == (-2))) { it.deselect(); continue; }
+        }
+        if (!enemybikeninja_3297_instances.has_selection()) goto event_1608_58_end;
+        for (ObjectIterator it(enemybikeninja_3297_instances); !it.end(); ++it) {
+            ((Active*)*it)->force_animation(10);
+        }
+    }
+    event_1608_58_end: ;
+}
+void Frames::event_func_12911()
+{
+    // event 1609_58
+    {
+        if (!(group_main_engine_1)) goto event_1609_58_end;
+        enemybikeninjamask_3296_instances.clear_selection();
+        for (ObjectIterator it(enemybikeninjamask_3296_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (-2))) { it.deselect(); continue; }
+        }
+        if (!enemybikeninjamask_3296_instances.has_selection()) goto event_1609_58_end;
+        for (ObjectIterator it(enemybikeninjamask_3296_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(2, 3);
+            ((Active*)*it)->alterables->values.set(7, 0);
+            ((Active*)*it)->alterables->values.set(8, 15);
+        }
+    }
+    event_1609_58_end: ;
+}
+void Frames::event_func_12912()
+{
+    // event 1610_58
+    {
+        if (!(group_main_engine_1)) goto event_1610_58_end;
+        enemybikeninjamask_3296_instances.clear_selection();
+        for (ObjectIterator it(enemybikeninjamask_3296_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (-2))) { it.deselect(); continue; }
+            if (!(((Active*)(*it))->alterables->flags.is_on(4))) { it.deselect(); continue; }
+        }
+        if (!enemybikeninjamask_3296_instances.has_selection()) goto event_1610_58_end;
+        for (ObjectIterator it(enemybikeninjamask_3296_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(3, 0);
+        }
+        FrameObject * single_instance_1610_58_0; single_instance_1610_58_0 = NULL;
         // select single: true false false
-        for (ObjectIterator p_it(bossspadecard_2128_instances); !p_it.end(); ++p_it) {
+        for (ObjectIterator p_it(enemybikeninjamask_3296_instances); !p_it.end(); ++p_it) {
             FrameObject * parent = ((Active*)*p_it);
             {
                 FrameObject * new_obj;
                 new_obj = add_object(create_effectswhiteburst_5(parent->x + 0, parent->y + 0), parent->layer);
-                if (single_instance_1953_58_0 == NULL)
-                    single_instance_1953_58_0 = new_obj;
+                if (single_instance_1610_58_0 == NULL)
+                    single_instance_1610_58_0 = new_obj;
             }
         }
+        if (single_instance_1610_58_0 == NULL) {
+            single_instance_1610_58_0 = add_object(create_effectswhiteburst_5(0, 0), 0);
+            single_instance_1610_58_0->destroy();
+        }
+        media.play_id(SOUND_JETBOOST_2_61, -1, 1);
     }
-    event_1953_58_end: ;
+    event_1610_58_end: ;
 }
-void Frames::event_func_12928()
+void Frames::event_func_12913()
 {
-    // event 1954_58
+    // event 1611_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1954_58_end;
-        bossspadecard_2128_instances.clear_selection();
-        playercharactersensor_383_instances.clear_selection();
-        if (!check_overlap(bossspadecard_2128_instances, playercharactersensor_383_instances)) goto event_1954_58_end;
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(6)) == (1))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(3))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_1611_58_end;
+        enemybikeninjamask_3296_instances.clear_selection();
+        for (ObjectIterator it(enemybikeninjamask_3296_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (-1))) { it.deselect(); continue; }
+            if (((Active*)(*it))->is_near_border(-80)) { it.deselect(); continue; }
         }
-        if (!bossspadecard_2128_instances.has_selection()) goto event_1954_58_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(17)) == (0))) goto event_1954_58_end;
-        if (!((((Active*)get_instance(playerothers_123_instances))->alterables->values.get(4)) <= (0))) goto event_1954_58_end;
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(17, 1);
-        ((Active*)get_instance(guilifebasemeter_125_instances))->alterables->values.add(1, 10);
+        if (!enemybikeninjamask_3296_instances.has_selection()) goto event_1611_58_end;
+        for (ObjectIterator it(enemybikeninjamask_3296_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.set(3, 0);
+            ((Active*)*it)->alterables->values.set(7, ((Active*)get_instance(playermovementvalues_257_instances))->alterables->values.get(1));
+        }
     }
-    event_1954_58_end: ;
+    event_1611_58_end: ;
 }
-void Frames::event_func_12929()
+void Frames::event_func_12914()
 {
-    // event 1955_58
+    // event 1612_58
     {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1955_58_end;
-        bossspadecard_2128_instances.clear_selection();
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->is_near_border(-100))) { it.deselect(); continue; }
+        if (!(group_main_engine_1)) goto event_1612_58_end;
+        enemybikeninjamask_3296_instances.clear_selection();
+        for (ObjectIterator it(enemybikeninjamask_3296_instances); !it.end(); ++it) {
+            if (!((((Active*)(*it))->alterables->values.get(3)) == (0))) { it.deselect(); continue; }
         }
-        if (!bossspadecard_2128_instances.has_selection()) goto event_1955_58_end;
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            ((Active*)*it)->destroy();
+        if (!enemybikeninjamask_3296_instances.has_selection()) goto event_1612_58_end;
+        for (ObjectIterator it(enemybikeninjamask_3296_instances); !it.end(); ++it) {
+            ((Active*)*it)->alterables->values.add(9, 1);
         }
     }
-    event_1955_58_end: ;
-}
-void Frames::event_func_12930()
-{
-    // event 1956_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1956_58_end;
-        bossspadecard_2128_instances.clear_selection();
-        qualifier_20.clear_selection();
-        if (!check_overlap(bossspadecard_2128_instances, qualifier_20)) goto event_1956_58_end;
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->alterables->flags.is_on(3))) { it.deselect(); continue; }
-        }
-        if (!bossspadecard_2128_instances.has_selection()) goto event_1956_58_end;
-        for (QualifierIterator it(qualifier_20); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(2)) <= (0))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(5))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_off(6))) { it.deselect(); continue; }
-        }
-        if (!qualifier_20.has_selection()) goto event_1956_58_end;
-        FrameObject * single_instance_1956_58_0; single_instance_1956_58_0 = pick_random(qualifier_20);
-        if (single_instance_1956_58_0 == NULL) goto event_1956_58_end;
-        ((Active*)((Active*)single_instance_1956_58_0))->alterables->values.set(2, 3);
-        ((Active*)((Active*)single_instance_1956_58_0))->alterables->values.set(23, ((Active*)get_single(bossspadecard_2128_instances, default_active_instance))->alterables->values.get(2)/math_helper/2.0);
-        ((Active*)((Active*)single_instance_1956_58_0))->alterables->values.set(24, ((Active*)get_single(bossspadecard_2128_instances, default_active_instance))->alterables->values.get(3)/math_helper/2.0);
-        media.play_id(SOUND_COMMON_HIT_2_24, -1, 1);
-        ((Active*)((Active*)single_instance_1956_58_0))->alterables->values.sub(0, 5);
-        {
-            ((Active*)single_instance_1956_58_0)->set_shader(Render::INVERT);
-        }
-        playerprojectile_320_instances.clear_selection();
-        for (ObjectIterator it(playerprojectile_320_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->flags.enable(3);
-        }
-    }
-    event_1956_58_end: ;
-}
-void Frames::event_func_12931()
-{
-    // event 1957_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_bosses_1)) goto event_1957_58_end;
-        bossspadecard_2128_instances.clear_selection();
-        qualifier_20.clear_selection();
-        if (!check_overlap(bossspadecard_2128_instances, qualifier_20)) goto event_1957_58_end;
-        for (ObjectIterator it(bossspadecard_2128_instances); !it.end(); ++it) {
-            if (!(((Active*)(*it))->alterables->flags.is_on(3))) { it.deselect(); continue; }
-        }
-        if (!bossspadecard_2128_instances.has_selection()) goto event_1957_58_end;
-        for (QualifierIterator it(qualifier_20); !it.end(); ++it) {
-            if (!((((Active*)(*it))->alterables->values.get(2)) <= (0))) { it.deselect(); continue; }
-            if (!(((Active*)(*it))->alterables->flags.is_on(5))) { it.deselect(); continue; }
-        }
-        if (!qualifier_20.has_selection()) goto event_1957_58_end;
-        for (QualifierIterator it(qualifier_20); !it.end(); ++it) {
-            ((Active*)*it)->alterables->values.set(2, 3);
-        }
-        media.play_id(SOUND_COMMON_NULLHIT_2_30, -1, 1);
-        playerprojectile_320_instances.clear_selection();
-        for (ObjectIterator it(playerprojectile_320_instances); !it.end(); ++it) {
-            ((Active*)*it)->alterables->flags.enable(3);
-        }
-    }
-    event_1957_58_end: ;
-}
-void Frames::event_func_12932()
-{
-    // event 1958_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_arena_1)) goto event_1958_58_end;
-        if (!((global_values->get(4)) >= (5))) goto event_1958_58_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(23)) < (11650))) goto event_1958_58_end;
-        ((Active*)get_instance(mastercamera_430_instances))->alterables->values.set(5, height);
-    }
-    event_1958_58_end: ;
-}
-void Frames::event_func_12933()
-{
-    // event 1959_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_arena_1)) goto event_1959_58_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(23)) > (11650))) goto event_1959_58_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(24)) > (600))) goto event_1959_58_end;
-        ((Active*)get_instance(mastercamera_430_instances))->alterables->values.set(5, 776);
-        ((Active*)get_instance(mastercamera_430_instances))->alterables->values.set(3, get_min(400, get_max(((Active*)get_instance(mastercamera_430_instances))->alterables->values.get(3)+3, ((Active*)get_instance(mastercamera_430_instances))->alterables->values.get(1)-global_values->get(17)*0.5)));
-    }
-    event_1959_58_end: ;
-}
-void Frames::event_func_12934()
-{
-    // event 1960_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_arena_1)) goto event_1960_58_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(24)) < (((Active*)get_instance(mastercamera_430_instances))->alterables->values.get(3)))) goto event_1960_58_end;
-        ((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.set(24, ((Active*)get_instance(mastercamera_430_instances))->alterables->values.get(3));
-    }
-    event_1960_58_end: ;
-}
-void Frames::event_func_12935()
-{
-    // event 1961_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_arena_1)) goto event_1961_58_end;
-        if (!((global_values->get(3)%math_helper%60) == (0))) goto event_1961_58_end;
-        thcrowd_3181_instances.clear_selection();
-        for (ObjectIterator it(thcrowd_3181_instances); !it.end(); ++it) {
-            ((Active*)*it)->force_speed(8+randrange(30));
-            ((Active*)*it)->move_back();
-        }
-    }
-    event_1961_58_end: ;
-}
-void Frames::event_func_12936()
-{
-    // event 1962_58
-    {
-        if (!(group_main_engine_1 && group_main_engine_level_specific_methods_arena_1)) goto event_1962_58_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(23)) > (11650))) goto event_1962_58_end;
-        if (!((((Active*)get_instance(playermovementvalues_245_instances))->alterables->values.get(24)) > (600))) goto event_1962_58_end;
-        if (!((((Active*)get_instance(guigoalmessage_3195_instances))->alterables->values.get(0)) == (0))) goto event_1962_58_end;
-        {
-            double check_value = 11600;
-            enemybikeninja_3172_instances.clear_selection();
-            for (ObjectIterator it(enemybikeninja_3172_instances); !it.end(); ++it) {
-                if (!((*it)->alterables->values.get(5) < check_value)) it.deselect();
-            }
-            enemybikeninjamask_3171_instances.clear_selection();
-            for (ObjectIterator it(enemybikeninjamask_3171_instances); !it.end(); ++it) {
-                if (!((*it)->alterables->values.get(5) < check_value)) it.deselect();
-            }
-        }
-        for (ObjectIterator it(enemybikeninja_3172_instances); !it.end(); ++it) {
-            ((Active*)*it)->destroy();
-        }
-        for (ObjectIterator it(enemybikeninjamask_3171_instances); !it.end(); ++it) {
-            ((Active*)*it)->destroy();
-        }
-    }
-    event_1962_58_end: ;
+    event_1612_58_end: ;
 }

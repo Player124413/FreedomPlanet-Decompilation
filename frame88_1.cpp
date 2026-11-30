@@ -4,7 +4,7 @@
 Frame88::Frame88()
 : FrameData()
 {
-    name = std::string("AVI", 3);
+    name = std::string("Frame 9", 7);
 }
 void Frame88::init()
 {

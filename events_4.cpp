@@ -1052,6 +1052,8 @@ void Frames::event_func_322()
                 loop_clear_index++;
             }
         }
+        // {}
+        // {}
     }
     event_86_1_end: ;
 }
@@ -1066,7 +1068,7 @@ void Frames::event_func_323()
             goto event_88_1_end;
         }
         not_always_88_1 = loop_count + 2;
-        ((ArrayObject*)get_instance(recorddata_34_instances))->save(get_app_drive()+get_app_dir()+str_records_dat_9);
+        ((ArrayObject*)get_instance(recorddata_34_instances))->save(str_records_dat_9);
         ((SteamObject*)get_instance(sarassteampluginfreedomplanet_26_instances))->upload("./records.dat");
     }
     event_88_1_end: ;

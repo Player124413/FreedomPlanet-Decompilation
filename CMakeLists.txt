@@ -1,20 +1,18 @@
 cmake_minimum_required (VERSION 2.6)
 project(Chowdren)
 
-#add_compile_definitions(CHOWDREN_ENABLE_STEAM)
-#add_compile_definitions(CHOWDREN_WAIT)
-
 if(MSVC)
     link_libraries(legacy_stdio_definitions)
 endif()
 
-set(Boost_INCLUDE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/Chowdren/Boost")
 set(CHOWDREN_BASE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/Chowdren/base")
 set(APP_NAME "Freedom Planet")
 set(APP_VERSION "1.0.0.0")
 set(APP_COPYRIGHT "Stephen Strife DiDuro")
 
 set(USE_DLLS FALSE)
+
+set(APP_PLATFORM "d3d")
 
 set(FRAMESRCS
     frame1_1.cpp
@@ -105,7 +103,6 @@ set(FRAMESRCS
     frame86_1.cpp
     frame87_1.cpp
     frame88_1.cpp
-    frame89_1.cpp
 )
 
 set(EVENTSRCS
@@ -369,6 +366,11 @@ set(EVENTSRCS
     events_258.cpp
     events_259.cpp
     events_260.cpp
+    events_261.cpp
+    events_262.cpp
+    events_263.cpp
+    events_264.cpp
+    events_265.cpp
 )
 
 set(OBJECTSRCS
@@ -418,6 +420,7 @@ set(OBJECTSRCS
 
 set(EXTSRCS
     ${CHOWDREN_BASE_DIR}/objects/active.cpp
+    ${CHOWDREN_BASE_DIR}/objects/advdir.cpp
     ${CHOWDREN_BASE_DIR}/objects/arrayext.cpp
     ${CHOWDREN_BASE_DIR}/objects/backdrop.cpp
     ${CHOWDREN_BASE_DIR}/objects/counter.cpp
@@ -431,5 +434,14 @@ set(EXTSRCS
     ${CHOWDREN_BASE_DIR}/objects/textblitter.cpp
     ${CHOWDREN_BASE_DIR}/objects/windowcontrol.cpp
 )
+
+set(CHOWDREN_STEAM_APPID 248310)
+set(CHOWDREN_POINT_FILTER 1)
+set(CHOWDREN_IS_FP 1)
+set(CHOWDREN_USE_BLITTER 1)
+set(CHOWDREN_OBSTACLE_IMAGE 1)
+set(CHOWDREN_TEXTURE_GC 1)
+set(CHOWDREN_QUICK_SCALE 1)
+set(CHOWDREN_FORCE_REMOTE 1)
 
 include(${CHOWDREN_BASE_DIR}/CMakeLists.txt)

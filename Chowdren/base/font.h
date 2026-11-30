@@ -9,6 +9,8 @@ typedef enum
     ALIGN_HCENTER = 1 << 1,
     ALIGN_RIGHT = 1 << 2,
     ALIGN_JUSTIFY = 1 << 3,
+    ALIGN_HORIZONTAL = ALIGN_LEFT | ALIGN_HCENTER | ALIGN_RIGHT |
+                       ALIGN_JUSTIFY,
     ALIGN_TOP = 1 << 4,
     ALIGN_BOTTOM = 1 << 5,
     ALIGN_VCENTER = 1 << 6
@@ -17,36 +19,33 @@ typedef enum
 #ifdef CHOWDREN_USE_FT2
 
 #include <math.h>
-#include "include_gl.h"
 #include "types.h"
 #include "datastream.h"
 #include <string>
 #include "color.h"
-
+#include "render.h"
 
 class FTPoint
 {
     public:
+        double values[2];
+
         inline FTPoint()
         {
             values[0] = 0;
             values[1] = 0;
-            values[2] = 0;
         }
 
-        inline FTPoint(const double x, const double y,
-                       const double z = 0)
+        inline FTPoint(const double x, const double y)
         {
             values[0] = x;
             values[1] = y;
-            values[2] = z;
         }
 
         inline FTPoint& operator += (const FTPoint& point)
         {
             values[0] += point.values[0];
             values[1] += point.values[1];
-            values[2] += point.values[2];
 
             return *this;
         }
@@ -56,7 +55,6 @@ class FTPoint
             FTPoint temp;
             temp.values[0] = values[0] + point.values[0];
             temp.values[1] = values[1] + point.values[1];
-            temp.values[2] = values[2] + point.values[2];
 
             return temp;
         }
@@ -65,7 +63,6 @@ class FTPoint
         {
             values[0] -= point.values[0];
             values[1] -= point.values[1];
-            values[2] -= point.values[2];
 
             return *this;
         }
@@ -75,7 +72,6 @@ class FTPoint
             FTPoint temp;
             temp.values[0] = values[0] - point.values[0];
             temp.values[1] = values[1] - point.values[1];
-            temp.values[2] = values[2] - point.values[2];
 
             return temp;
         }
@@ -85,7 +81,6 @@ class FTPoint
             FTPoint temp;
             temp.values[0] = values[0] * multiplier;
             temp.values[1] = values[1] * multiplier;
-            temp.values[2] = values[2] * multiplier;
 
             return temp;
         }
@@ -99,8 +94,7 @@ class FTPoint
         inline friend double operator * (FTPoint &a, FTPoint& b)
         {
             return a.values[0] * b.values[0]
-                 + a.values[1] * b.values[1]
-                 + a.values[2] * b.values[2];
+                 + a.values[1] * b.values[1];
         }
 
         friend bool operator == (const FTPoint &a, const FTPoint &b);
@@ -113,30 +107,26 @@ class FTPoint
 
         inline void X(double x) { values[0] = x; };
         inline void Y(double y) { values[1] = y; };
-        inline void Z(double z) { values[2] = z; };
 
         inline double X() const { return values[0]; };
         inline double Y() const { return values[1]; };
-        inline double Z() const { return values[2]; };
         inline float Xf() const { return float(values[0]); };
         inline float Yf() const { return float(values[1]); };
-        inline float Zf() const { return float(values[2]); };
-
-    private:
-        double values[3];
 };
 
 class FTBBox
 {
     public:
+        FTPoint lower, upper;
+
         FTBBox()
-        :   lower(0.0f, 0.0f, 0.0f),
-            upper(0.0f, 0.0f, 0.0f)
+        :   lower(0.0f, 0.0f),
+            upper(0.0f, 0.0f)
         {}
 
-        FTBBox(float lx, float ly, float lz, float ux, float uy, float uz)
-        :   lower(lx, ly, lz),
-            upper(ux, uy, uz)
+        FTBBox(float lx, float ly, float ux, float uy)
+        :   lower(lx, ly),
+            upper(ux, uy)
         {}
 
         FTBBox(FTPoint l, FTPoint u)
@@ -149,22 +139,21 @@ class FTBBox
 
         void Invalidate()
         {
-            lower = FTPoint(1.0f, 1.0f, 1.0f);
-            upper = FTPoint(-1.0f, -1.0f, -1.0f);
+            lower = FTPoint(1.0f, 1.0f);
+            upper = FTPoint(-1.0f, -1.0f);
         }
 
         bool IsValid()
         {
             return lower.X() <= upper.X()
-                && lower.Y() <= upper.Y()
-                && lower.Z() <= upper.Z();
+                && lower.Y() <= upper.Y();
         }
 
 
-        FTBBox& operator += (const FTPoint & vector)
+        FTBBox& operator += (const FTPoint & v)
         {
-            lower += vector;
-            upper += vector;
+            lower += v;
+            upper += v;
 
             return *this;
         }
@@ -173,10 +162,8 @@ class FTBBox
         {
             if(bbox.lower.X() < lower.X()) lower.X(bbox.lower.X());
             if(bbox.lower.Y() < lower.Y()) lower.Y(bbox.lower.Y());
-            if(bbox.lower.Z() < lower.Z()) lower.Z(bbox.lower.Z());
             if(bbox.upper.X() > upper.X()) upper.X(bbox.upper.X());
             if(bbox.upper.Y() > upper.Y()) upper.Y(bbox.upper.Y());
-            if(bbox.upper.Z() > upper.Z()) upper.Z(bbox.upper.Z());
 
             return *this;
         }
@@ -190,9 +177,6 @@ class FTBBox
         {
             return lower;
         }
-
-    private:
-        FTPoint lower, upper;
 };
 
 
@@ -290,14 +274,18 @@ class FTCharToGlyphIndexMap
 };
 
 class FTGlyph;
-class FTFont;
+class FTTextureFont;
 
 typedef vector<FTGlyph*> GlyphVector;
 
 class FTGlyphContainer
 {
 public:
-    FTGlyphContainer(FTFont* font);
+    FTTextureFont* font;
+    FTCharToGlyphIndexMap charMap;
+    GlyphVector glyphs;
+
+    FTGlyphContainer(FTTextureFont* font);
     ~FTGlyphContainer();
     unsigned int FontIndex(const unsigned int characterCode);
     void Add(FTGlyph* glyph, const unsigned int characterCode);
@@ -308,48 +296,74 @@ public:
     FTPoint Render(const unsigned int characterCode,
                    const unsigned int nextCharacterCode,
                    FTPoint penPosition);
-
-private:
-    FTFont* font;
-    FTCharToGlyphIndexMap charMap;
-    GlyphVector glyphs;
 };
 
-class FTFont
+class FTGlyph
+{
+public:
+    unsigned int charcode;
+    FTPoint advance;
+    FTBBox bBox;
+    int width;
+    int height;
+    FTPoint corner;
+    FTPoint uv[2];
+    Texture tex;
+
+    FTGlyph(FileStream & stream, char * data, int x_offset, int y_offset,
+            int tex_width, int tex_height);
+    ~FTGlyph();
+    const FTPoint& Render(const FTPoint& pen);
+    float Advance() const;
+    const FTBBox& BBox() const;
+};
+
+class FTTextureFont
 {
 public:
     int size;
     float width, height;
     float ascender, descender;
+    int flags;
 
-    bool hasKerningTable;
     int numGlyphs;
+    int textureWidth;
+    int textureHeight;
+    Texture tex;
+    int glyphHeight;
+    int glyphWidth;
+    unsigned int padding;
+    int xOffset;
+    int yOffset;
+    FTGlyphContainer * glyphList;
+    FTPoint pen;
+    // XXX hack
+    static Color color;
+    static bool custom_shader;
 
-    FTFont(FileStream & fp);
+    enum FontFlags
+    {
+        BOLD = 1 << 0
+    };
+
+    FTTextureFont(FileStream & stream);
+    ~FTTextureFont();
 
     FTPoint KernAdvance(unsigned int index1, unsigned int index2);
 
-    virtual ~FTFont();
-    virtual float Ascender() const;
-    virtual float Descender() const;
-    virtual float LineHeight() const;
-    virtual FTBBox BBox(const char *s, const int len = -1,
-                        FTPoint position = FTPoint(),
-                        FTPoint spacing = FTPoint());
-    virtual FTBBox BBox(const wchar_t *s, const int len = -1,
-                        FTPoint position = FTPoint(),
-                        FTPoint spacing = FTPoint());
-    virtual float Advance(const char *s, const int len = -1,
-                          FTPoint spacing = FTPoint());
-    virtual float Advance(const wchar_t *s, const int len = -1,
-                          FTPoint spacing = FTPoint());
-    virtual FTPoint Render(const char *s, const int len,
-                           FTPoint, FTPoint);
-    virtual FTPoint Render(const wchar_t *s, const int len,
-                           FTPoint, FTPoint);
-    virtual bool CheckGlyph(const unsigned int chr) = 0;
-    FTGlyphContainer* glyphList;
-    FTPoint pen;
+    float Ascender() const;
+    float Descender() const;
+    float LineHeight() const;
+    FTBBox BBox(const char *s, const int len = -1,
+                FTPoint position = FTPoint(),
+                FTPoint spacing = FTPoint());
+    FTBBox BBox(const wchar_t *s, const int len = -1,
+                FTPoint position = FTPoint(),
+                FTPoint spacing = FTPoint());
+    float Advance(const char *s, const int len = -1,
+                  FTPoint spacing = FTPoint());
+    float Advance(const wchar_t *s, const int len = -1,
+                  FTPoint spacing = FTPoint());
 
     template <typename T>
     inline FTBBox BBoxI(const T *s, const int len,
@@ -361,63 +375,6 @@ public:
     template <typename T>
     inline FTPoint RenderI(const T *s, const int len,
                            FTPoint position, FTPoint spacing);
-};
-
-class FTGlyph
-{
-public:
-    unsigned int charcode;
-    bool loaded;
-    FTPoint advance;
-    FTBBox bBox;
-    char * data;
-
-    FTGlyph(FileStream & stream);
-    void Load(int id, int xOffset, int yOffset, int tex_width, int tex_height);
-    ~FTGlyph();
-    const FTPoint& Render(const FTPoint& pen);
-    static void ResetActiveTexture() { activeTextureID = 0; }
-    float Advance() const;
-    const FTBBox& BBox() const;
-
-private:
-    int width;
-    int height;
-    FTPoint corner;
-    FTPoint uv[2];
-    int glTextureID;
-    static GLint activeTextureID;
-};
-
-class FTTextureFont : public FTFont
-{
-public:
-    GLsizei maximumGLTextureSize;
-    GLsizei textureWidth;
-    GLsizei textureHeight;
-    vector<GLuint> textureIDList;
-    int glyphHeight;
-    int glyphWidth;
-    unsigned int padding;
-    unsigned int remGlyphs;
-    int xOffset;
-    int yOffset;
-    static Color color;
-
-    FTTextureFont(FileStream & stream);
-    ~FTTextureFont();
-    void CalculateTextureSize();
-    GLuint CreateTexture();
-
-    template <typename T>
-    inline FTPoint RenderI(const T* string, const int len,
-                           FTPoint position, FTPoint spacing)
-    {
-        FTGlyph::ResetActiveTexture();
-        FTPoint tmp = FTFont::Render(string, len,
-                                     position, spacing);
-        return tmp;
-    }
 
     FTPoint Render(const char * string, const int len,
                    FTPoint position, FTPoint spacing);
@@ -435,12 +392,13 @@ class FTSimpleLayout
                     FTPoint position = FTPoint());
         FTBBox BBox(const wchar_t* string, const int len = -1,
                     FTPoint position = FTPoint());
+        int get_lines(const char * s, const int len = -1);
         void Render(const char *string, const int len = -1,
                     FTPoint position = FTPoint());
         void Render(const wchar_t *string, const int len = -1,
                             FTPoint position = FTPoint());
-        void SetFont(FTFont *fontInit);
-        FTFont *GetFont();
+        void SetFont(FTTextureFont *fontInit);
+        FTTextureFont *GetFont();
         void SetLineLength(const float LineLength);
         float GetLineLength() const;
         void SetAlignment(const TextAlignment Alignment);
@@ -453,7 +411,7 @@ class FTSimpleLayout
                                  FTPoint position, const float extraSpace);
         FTPoint pen;
     private:
-        FTFont *currentFont;
+        FTTextureFont *currentFont;
         float lineLength;
         TextAlignment alignment;
         float lineSpacing;
@@ -480,7 +438,7 @@ class FTSimpleLayout
                                  FTPoint position, const float extraSpace);
         template <typename T>
         void WrapTextI(const T* buf, const int len, FTPoint position,
-                       FTBBox *bounds);
+                       FTBBox *bounds, int & lines);
 
         template <typename T>
         void OutputWrappedI(const T* buf, const int len, FTPoint position,

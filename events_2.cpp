@@ -184,6 +184,7 @@ void Frames::event_func_87()
         set_lives(get_max(global_values->get(28)-1, 1));
         ((ArrayObject*)get_instance(savedata_28_instances))->set_value(((ArrayObject*)get_instance(savedata_28_instances))->get_value(1, 7)+1, 1, 7);
         ((ArrayObject*)get_instance(savedata_28_instances))->set_value(((ArrayObject*)get_instance(savedata_28_instances))->get_value(3, 3)+1, 3, 3);
+        global_values->set(23, 1);
     }
     event_239_0_end: ;
 }
@@ -373,7 +374,7 @@ void Frames::event_func_99()
         }
         if (!sparkletrail_15_instances.has_selection()) goto event_10_0_end;
         for (ObjectIterator it(sparkletrail_15_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(frame_left()+30+(global_values->get(16)/math_helper/2)+cos_deg(((Active*)*it)->alterables->values.get(0))*-1*get_min(150+((Active*)*it)->alterables->values.get(0)*0.5, 190));
+            ((Active*)*it)->set_x(frame_left()+30+(global_values->get(16)/MathHelper()/2)+cos_deg(((Active*)*it)->alterables->values.get(0))*-1*get_min(150+((Active*)*it)->alterables->values.get(0)*0.5, 190));
             ((Active*)*it)->set_y(frame_top()+120+sin_deg(((Active*)*it)->alterables->values.get(0))*-1*get_max(130-((Active*)*it)->alterables->values.get(0)*0.5, 80));
             ((Active*)*it)->alterables->values.add(0, 2.25);
         }
@@ -401,8 +402,12 @@ void Frames::event_func_100()
                     single_instance_11_0_0 = new_obj;
             }
         }
-        ((Active*)((Active*)single_instance_11_0_0))->set_x(((Active*)single_instance_11_0_0)->get_x()-6+randrange(13));
-        ((Active*)((Active*)single_instance_11_0_0))->set_y(((Active*)single_instance_11_0_0)->get_y()-2+randrange(5));
+        if (single_instance_11_0_0 == NULL) {
+            single_instance_11_0_0 = add_object(create_sparkle_3(0, 0), 0);
+            single_instance_11_0_0->destroy();
+        }
+        ((Active*)((Active*)single_instance_11_0_0))->set_x(((Active*)single_instance_11_0_0)->get_x()-6+randrange_event(13));
+        ((Active*)((Active*)single_instance_11_0_0))->set_y(((Active*)single_instance_11_0_0)->get_y()-2+randrange_event(5));
         ((Active*)((Active*)single_instance_11_0_0))->set_scale(get_max(1.5-((Active*)get_single(sparkletrail_15_instances, default_active_instance))->alterables->values.get(0)*0.01, 1));
     }
     event_11_0_end: ;
@@ -499,8 +504,8 @@ void Frames::event_func_104()
             sparkle_3_instances.add_back();
         }
         for (ObjectIterator it(sparkle_3_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(((Active*)get_single(gtlogo1_13_instances, it.current_index, default_active_instance))->get_x()-135+randrange(271));
-            ((Active*)*it)->set_y(((Active*)get_single(gtlogo1_13_instances, it.current_index, default_active_instance))->get_y()-20+randrange(41));
+            ((Active*)*it)->set_x(((Active*)get_single(gtlogo1_13_instances, it.current_index, default_active_instance))->get_x()-135+randrange_event(271));
+            ((Active*)*it)->set_y(((Active*)get_single(gtlogo1_13_instances, it.current_index, default_active_instance))->get_y()-20+randrange_event(41));
         }
     }
     event_15_0_end: ;
@@ -525,8 +530,8 @@ void Frames::event_func_105()
             sparkle_3_instances.add_back();
         }
         for (ObjectIterator it(sparkle_3_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(10+randrange(width-10));
-            ((Active*)*it)->set_y(((Active*)get_single(gtlogo1_13_instances, it.current_index, default_active_instance))->get_y()-30+randrange(61));
+            ((Active*)*it)->set_x(10+randrange_event(width-10));
+            ((Active*)*it)->set_y(((Active*)get_single(gtlogo1_13_instances, it.current_index, default_active_instance))->get_y()-30+randrange_event(61));
         }
     }
     event_16_0_end: ;
@@ -588,7 +593,7 @@ void Frames::event_func_109()
         gtlogo1_13_instances.clear_selection();
         for (ObjectIterator it(gtlogo1_13_instances); !it.end(); ++it) {
             if (!((((Active*)(*it))->alterables->values.get(1)) > (0))) { it.deselect(); continue; }
-            if (!((((Active*)(*it))->alterables->values.get(0)) >= (((Active*)*it)->alterables->values.get(1)/math_helper/2))) { it.deselect(); continue; }
+            if (!((((Active*)(*it))->alterables->values.get(0)) >= (((Active*)get_single(gtlogo1_13_instances, default_active_instance))->alterables->values.get(1)/MathHelper()/2))) { it.deselect(); continue; }
         }
         if (!gtlogo1_13_instances.has_selection()) goto event_20_0_end;
         for (ObjectIterator it(gtlogo1_13_instances); !it.end(); ++it) {
@@ -687,7 +692,7 @@ void Frames::event_func_114()
         if (!gtlogo1_13_instances.has_selection()) goto event_25_0_end;
         if (once_condition_25_0) goto event_25_0_end;
         once_condition_25_0 = true;
-        media.set_channel_volume(32-1, 100);
+        media.set_channel_volume(32-1, global_values->get(25));
         media.play(str_data_bgm_m_brevon3_ogg_4, 32-1, 0);
     }
     event_25_0_end: ;
@@ -796,7 +801,7 @@ void Frames::event_func_120()
         for (ObjectIterator it(gtlogo1_13_instances); !it.end(); ++it) {
             ((Active*)*it)->alterables->flags.enable(6);
         }
-        media.set_channel_volume(32-1, 100);
+        media.set_channel_volume(32-1, global_values->get(25));
         media.play(str_data_bgm_m_title_ogg_5, 32-1, 0);
     }
     event_31_0_end: ;
@@ -863,7 +868,7 @@ void Frames::event_func_122()
         if (!gtlogo1_13_instances.has_selection()) goto event_33_0_end;
         if (!((((Active*)get_single(gtlogo1_13_instances, default_active_instance))->blend_color.get_semi_transparency()) >= (128))) goto event_33_0_end;
         if (!(!media.is_channel_playing(32-1))) goto event_33_0_end;
-        media.set_channel_volume(32-1, 100);
+        media.set_channel_volume(32-1, global_values->get(25));
         media.play(str_data_bgm_m_title_ogg_5, 32-1, 0);
     }
     event_33_0_end: ;
@@ -974,7 +979,7 @@ void Frames::event_func_127()
         // group: Location Name
         if (!(((TextBlitter*)get_instance(locationname_25_instances))->alterables->flags.is_on(0))) goto event_38_0_end;
         if (!((((TextBlitter*)get_instance(locationname_25_instances))->alterables->values.get(0)) < (string_size(((TextBlitter*)get_instance(locationname_25_instances))->alterables->strings.get(0))))) goto event_38_0_end;
-        if (!((((TextBlitter*)get_instance(locationname_25_instances))->alterables->values.get(0)%math_helper%3) == (1))) goto event_38_0_end;
+        if (!((((TextBlitter*)get_instance(locationname_25_instances))->alterables->values.get(0)%MathHelper()%3) == (1))) goto event_38_0_end;
         media.play_id(SOUND_LOCATION_NAME_406, -1, 1);
     }
     event_38_0_end: ;
@@ -1013,7 +1018,7 @@ void Frames::event_func_130()
     // event 41_0
     {
         if (!(group_cutscene_1)) goto event_41_0_end;
-        set_display_center(-1, height-global_values->get(17)*0.5-randrange(((Active*)get_instance(brevonmechflyby_11_instances))->alterables->values.get(1))*0.5);
+        set_display_center(-1, height-global_values->get(17)*0.5-randrange_event(((Active*)get_instance(brevonmechflyby_11_instances))->alterables->values.get(1))*0.5);
     }
     event_41_0_end: ;
 }
@@ -1063,7 +1068,7 @@ void Frames::event_func_134()
     {
         if (!(group_cutscene_1)) goto event_45_0_end;
         if (!((((Active*)get_instance(brevonmechflyby_11_instances))->alterables->values.get(0)) == (1))) goto event_45_0_end;
-        if (!((((Active*)get_instance(brevonmechflyby_11_instances))->alterables->values.get(2)%math_helper%50) == (3))) goto event_45_0_end;
+        if (!((((Active*)get_instance(brevonmechflyby_11_instances))->alterables->values.get(2)%MathHelper()%50) == (3))) goto event_45_0_end;
         ((Active*)get_instance(brevonmechflyby_11_instances))->alterables->values.set(1, 3);
         effectswhiteburst_5_instances.empty_selection();
         // select single: false false false
@@ -1073,12 +1078,13 @@ void Frames::event_func_134()
             effectswhiteburst_5_instances.add_back();
         }
         for (ObjectIterator it(effectswhiteburst_5_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(((Active*)*it)->get_x()-30+randrange(61));
-            ((Active*)*it)->set_y(((Active*)*it)->get_y()-20+randrange(41));
-            ((Active*)*it)->set_scale(randrange(10)*0.03+0.3);
+            ((Active*)*it)->set_x(((Active*)*it)->get_x()-30+randrange_event(61));
+            ((Active*)*it)->set_y(((Active*)*it)->get_y()-20+randrange_event(41));
+            ((Active*)*it)->set_scale(randrange_event(10)*0.03+0.3);
         }
         {
-            DynamicLoops::iterator dyn_it = (*loops).find(str_sound_explode_6+number_to_string(3+randrange(3)));
+            if (loops == NULL) goto dynamic_45_0_1_end;
+            DynamicLoops::iterator dyn_it = (*loops).find(str_sound_explode_6+number_to_string(3+randrange_event(3)));
             if (dyn_it == (*loops).end()) goto dynamic_45_0_1_end;
             DynamicLoop & dyn_loop = dyn_it->second;
             (*dyn_loop.running) = true;
@@ -1091,6 +1097,8 @@ void Frames::event_func_134()
             }
         }
         dynamic_45_0_1_end: ;
+        // {}
+        // {(5, 2): 'effectswhiteburst_5_instances'}
     }
     event_45_0_end: ;
 }
@@ -1100,7 +1108,7 @@ void Frames::event_func_135()
     {
         if (!(group_cutscene_1)) goto event_46_0_end;
         if (!((((Active*)get_instance(brevonmechflyby_11_instances))->alterables->values.get(0)) == (1))) goto event_46_0_end;
-        if (!((((Active*)get_instance(brevonmechflyby_11_instances))->alterables->values.get(2)%math_helper%70) == (9))) goto event_46_0_end;
+        if (!((((Active*)get_instance(brevonmechflyby_11_instances))->alterables->values.get(2)%MathHelper()%70) == (9))) goto event_46_0_end;
         ((Active*)get_instance(brevonmechflyby_11_instances))->alterables->values.set(1, 3);
         effectswhiteburst_5_instances.empty_selection();
         // select single: false false false
@@ -1110,12 +1118,13 @@ void Frames::event_func_135()
             effectswhiteburst_5_instances.add_back();
         }
         for (ObjectIterator it(effectswhiteburst_5_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(((Active*)*it)->get_x()-30+randrange(61));
-            ((Active*)*it)->set_y(((Active*)*it)->get_y()-20+randrange(41));
-            ((Active*)*it)->set_scale(randrange(10)*0.03+0.3);
+            ((Active*)*it)->set_x(((Active*)*it)->get_x()-30+randrange_event(61));
+            ((Active*)*it)->set_y(((Active*)*it)->get_y()-20+randrange_event(41));
+            ((Active*)*it)->set_scale(randrange_event(10)*0.03+0.3);
         }
         {
-            DynamicLoops::iterator dyn_it = (*loops).find(str_sound_explode_6+number_to_string(3+randrange(3)));
+            if (loops == NULL) goto dynamic_46_0_1_end;
+            DynamicLoops::iterator dyn_it = (*loops).find(str_sound_explode_6+number_to_string(3+randrange_event(3)));
             if (dyn_it == (*loops).end()) goto dynamic_46_0_1_end;
             DynamicLoop & dyn_loop = dyn_it->second;
             (*dyn_loop.running) = true;
@@ -1128,6 +1137,8 @@ void Frames::event_func_135()
             }
         }
         dynamic_46_0_1_end: ;
+        // {}
+        // {(5, 2): 'effectswhiteburst_5_instances'}
     }
     event_46_0_end: ;
 }
@@ -1137,7 +1148,7 @@ void Frames::event_func_136()
     {
         if (!(group_cutscene_1)) goto event_47_0_end;
         if (!((((Active*)get_instance(brevonmechflyby_11_instances))->alterables->values.get(0)) == (1))) goto event_47_0_end;
-        if (!((((Active*)get_instance(brevonmechflyby_11_instances))->alterables->values.get(2)%math_helper%60) == (15))) goto event_47_0_end;
+        if (!((((Active*)get_instance(brevonmechflyby_11_instances))->alterables->values.get(2)%MathHelper()%60) == (15))) goto event_47_0_end;
         ((Active*)get_instance(brevonmechflyby_11_instances))->alterables->values.set(1, 3);
         effectswhiteburst_5_instances.empty_selection();
         // select single: false false false
@@ -1147,9 +1158,9 @@ void Frames::event_func_136()
             effectswhiteburst_5_instances.add_back();
         }
         for (ObjectIterator it(effectswhiteburst_5_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(((Active*)*it)->get_x()-30+randrange(61));
-            ((Active*)*it)->set_y(((Active*)*it)->get_y()-20+randrange(41));
-            ((Active*)*it)->set_scale(randrange(10)*0.03+0.3);
+            ((Active*)*it)->set_x(((Active*)*it)->get_x()-30+randrange_event(61));
+            ((Active*)*it)->set_y(((Active*)*it)->get_y()-20+randrange_event(41));
+            ((Active*)*it)->set_scale(randrange_event(10)*0.03+0.3);
         }
         media.play_id(SOUND_COMMON_BLASTER1_28, -1, 1);
     }
@@ -1161,7 +1172,7 @@ void Frames::event_func_137()
     {
         if (!(group_cutscene_1)) goto event_48_0_end;
         if (!((((Active*)get_instance(brevonmechflyby_11_instances))->alterables->values.get(0)) == (1))) goto event_48_0_end;
-        if (!((((Active*)get_instance(brevonmechflyby_11_instances))->alterables->values.get(2)%math_helper%90) == (60))) goto event_48_0_end;
+        if (!((((Active*)get_instance(brevonmechflyby_11_instances))->alterables->values.get(2)%MathHelper()%90) == (60))) goto event_48_0_end;
         ((Active*)get_instance(brevonmechflyby_11_instances))->alterables->values.set(1, 3);
         effectswhiteburst_5_instances.empty_selection();
         // select single: false false false
@@ -1171,9 +1182,9 @@ void Frames::event_func_137()
             effectswhiteburst_5_instances.add_back();
         }
         for (ObjectIterator it(effectswhiteburst_5_instances); !it.end(); ++it) {
-            ((Active*)*it)->set_x(((Active*)*it)->get_x()-30+randrange(61));
-            ((Active*)*it)->set_y(((Active*)*it)->get_y()-20+randrange(41));
-            ((Active*)*it)->set_scale(randrange(10)*0.03+0.3);
+            ((Active*)*it)->set_x(((Active*)*it)->get_x()-30+randrange_event(61));
+            ((Active*)*it)->set_y(((Active*)*it)->get_y()-20+randrange_event(41));
+            ((Active*)*it)->set_scale(randrange_event(10)*0.03+0.3);
         }
         media.play_id(SOUND_BREVONMECH_LASER_343, -1, 1);
     }

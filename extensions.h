@@ -9,6 +9,7 @@
 #include "objects/text.h"
 #include "objects/quickbackdrop.h"
 #include "objects/arrayext.h"
+#include "objects/advdir.h"
 #include "objects/textblitter.h"
 #include "objects/backdrop.h"
 #include "objects/active.h"

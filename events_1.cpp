@@ -407,14 +407,14 @@ void Frames::event_func_32()
 {
     // event 62_0
     {
-        ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.set(4, get_max(((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(0, 2, 0), 1)/math_helper/100.0);
-        ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.set(5, get_max(((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(0, 2, 0), 1)/math_helper/100.0);
-        ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.set(6, get_max(((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(0, 2, 0), 1)/math_helper/100.0);
-        ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.set(7, get_max(((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(0, 2, 0), 1)/math_helper/100.0);
-        ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.set(8, get_max(((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(0, 2, 0), 1)/math_helper/100.0);
-        ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.set(9, get_max(((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(0, 2, 0), 1)/math_helper/100.0);
-        ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.set(10, get_max(((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(0, 2, 0), 1)/math_helper/100.0);
-        ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.set(11, get_max(((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(0, 2, 0), 1)/math_helper/100.0);
+        ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.set(4, get_max(((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(0, 2, 0), 1)/MathHelper()/100.0);
+        ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.set(5, get_max(((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(0, 2, 0), 1)/MathHelper()/100.0);
+        ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.set(6, get_max(((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(0, 2, 0), 1)/MathHelper()/100.0);
+        ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.set(7, get_max(((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(0, 2, 0), 1)/MathHelper()/100.0);
+        ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.set(8, get_max(((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(0, 2, 0), 1)/MathHelper()/100.0);
+        ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.set(9, get_max(((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(0, 2, 0), 1)/MathHelper()/100.0);
+        ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.set(10, get_max(((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(0, 2, 0), 1)/MathHelper()/100.0);
+        ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.set(11, get_max(((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(0, 2, 0), 1)/MathHelper()/100.0);
     }
     event_62_0_end: ;
 }
@@ -571,6 +571,7 @@ void Frames::event_func_45()
         next_frame = 7 + 0;    
     
         media.stop_channel(32-1);
+        global_values->set(23, 1);
     }
     event_240_0_end: ;
 }
@@ -785,7 +786,7 @@ void Frames::event_func_62()
     {
         if (!(group_pc_controls_input_management_record_input_1 && group_pc_controls_input_management_record_input_record_input_controller_1)) goto event_84_0_end;
         if (!((((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(loop_record_inputs_index+1, 0, 0)) == (4))) goto event_84_0_end;
-        ((ArrayObject*)get_instance(mapdata2_32_instances))->set_value(get_max(get_joystick_dummy(0.0f, ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(0))*((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(loop_record_inputs_index+1, 1, 0), 0), loop_record_inputs_index+1, 2, 0);
+        ((ArrayObject*)get_instance(mapdata2_32_instances))->set_value(get_max(get_joystick_z(((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(0))*((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(loop_record_inputs_index+1, 1, 0), 0), loop_record_inputs_index+1, 2, 0);
     }
     event_84_0_end: ;
 }
@@ -795,7 +796,7 @@ void Frames::event_func_63()
     {
         if (!(group_pc_controls_input_management_record_input_1 && group_pc_controls_input_management_record_input_record_input_controller_1)) goto event_85_0_end;
         if (!((((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(loop_record_inputs_index+1, 0, 0)) == (5))) goto event_85_0_end;
-        ((ArrayObject*)get_instance(mapdata2_32_instances))->set_value(get_max((get_joystick_dummy(0.0f, ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(0))-32768)*((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(loop_record_inputs_index+1, 1, 0)/math_helper/32.767, 0), loop_record_inputs_index+1, 2, 0);
+        ((ArrayObject*)get_instance(mapdata2_32_instances))->set_value(get_max((get_event_dummy(0.0f, ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(0))-32768)*((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(loop_record_inputs_index+1, 1, 0)/MathHelper()/32.767, 0), loop_record_inputs_index+1, 2, 0);
     }
     event_85_0_end: ;
 }
@@ -805,7 +806,7 @@ void Frames::event_func_64()
     {
         if (!(group_pc_controls_input_management_record_input_1 && group_pc_controls_input_management_record_input_record_input_controller_1)) goto event_86_0_end;
         if (!((((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(loop_record_inputs_index+1, 0, 0)) == (6))) goto event_86_0_end;
-        ((ArrayObject*)get_instance(mapdata2_32_instances))->set_value(get_max((get_joystick_dummy(0.0f, ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(0))-32768)*((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(loop_record_inputs_index+1, 1, 0)/math_helper/32.767, 0), loop_record_inputs_index+1, 2, 0);
+        ((ArrayObject*)get_instance(mapdata2_32_instances))->set_value(get_max((get_event_dummy(0.0f, ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(0))-32768)*((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(loop_record_inputs_index+1, 1, 0)/MathHelper()/32.767, 0), loop_record_inputs_index+1, 2, 0);
     }
     event_86_0_end: ;
 }
@@ -815,7 +816,7 @@ void Frames::event_func_65()
     {
         if (!(group_pc_controls_input_management_record_input_1 && group_pc_controls_input_management_record_input_record_input_controller_1)) goto event_87_0_end;
         if (!((((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(loop_record_inputs_index+1, 0, 0)) == (7))) goto event_87_0_end;
-        ((ArrayObject*)get_instance(mapdata2_32_instances))->set_value(get_max((get_joystick_dummy(0.0f, ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(0))-32768)*((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(loop_record_inputs_index+1, 1, 0)/math_helper/32.767, 0), loop_record_inputs_index+1, 2, 0);
+        ((ArrayObject*)get_instance(mapdata2_32_instances))->set_value(get_max((get_event_dummy(0.0f, ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(0))-32768)*((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(loop_record_inputs_index+1, 1, 0)/MathHelper()/32.767, 0), loop_record_inputs_index+1, 2, 0);
     }
     event_87_0_end: ;
 }
@@ -825,7 +826,7 @@ void Frames::event_func_66()
     {
         if (!(group_pc_controls_input_management_record_input_1 && group_pc_controls_input_management_record_input_record_input_controller_1)) goto event_88_0_end;
         if (!((((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(loop_record_inputs_index+1, 0, 0)) == (8))) goto event_88_0_end;
-        ((ArrayObject*)get_instance(mapdata2_32_instances))->set_value(get_max((get_joystick_dummy(0.0f, ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(0))-32768)*((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(loop_record_inputs_index+1, 1, 0)/math_helper/32.767, 0), loop_record_inputs_index+1, 2, 0);
+        ((ArrayObject*)get_instance(mapdata2_32_instances))->set_value(get_max((get_event_dummy(0.0f, ((Active*)get_instance(globalinputdata_22_instances))->alterables->values.get(0))-32768)*((ArrayObject*)get_instance(mapdata2_32_instances))->get_value(loop_record_inputs_index+1, 1, 0)/MathHelper()/32.767, 0), loop_record_inputs_index+1, 2, 0);
     }
     event_88_0_end: ;
 }
