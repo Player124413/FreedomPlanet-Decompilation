@@ -82,8 +82,13 @@ Windows and `$HOME` on Linux.
 ## Troubleshooting
 
 * **`Could not open ./Assets.dat`** — build/obtain the asset pack, see above.
-* **Black screen, no error** — check that the backend matches the asset pack
-  (`d3d` vs `generic`) and that `SDL2.dll` / `OpenAL32.dll` are next to the exe.
+* **Black screen with sound** — check `chowdren_log.txt` next to the exe.
+  `Could not load image` / `bad zlib header` indicates image decoding failures;
+  the pack may have a different layout or encoding, or may be damaged. Run
+  `python tools/inspect_assets.py Assets.dat` from this checkout to inspect
+  sample images and shader 0. Its counts come from `assets.h`; they are not
+  read from the pack and do not prove that the pack matches the game. Shader
+  creation errors can also indicate a `d3d` / `generic` backend mismatch.
 * **Nothing renders on Linux** — the generic backend needs a GPU driver with at
   least OpenGL 2.1 and the `GL_EXT_framebuffer_object` / `GL_ARB_shader_objects`
   extensions; it refuses to start otherwise.
