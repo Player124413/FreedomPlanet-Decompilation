@@ -213,8 +213,10 @@ if(MSVC)
     add_definitions("-D_SCL_SECURE_NO_WARNINGS")
     # multicore compile
     set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} /MP")
-    # SSE2
-    set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} /arch:SSE2")
+    # SSE2 (32-bit targets only; x64 always has it and MSVC rejects the flag)
+    if(NOT CMAKE_SIZEOF_VOID_P EQUAL 8)
+        set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} /arch:SSE2")
+    endif()
     # Disable RTTI
     STRING(REGEX REPLACE "/GR" "" CMAKE_CXX_FLAGS ${CMAKE_CXX_FLAGS})
     set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} /GR-")

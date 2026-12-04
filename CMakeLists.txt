@@ -1,8 +1,13 @@
-cmake_minimum_required (VERSION 2.6)
-project(Chowdren)
+cmake_minimum_required (VERSION 3.10)
+project(Chowdren CXX C)
 
 if(MSVC)
     link_libraries(legacy_stdio_definitions)
+else()
+    # the decompiled code is C++98-era; newer standards break it in places
+    set(CMAKE_CXX_STANDARD 98)
+    set(CMAKE_CXX_STANDARD_REQUIRED ON)
+    set(CMAKE_C_STANDARD 99)
 endif()
 
 set(CHOWDREN_BASE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/Chowdren/base")
@@ -12,7 +17,17 @@ set(APP_COPYRIGHT "Stephen Strife DiDuro")
 
 set(USE_DLLS FALSE)
 
-set(APP_PLATFORM "d3d")
+# Graphics backend of the Chowdren runtime:
+#   d3d     - Direct3D 9 (native Windows build, what the retail game uses)
+#   generic - plain OpenGL (Linux/macOS builds, also works on Windows)
+if(NOT DEFINED APP_PLATFORM)
+    if(WIN32)
+        set(APP_PLATFORM "d3d")
+    else()
+        set(APP_PLATFORM "generic")
+    endif()
+endif()
+message(STATUS "Chowdren graphics backend: ${APP_PLATFORM}")
 
 set(FRAMESRCS
     frame1_1.cpp

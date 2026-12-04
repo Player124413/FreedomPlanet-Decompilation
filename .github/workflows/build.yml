@@ -1,0 +1,66 @@
+name: build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  # Native Windows build, Direct3D 9 backend (the same renderer the retail game
+  # uses). Produces FP.exe; a copy of the game's Assets.dat is needed next to it
+  # to actually run.
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure
+        run: >
+          cmake -S . -B out -G "Visual Studio 17 2022" -A x64
+          -DCMAKE_BUILD_TYPE=Release -DAPP_PLATFORM=d3d
+
+      - name: Build
+        run: cmake --build out --config Release --parallel
+
+      - name: Collect
+        run: |
+          mkdir dist
+          copy out\Release\FP.exe dist\
+          copy Chowdren\base\bin\win32\*.dll dist\
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FP-windows-x64
+          path: dist/
+
+  # Portable OpenGL build. This is the code path that a future Android/GLES
+  # port builds on, so it is the most useful compile test.
+  linux:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake ninja-build \
+            libsdl2-dev libopenal-dev libgl1-mesa-dev
+
+      - name: Configure
+        run: >
+          cmake -S . -B out -G Ninja
+          -DCMAKE_BUILD_TYPE=Release -DAPP_PLATFORM=generic
+
+      - name: Build
+        run: cmake --build out --parallel 4
+
+      - name: Collect
+        run: |
+          mkdir dist
+          cp out/FP dist/
+          cp Chowdren/base/run.sh dist/ 2>/dev/null || true
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FP-linux-x86_64
+          path: dist/

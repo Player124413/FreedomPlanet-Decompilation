@@ -3,6 +3,7 @@
 
 #include <string>
 #include <sstream>
+#include <stdint.h>
 #include <ctype.h>
 #include "types.h"
 #include <algorithm>
@@ -69,10 +70,14 @@ inline std::string number_to_string(long long value)
     return fast_lltoa(value);
 }
 
+#if !(defined(UINT64_MAX) && defined(SIZE_MAX) && UINT64_MAX == SIZE_MAX)
+// on LP64 platforms size_t and uint64_t are the same type, so the overload
+// above would be a redefinition
 inline std::string number_to_string(uint64_t value)
 {
     return fast_lltoa(value);
 }
+#endif
 
 inline void to_lower(std::string & str)
 {
