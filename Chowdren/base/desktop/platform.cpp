@@ -692,6 +692,19 @@ void platform_create_display(bool fullscreen)
 
     create_d3d_device();
 
+    if (render_data.device == NULL) {
+        std::cout << "Could not create a Direct3D 9 device." << std::endl;
+        SDL_ShowSimpleMessageBox(SDL_MESSAGEBOX_ERROR, "D3D error",
+                                 "Could not create a Direct3D 9 device. Try "
+                                 "running with a different renderer or update "
+                                 "your graphics drivers.",
+                                 NULL);
+        exit(EXIT_FAILURE);
+    }
+
+    std::cout << "backend: Direct3D 9, window " << start_width << "x"
+              << start_height << std::endl;
+
     D3DCAPS9 caps;
     render_data.device->GetDeviceCaps(&caps);
 

@@ -6,12 +6,21 @@ on:
   workflow_dispatch:
 
 jobs:
-  # Native Windows build, Direct3D 9 backend (the renderer the retail game
-  # uses). Produces FP.exe; a copy of the game's Assets.dat is needed next to it
-  # to actually run. 32-bit, because the vendored SDL2/OpenAL import libraries
-  # and the retail binary are 32-bit as well.
+  # Native Windows builds. Produces FP.exe plus the two DLLs it needs; a copy of
+  # Assets.dat has to be put next to it to actually run.
+  #
+  # Two renderers are built because the asset pack is renderer specific:
+  #   d3d     - Direct3D 9, needs shaders compiled with fxc (--platform d3d)
+  #   generic - OpenGL, needs the GLSL shaders (--platform generic)
+  #
+  # 32-bit, because the vendored SDL2/OpenAL import libraries and the retail
+  # binary are 32-bit as well.
   windows:
     runs-on: windows-2022
+    strategy:
+      fail-fast: false
+      matrix:
+        backend: [d3d, generic]
     steps:
       - uses: actions/checkout@v4
 
@@ -20,7 +29,8 @@ jobs:
         run: |
           set -o pipefail
           if ! cmake -S . -B out -G "Visual Studio 17 2022" -A Win32 \
-                 -DCMAKE_BUILD_TYPE=Release -DAPP_PLATFORM=d3d 2>&1 | tee cfg.log; then
+                 -DCMAKE_BUILD_TYPE=Release \
+                 -DAPP_PLATFORM=${{ matrix.backend }} 2>&1 | tee cfg.log; then
             grep -iE "CMake Error|error:|Could not find" -A4 cfg.log | head -40 | sed 's/^/::error::/'
             exit 1
           fi
@@ -31,6 +41,7 @@ jobs:
           set -o pipefail
           if ! cmake --build out --config Release --parallel 2>&1 | tee build.log; then
             grep -oE "error LNK[0-9]+: [^\[]*" build.log | sort -u | head -40 | sed 's/^/::error::/'
+            grep -oE "error C[0-9]+: [^\[]*" build.log | sort -u | head -40 | sed 's/^/::error::/'
             exit 1
           fi
 
@@ -43,7 +54,7 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: FP-windows-x86
+          name: FP-windows-x86-${{ matrix.backend }}
           path: dist/
 
   # Portable OpenGL build. This is the code path a future Android/GLES port
@@ -74,7 +85,8 @@ jobs:
         run: |
           set -o pipefail
           if ! cmake --build out --parallel 4 2>&1 | tee build.log; then
-            grep -oE "undefined reference to [^ ]*" build.log | sort -u | head -40 | sed 's/^/::error::/'; grep -oE "error: .*" build.log | sort -u | head -20 | sed 's/^/::error::/'
+            grep -oE "undefined reference to [^ ]*" build.log | sort -u | head -40 | sed 's/^/::error::/'
+            grep -oE "error: .*" build.log | sort -u | head -20 | sed 's/^/::error::/'
             exit 1
           fi
 

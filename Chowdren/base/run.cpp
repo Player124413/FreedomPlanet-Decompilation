@@ -1118,11 +1118,34 @@ static void open_console()
 }
 #endif
 
+#ifdef _WIN32
+// Release builds have no console, so a black window used to come with no
+// diagnostics at all. Everything that is printed now also lands in a log file
+// next to the executable.
+static void init_logging()
+{
+    if (getenv("CHOWDREN_SHOW_DEBUGGER") != NULL)
+        return; // a real console is more useful than a file in that case
+
+    if (freopen("chowdren_log.txt", "w", stdout) == NULL)
+        return;
+    if (freopen("chowdren_log.txt", "a", stderr) == NULL)
+        return;
+
+    setvbuf(stdout, NULL, _IONBF, 0);
+    setvbuf(stderr, NULL, _IONBF, 0);
+
+    std::cout << "Freedom Planet - decompilation runtime" << std::endl;
+    std::cout << "window: " << WINDOW_WIDTH << "x" << WINDOW_HEIGHT << std::endl;
+}
+#endif
+
 int main(int argc, char *argv[])
 {
     install_crash_handler();
 
 #ifdef _WIN32
+    init_logging();
     open_console();
 #endif
 

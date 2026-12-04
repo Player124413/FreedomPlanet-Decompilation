@@ -26,6 +26,23 @@ BaseShader::BaseShader(unsigned int id, int flags,
 
 static AssetFile fp;
 
+#ifdef CHOWDREN_USE_D3D
+// A shader that fails to create makes everything render black while audio keeps
+// working, so say out loud what is wrong instead of silently drawing nothing.
+static void report_shader_failure(unsigned int id, const char * type,
+                                 HRESULT hr)
+{
+    std::cout << "Could not create " << type << " shader " << id
+              << " (HRESULT 0x" << std::hex << hr << std::dec << ")"
+              << std::endl;
+    std::cout << "This usually means Assets.dat was exported for a different "
+                 "graphics backend than this build uses: the Direct3D build "
+                 "needs shaders compiled with fxc (--platform d3d), the "
+                 "OpenGL build needs the GLSL ones (--platform generic)."
+              << std::endl;
+}
+#endif
+
 void BaseShader::initialize()
 {
     if (!fp.is_open())
@@ -41,12 +58,17 @@ void BaseShader::initialize()
     size = stream.read_uint32();
     data = new char[size];
     stream.read(data, size);
-    render_data.device->CreateVertexShader((DWORD*)data, &vert_shader);
+    HRESULT hr = render_data.device->CreateVertexShader((DWORD*)data,
+                                                        &vert_shader);
+    if (FAILED(hr))
+        report_shader_failure(id, "vertex", hr);
 
     size = stream.read_uint32();
     data = new char[size];
     stream.read(data, size);
-    render_data.device->CreatePixelShader((DWORD*)data, &frag_shader);
+    hr = render_data.device->CreatePixelShader((DWORD*)data, &frag_shader);
+    if (FAILED(hr))
+        report_shader_failure(id, "pixel", hr);
 
     constant_table.read(data);
 
