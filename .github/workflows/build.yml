@@ -29,7 +29,7 @@ jobs:
         run: |
           set -o pipefail
           if ! cmake --build out --config Release --parallel 2>&1 | tee build.log; then
-            grep -iE "error [A-Z]?[0-9]+|fatal error" build.log | head -40 | sed 's/^/::error::/'
+            grep -oE "error LNK[0-9]+: [^\[]*" build.log | sort -u | head -40 | sed 's/^/::error::/'
             exit 1
           fi
 
@@ -73,7 +73,7 @@ jobs:
         run: |
           set -o pipefail
           if ! cmake --build out --parallel 4 2>&1 | tee build.log; then
-            grep -iE "error:|undefined reference" build.log | head -40 | sed 's/^/::error::/'
+            grep -oE "undefined reference to [^ ]*" build.log | sort -u | head -40 | sed 's/^/::error::/'; grep -oE "error: .*" build.log | sort -u | head -20 | sed 's/^/::error::/'
             exit 1
           fi
 
