@@ -18,10 +18,12 @@ and `Chowdren/base/bin/win32`, so no extra setup is needed for the MSVC build.
 
 ## Build
 
-Windows (Direct3D 9 renderer, what the retail game uses):
+Windows (Direct3D 9 renderer, what the retail game uses). The vendored
+`SDL2.lib` / `OpenAL32.lib` in `Chowdren/base/lib/win32` are 32-bit, so the
+Windows build has to be 32-bit too — same as the retail binary:
 
 ```
-cmake -S . -B out -A x64 -DAPP_PLATFORM=d3d
+cmake -S . -B out -A Win32 -DAPP_PLATFORM=d3d
 cmake --build out --config Release
 ```
 
@@ -35,7 +37,10 @@ cmake --build out --parallel
 The executable is `out/Release/FP.exe` (or `out/FP` on Linux). `APP_PLATFORM` is
 picked automatically for the host OS when you do not pass it.
 
-CI builds both targets on every push — see `.github/workflows/build.yml`.
+CI builds both targets on every push — see `.github/workflows/build.yml`. The
+resulting `FP.exe` is attached to each run as the `FP-windows-x86` artifact
+(Actions tab → run → Artifacts). Add `Assets.dat` and the two DLLs next to it
+and it runs.
 
 ## The asset pack (`Assets.dat`)
 
