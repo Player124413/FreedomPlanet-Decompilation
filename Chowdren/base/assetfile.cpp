@@ -33,6 +33,11 @@ void init_assets(FSFile & fp)
 {
     assets_initialized = true;
 
+    std::cout << "assets: " << fp.get_size() << " bytes ("
+              << IMAGE_COUNT << " images, " << SOUND_COUNT << " sounds, "
+              << SHADER_COUNT << " shaders, " << FILE_COUNT << " files)"
+              << std::endl;
+
     FileStream stream(fp);
 
     // skip image preload
