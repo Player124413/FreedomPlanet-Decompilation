@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  # Native Windows build, Direct3D 9 backend (the same renderer the retail game
+  # Native Windows build, Direct3D 9 backend (the renderer the retail game
   # uses). Produces FP.exe; a copy of the game's Assets.dat is needed next to it
   # to actually run.
   windows:
@@ -15,26 +15,38 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Configure
-        run: >
-          cmake -S . -B out -G "Visual Studio 17 2022" -A x64
-          -DCMAKE_BUILD_TYPE=Release -DAPP_PLATFORM=d3d
+        shell: bash
+        run: |
+          set -o pipefail
+          if ! cmake -S . -B out -G "Visual Studio 17 2022" -A x64 \
+                 -DCMAKE_BUILD_TYPE=Release -DAPP_PLATFORM=d3d 2>&1 | tee cfg.log; then
+            grep -iE "CMake Error|error:|Could not find" -A4 cfg.log | head -40 | sed 's/^/::error::/'
+            exit 1
+          fi
 
       - name: Build
-        run: cmake --build out --config Release --parallel
+        shell: bash
+        run: |
+          set -o pipefail
+          if ! cmake --build out --config Release --parallel 2>&1 | tee build.log; then
+            grep -iE "error [A-Z]?[0-9]+|fatal error" build.log | head -40 | sed 's/^/::error::/'
+            exit 1
+          fi
 
       - name: Collect
+        shell: bash
         run: |
-          mkdir dist
-          copy out\Release\FP.exe dist\
-          copy Chowdren\base\bin\win32\*.dll dist\
+          mkdir -p dist
+          cp out/Release/FP.exe dist/
+          cp Chowdren/base/bin/win32/*.dll dist/
 
       - uses: actions/upload-artifact@v4
         with:
           name: FP-windows-x64
           path: dist/
 
-  # Portable OpenGL build. This is the code path that a future Android/GLES
-  # port builds on, so it is the most useful compile test.
+  # Portable OpenGL build. This is the code path a future Android/GLES port
+  # builds on, so it doubles as the most useful compile test.
   linux:
     runs-on: ubuntu-22.04
     steps:
@@ -43,20 +55,32 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y cmake ninja-build \
+          sudo apt-get install -y cmake ninja-build ccache \
             libsdl2-dev libopenal-dev libgl1-mesa-dev
 
       - name: Configure
-        run: >
-          cmake -S . -B out -G Ninja
-          -DCMAKE_BUILD_TYPE=Release -DAPP_PLATFORM=generic
+        shell: bash
+        run: |
+          set -o pipefail
+          if ! cmake -S . -B out -G Ninja -DCMAKE_BUILD_TYPE=Release \
+                 -DAPP_PLATFORM=generic -DCMAKE_CXX_COMPILER_LAUNCHER=ccache 2>&1 | tee cfg.log; then
+            grep -iE "CMake Error|error:|Could not find" -A4 cfg.log | head -40 | sed 's/^/::error::/'
+            exit 1
+          fi
 
       - name: Build
-        run: cmake --build out --parallel 4
+        shell: bash
+        run: |
+          set -o pipefail
+          if ! cmake --build out --parallel 4 2>&1 | tee build.log; then
+            grep -iE "error:|undefined reference" build.log | head -40 | sed 's/^/::error::/'
+            exit 1
+          fi
 
       - name: Collect
+        shell: bash
         run: |
-          mkdir dist
+          mkdir -p dist
           cp out/FP dist/
           cp Chowdren/base/run.sh dist/ 2>/dev/null || true
 

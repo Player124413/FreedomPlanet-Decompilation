@@ -4,6 +4,7 @@
 #include "packfiles.cpp"
 #include "path.h"
 #include <iostream>
+#include <stdlib.h>
 
 static bool assets_initialized = false;
 
@@ -54,6 +55,15 @@ AssetFile::AssetFile()
 void AssetFile::open()
 {
     FSFile::open("./Assets.dat", "r");
+    if (!is_open()) {
+        // Without the generated asset pack there is nothing to render or play,
+        // and continuing only leads to a confusing crash inside the loaders.
+        std::cout << "Could not open ./Assets.dat" << std::endl;
+        std::cout << "The asset pack is generated from your own copy of Freedom "
+                     "Planet (see BUILDING.md); it is not part of this "
+                     "repository." << std::endl;
+        exit(EXIT_FAILURE);
+    }
 }
 
 void AssetFile::set_item(int index, AssetType type)

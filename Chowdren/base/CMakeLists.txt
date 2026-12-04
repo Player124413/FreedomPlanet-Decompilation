@@ -292,10 +292,15 @@ endif()
 
 if (NOT CMAKE_CROSSCOMPILING)
     find_package(SDL2 REQUIRED)
+    # The OpenAL headers shipped with the runtime are the portable fallback for
+    # platforms where no SDK is installed (e.g. the vendored Windows libs).
+    set(CMAKE_INCLUDE_PATH "${CHOWDREN_BASE_DIR}/include/desktop"
+        ${CMAKE_INCLUDE_PATH})
     find_package(OpenALSoft REQUIRED)
     if (USE_GL)
         find_package(OpenGL REQUIRED)
-    else()
+    elseif (USE_GLES1 OR USE_GLES2 OR EMSCRIPTEN)
+        # GLES is only needed by the mobile/emscripten backends, not by D3D
         find_package(OpenGLES2 REQUIRED)
     endif()
 endif()
