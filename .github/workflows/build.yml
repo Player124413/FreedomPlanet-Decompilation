@@ -10,7 +10,7 @@ jobs:
   # uses). Produces FP.exe; a copy of the game's Assets.dat is needed next to it
   # to actually run.
   windows:
-    runs-on: windows-latest
+    runs-on: windows-2022
     steps:
       - uses: actions/checkout@v4
 
